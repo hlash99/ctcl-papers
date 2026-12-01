@@ -4,33 +4,81 @@
   "query_human": "cutaneous T-cell lymphoma · mycosis fungoides · Sézary syndrome (CTCL)",
   "source": "Europe PMC (PubMed / MEDLINE + preprints)",
   "stats": {
-    "total": 398,
-    "new_this_run": 15,
-    "archived": 0,
+    "total": 400,
+    "new_this_run": 12,
+    "archived": 10,
     "awaiting_summary": 0
   },
-  "updated": "2026-11-24T00:51:29Z",
+  "updated": "2026-12-01T03:51:41Z",
   "overview": {
     "bullets": [
-      "New targeted drugs like mogamulizumab, brentuximab vedotin, and topical chlormethine can shrink tumors, but they may cause serious side effects such as liver problems or graft‑versus‑host disease, so close monitoring is essential.",
-      "Doctors are getting better at spotting early disease using special stains (TRBC1, TCRα) and single‑cell analyses, which can catch cancers that standard DNA tests miss.",
-      "The skin’s immune environment and even the gut microbiome influence how well treatments work, suggesting that therapies that reshape these surroundings (e.g., phototherapy, interferon‑α) may improve outcomes.",
-      "When the disease returns after a transplant or a second round of therapy, response rates drop and survival is limited, highlighting the need for personalized treatment plans and early referral for stem‑cell transplant when appropriate.",
-      "Practical realities matter: many patients travel long distances for radiation, and quality‑of‑life concerns often outweigh pure survival goals, so treatment choices should balance effectiveness with convenience and personal priorities."
+      "New targeted drugs such as brentuximab vedotin, mogamulizumab, JAK‑inhibitors, HDAC inhibitors and topical chlormethine are showing higher response rates, but they can cause serious side effects like liver problems or graft‑versus‑host disease, so close monitoring is essential.",
+      "A simple skin‑stain called TRBC1 and newer blood‑based tests are now better at confirming whether a skin rash is true CTCL or a harmless inflammation, helping doctors start treatment earlier.",
+      "Large‑scale single‑cell studies reveal that CTCL actually consists of several molecular sub‑types, each with a distinct immune environment, which explains why patients respond differently to the same therapy.",
+      "Research links an unhealthy gut microbiome and low‑oxygen (hypoxia) gene activity to weaker immune control of the cancer, suggesting that diet, probiotics or drugs that modify these pathways might become useful adjuncts.",
+      "Social factors matter: older age, Black or Hispanic ethnicity, Medicaid coverage and treatment at non‑academic centers are tied to later‑stage diagnoses, highlighting the need for better access to specialist care and early skin checks."
     ],
-    "generated": "2026-11-24",
-    "n_papers": 398,
+    "generated": "2026-12-01",
+    "n_papers": 400,
     "n_used": 30,
     "by": "groq"
   },
   "coverage": {
     "window_days": 120,
-    "from": "2026-07-27",
-    "core_hits": 175,
-    "mention_hits": 21,
-    "checked": "2026-11-24"
+    "from": "2026-08-03",
+    "core_hits": 160,
+    "mention_hits": 18,
+    "checked": "2026-12-01"
   },
   "papers": [
+    {
+      "title": "Nocardiosis in the COVID-19 Era: A Narrative Review of Pathogenesis, Clinical Challenges, and the Gut-Lung Axis.",
+      "journal": "MicrobiologyOpen",
+      "date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "kind": "review",
+      "stanford": false
+    },
+    {
+      "title": "What about intraepidermal plasmacytoid dendritic cells in cutaneous lupus erythematosus? A diagnostic challenge.",
+      "journal": "Lupus",
+      "date": "2026-11-29",
+      "first_seen": "2026-12-01",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "CD39 Functionally Interacts with JAK/STAT3 Signaling and Associates with Ruxolitinib Sensitivity in Sézary Syndrome.",
+      "journal": "The Journal of investigative dermatology",
+      "date": "2026-11-27",
+      "first_seen": "2026-12-01",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Differential hypoxia-related gene expression in cutaneous T-cell lymphoma and its modulation by JAK and HDAC inhibitors: an exploratory study.",
+      "journal": "Leukemia & lymphoma",
+      "date": "2026-11-26",
+      "first_seen": "2026-12-01",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Cutaneous Anaplastic Large Cell Lymphoma: A Single-Center Retrospective Clinical, Histopathologic, and Molecular Review of 13 Cases of Primary Cutaneous ALCL and Cutaneous Involvement of Systemic ALCL in Adults.",
+      "journal": "The American Journal of dermatopathology",
+      "date": "2026-11-24",
+      "first_seen": "2026-12-01",
+      "kind": "review",
+      "stanford": false
+    },
+    {
+      "title": "TRBC1 Immunohistochemistry Improves Tissue-Based Assessment of T-Cell Clonality in Cutaneous Lymphoid Infiltrates: A Comparative Study With CD4/CD8 Ratio Assessment.",
+      "journal": "Journal of cutaneous pathology",
+      "date": "2026-11-22",
+      "first_seen": "2026-12-01",
+      "kind": "research",
+      "stanford": false
+    },
     {
       "title": "Paraneoplastic papuloerythroderma of Ofuji.",
       "journal": "Clinics in dermatology",
@@ -44,6 +92,14 @@
       "journal": "The British journal of dermatology",
       "date": "2026-11-19",
       "first_seen": "2026-11-24",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Comparison of Skin and Blood Disease Burden in Patients with Cutaneous T-Cell Lymphoma.",
+      "journal": "Cancers",
+      "date": "2026-11-18",
+      "first_seen": "2026-12-01",
       "kind": "research",
       "stanford": false
     },
@@ -128,6 +184,22 @@
       "stanford": false
     },
     {
+      "title": "Clinical Remission During Extended Follow-Up in Clinically Diagnosed Adult T-Cell Leukemia/Lymphoma Treated with Chemotherapy, Zidovudine, Interferon-Alpha, and Mogamulizumab: A Case Report.",
+      "journal": "Reports (MDPI)",
+      "date": "2026-11-07",
+      "first_seen": "2026-12-01",
+      "kind": "case",
+      "stanford": false
+    },
+    {
+      "title": "Clinicopathologic Features and Survival Outcomes in Folliculotropic Mycosis Fungoides: Application of a Disease-Specific Staging System in a Retrospective Cohort Study.",
+      "journal": "Medicina (Kaunas, Lithuania)",
+      "date": "2026-11-06",
+      "first_seen": "2026-12-01",
+      "kind": "research",
+      "stanford": false
+    },
+    {
       "title": "Spatial Clonal Discordance in Early Mycosis Fungoides Revealed by Compartment-specific TRBC1 Immunohistochemistry.",
       "journal": "The American journal of surgical pathology",
       "date": "2026-11-06",
@@ -206,6 +278,14 @@
       "kind": "case",
       "stanford": false,
       "backfill": true
+    },
+    {
+      "title": "Patient-reported Outcomes in Research of Indolent Lymphoma: Pitfalls, Gaps, and Some Future Directions.",
+      "journal": "Clinical lymphoma, myeloma & leukemia",
+      "date": "2026-11-02",
+      "first_seen": "2026-12-01",
+      "kind": "research",
+      "stanford": false
     },
     {
       "title": "Gut microbiome in cutaneous T-cell lymphoma: emerging insights into systemic immunity and the gut-skin-tumor axis.",
@@ -447,6 +527,14 @@
       "kind": "case",
       "stanford": false,
       "backfill": true
+    },
+    {
+      "title": "Management of extravasations of enfortumab vedotin and pembrolizumab: a case report and mini review of the current literature.",
+      "journal": "Journal of cancer research and clinical oncology",
+      "date": "2026-10-16",
+      "first_seen": "2026-12-01",
+      "kind": "case",
+      "stanford": false
     },
     {
       "title": "Folliculotropic mycosis fungoides presenting with acneiform lesions, comedones, and alopecia: A diagnostic challenge.",
@@ -1229,6 +1317,14 @@
       "kind": "research",
       "stanford": false,
       "backfill": true
+    },
+    {
+      "title": "Interleukin-17A regulates malignant T-cell proliferation via electron transport chain complex I.",
+      "journal": "Cancer & metabolism",
+      "date": "2026-08-19",
+      "first_seen": "2026-12-01",
+      "kind": "research",
+      "stanford": false
     },
     {
       "title": "Durable remission after allogeneic transplantation despite residual blood disease in Sézary syndrome.",
@@ -3421,86 +3517,6 @@
       "date": "2025-10-30",
       "first_seen": "2026-06-29",
       "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "Histopathologic Spectrum of Primary Cutaneous T-Cell Lymphomas: Insights From a Vietnamese Case Series.",
-      "journal": "The American Journal of dermatopathology",
-      "date": "2025-10-17",
-      "first_seen": "2026-06-29",
-      "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "Allogeneic haematopoietic cell transplant in cutaneous T-cell lymphomas: Recommendations from the EBMT PH&G Committee.",
-      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-      "date": "2025-10-01",
-      "first_seen": "2026-06-29",
-      "kind": "review",
-      "stanford": false
-    },
-    {
-      "title": "Brentuximab vedotin and radiotherapy for CD30-positive cutaneous T-cell lymphoma - a retrospective multicenter analysis.",
-      "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
-      "date": "2025-09-30",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Clinical, Histopathological and Molecular Characterisation of Canine Epitheliotropic Cutaneous T-Cell Lymphoma With Cytotoxic Interface Dermatitis: A Retrospective Case Series.",
-      "journal": "Veterinary dermatology",
-      "date": "2025-09-21",
-      "first_seen": "2026-06-29",
-      "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "Bacterial skin colonization and systemic antibiotic treatment in patients with cutaneous T-cell lymphoma.",
-      "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
-      "date": "2025-09-19",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Skin manifestations uncover underlying Follicular helper T-cell lymphoma, angioimmunoblastic-type in an immunosuppressed patient.",
-      "journal": "Virchows Archiv : an international journal of pathology",
-      "date": "2025-09-03",
-      "first_seen": "2026-07-20",
-      "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "Clinical and Prognostic Features of Erythrodermic Cutaneous T-Cell Lymphoma: A Retrospective Study of 35 Patients",
-      "journal": "Turkish journal of haematology : official journal of Turkish Society of Haematology",
-      "date": "2025-08-27",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "CRISPR-Cas9 screen reveals that inhibition of enhancer of zeste homolog 2 sensitizes malignant T cells to dimethyl-fumarate-induced cell death.",
-      "journal": "The FEBS journal",
-      "date": "2025-08-01",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Implementing total skin electron irradiation in radiotherapy: a structured change management approach.",
-      "journal": "Strahlentherapie und Onkologie : Organ der Deutschen Rontgengesellschaft ... [et al]",
-      "date": "2025-05-14",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Haematopoietic stem cell transplant in cutaneous T-cell lymphomas: A multicentre propensity-score matched study.",
-      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-      "date": "2025-03-11",
-      "first_seen": "2026-06-29",
-      "kind": "research",
       "stanford": false
     }
   ]

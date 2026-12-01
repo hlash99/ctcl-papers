@@ -1,6 +1,146 @@
 {
   "papers": [
     {
+      "id": "MED:43094197",
+      "pmid": "43094197",
+      "doi": "10.1002/mbo3.70464",
+      "title": "Nocardiosis in the COVID-19 Era: A Narrative Review of Pathogenesis, Clinical Challenges, and the Gut-Lung Axis.",
+      "authors": "Ghazanfari Jajin M, Fateh A.",
+      "journal": "MicrobiologyOpen",
+      "date": "2026-12-01",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094197/",
+      "abstract": "The coronavirus disease 2019 (COVID-19) pandemic has increased susceptibility to secondary opportunistic infections, including nocardiosis. Nocardia species, uncommon but potentially fatal bacteria, primarily affect immunocompromised hosts through inhalation or direct inoculation, causing pulmonary, disseminated, and central nervous system (CNS) disease. This review examines severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)-induced immune dysregulation, iatrogenic immunosuppression from corticosteroids and immunomodulators, and host vulnerabilities in COVID-19-associated nocardiosis. Emerging data highlight demographic shifts, pathophysiological mechanisms, clinical presentations, diagnostic challenges, treatment strategies, and prognostic outcomes. Pulmonary involvement is most common, but CNS abscesses drive substantial mortality. Cutaneous involvement is uncommon but has been reported. Nonspecific clinical and radiologic features, slow microbial growth, and masking by empiric broad-spectrum antibiotics complicate timely diagnosis. Advanced molecular diagnostics, including metagenomic next-generation sequencing (mNGS) and matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS), may facilitate earlier detection. Trimethoprim-sulfamethoxazole remains the cornerstone of prolonged, often combination antimicrobial therapy, guided by species identification and susceptibility testing, with linezolid, carbapenems, and amikacin as key alternatives. Although human data are limited, the gut-lung axis is increasingly recognized as influencing systemic immunity and host susceptibility to Nocardia. This rare but emerging co-infection underscores the need for clinical vigilance, prompt diagnosis, and individualized, multidisciplinary management. Further studies are warranted to determine incidence, optimize diagnostic approaches, and clarify molecular interactions between viral and bacterial pathogens post-COVID-19.",
+      "summary": "The abstract you provided discusses Nocardia bacterial infections in people with COVID‑19, not cutaneous T‑cell lymphoma, so there’s no CTCL study to summarize here.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "kind": "review",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43108793",
+      "pmid": "43108793",
+      "doi": "10.1177/09612033261512831",
+      "title": "What about intraepidermal plasmacytoid dendritic cells in cutaneous lupus erythematosus? A diagnostic challenge.",
+      "authors": "Alfonso-Rosa C, Mora-Díaz R, Corrales-Mera JP, Ríos-Martín JJ.",
+      "journal": "Lupus",
+      "date": "2026-11-29",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108793/",
+      "abstract": "BackgroundPlasmacytoid dendritic cells (pDCs) are specialised producers of type I interferon and play an important role in the pathogenesis of cutaneous lupus erythematosus (CLE). Although they usually accumulate within the dermis and along the dermoepidermal junction, their intraepidermal localisation may produce a striking epidermotropic pattern that mimics a cutaneous lymphoid neoplasm.PurposeTo describe an unusual case of chronic CLE exhibiting prominent intraepidermal pDC infiltration and to highlight the diagnostic value of immunohistochemical profiling in distinguishing this presentation from cutaneous lymphomas.Research DesignObservational single-case report.Study SampleA 23-year-old woman presenting with recurrent erythematous, scaly facial lesions and residual scarring.Data Collection and/or AnalysisHistopathological evaluation of a lesional skin biopsy using routine staining and immunohistochemical analysis for CD3, CD4, CD8, and CD123.ResultsHistological examination demonstrated epidermal atrophy, follicular keratin plugging, vacuolar interface alteration, a perivascular and periadnexal lymphohistiocytic infiltrate, and dermal mucin deposition, supporting a diagnosis of chronic CLE. Notably, there was prominent epidermotropism by round cells with hyperchromatic nuclei. These cells expressed CD4 and CD123 but were negative for CD3 and CD8, confirming their pDC phenotype. Additional pDC aggregates were present in perivascular and perifollicular locations.ConclusionsIntraepidermal pDCs should not preclude a diagnosis of CLE. In the appropriate clinicopathological context, CD123 immunohistochemistry may help distinguish an interferon-mediated inflammatory dermatosis from an epidermotropic lymphoid neoplasm such as mycosis fungoides. Although epidermal localisation of pDCs has also been described in dermatomyositis, this finding alone is insufficient to establish an overlap syndrome and requires clinical and serological correlation.",
+      "summary": "The report describes a 23‑year‑old woman with chronic cutaneous lupus whose skin biopsy showed an unusual buildup of plasmacytoid dendritic cells (immune cells that make interferon) right inside the epidermis, a pattern that can look like a skin lymphoma. By using a stain for CD123, the researchers confirmed these cells were not malignant lymphocytes (they lacked CD3 and CD8) and reinforced the lupus diagnosis. The key takeaway is that intra‑epidermal plasmacytoid dendritic cells can occur in lupus and should not be mistaken for cutaneous T‑cell lymphoma when appropriate immunostaining is applied.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "mention"
+    },
+    {
+      "id": "MED:43103623",
+      "pmid": "43103623",
+      "doi": "10.1016/j.jid.2026.11.723",
+      "title": "CD39 Functionally Interacts with JAK/STAT3 Signaling and Associates with Ruxolitinib Sensitivity in Sézary Syndrome.",
+      "authors": "Lin L, Yakymiv Y, Marchisio S, Ortolan E, Avalle L, Ponti R, Pala V, Funaro A, Quaglino P, Roccuzzo G.",
+      "journal": "The Journal of investigative dermatology",
+      "date": "2026-11-27",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103623/",
+      "abstract": "Sézary syndrome (SS) is an aggressive cutaneous T-cell lymphoma characterized by constitutive JAK/STAT3 activation and aberrant expression of the ectonucleotidase CD39/ENTPD1. CD39 contributes to the immunosuppressive phenotype of malignant T cells, however, the relationship between CD39 and STAT3 signaling remains poorly understood. Here, we investigated the functional interplay between CD39 and the JAK/STAT3 signaling in SS and explore its potential as a biomarker of response to JAK1/2 inhibitor ruxolitinib. We demonstrate that STAT3 directly binds to the ENTPD1 promoter, supporting transcriptional regulation of CD39. Moreover, genetic and pharmacological inhibition of CD39 reduced STAT3 phosphorylation, revealing an unrecognized reciprocal relationship between CD39 and JAK/STAT3 signaling. ENTPD1 silencing increased extracellular ATP accumulation, and in CD39-deficient cells exogenous ATP further attenuated STAT3 phosphorylation, implicating altered purinergic signaling in the maintenance of constitutive STAT3 activation. Finally, CD39-high CTCL cell lines displayed enhanced sensitivity to ruxolitinib, suggesting that CD39 expression may be associated with increased sensitivity to JAK/STAT3 pathway inhibition. These findings identify CD39 as a direct transcriptional target of STAT3 that contributes to the maintenance of JAK/STAT3 signaling in SS. Our study provides mechanistic insight into SS biology and supports the further evaluation of CD39 as a candidate biomarker for JAK/STAT-directed therapeutic strategies.",
+      "summary": "The researchers showed that a protein called CD39, which helps cancer cells suppress the immune system, is directly turned on by the JAK/STAT3 signaling pathway that drives Sézary syndrome. Blocking CD39 lowered the activity of STAT3 and increased extracellular ATP, which further dampened STAT3 signaling, revealing a two‑way feedback loop. Importantly, cancer cells with high CD39 were more vulnerable to the JAK1/2 inhibitor ruxolitinib, suggesting CD39 could help predict who will respond to this drug.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43096765",
+      "pmid": "43096765",
+      "doi": "10.1080/10428194.2026.2762437",
+      "title": "Differential hypoxia-related gene expression in cutaneous T-cell lymphoma and its modulation by JAK and HDAC inhibitors: an exploratory study.",
+      "authors": "Kolokotsa EN, Karagianni F, Spathis A, Mpakou V, Vassilakopoulos TP, Angelopoulou MK, Papadavid E, Pappa V.",
+      "journal": "Leukemia & lymphoma",
+      "date": "2026-11-26",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096765/",
+      "abstract": "Cutaneous T-cell lymphomas (CTCL) are rare malignancies with limited therapeutic options. We investigated belinostat (histone deacetylase inhibitor) and tofacitinib (Janus kinase inhibitor), alone and combined, in CTCL-derived MyLa cells, assessing metabolic activity, cell death, and hypoxia-associated gene expression. Baseline hypoxia-related expression profiles of MyLa and SeAx cells were also compared with healthy CD3+ T lymphocytes. In descriptive Annexin V/propidium iodide analyses, belinostat showed more pronounced cell-death effects than tofacitinib. At 48 h, combined treatment showed the lowest viable-cell proportion and highest necrotic fraction. Treatment-associated transcriptional changes involved oxygen sensing, glycolysis, cellular stress, and extracellular matrix remodeling. Baseline profiling identified nominal differences in hypoxia-related gene expression in both CTCL cell lines, but none remained significant after false discovery rate correction. Apoptosis and treatment-associated PCR array analyses each involved one biological replicate. These preliminary findings warrant independent biological replication and molecular validation before conclusions about treatment efficacy or pharmacological interactions can be drawn.",
+      "summary": "The researchers tested two drugs—belinostat, which alters how genes are packaged, and tofacitinib, which blocks a signaling pathway—alone and together on CTCL cells in the lab, finding that belinostat killed more cells and the combination reduced viability the most after two days. They also looked at how genes linked to low‑oxygen (hypoxia) conditions differ between CTCL cells and normal T cells, but the differences were small and not statistically solid. The study is very early‑stage, so the results need to be repeated and confirmed before any firm conclusions about treatment effectiveness can be made.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43076939",
+      "pmid": "43076939",
+      "doi": "10.1097/dad.0000000000003483",
+      "title": "Cutaneous Anaplastic Large Cell Lymphoma: A Single-Center Retrospective Clinical, Histopathologic, and Molecular Review of 13 Cases of Primary Cutaneous ALCL and Cutaneous Involvement of Systemic ALCL in Adults.",
+      "authors": "Johnson EF, Le YTH, Comfere NI, Agrawal S, Lehman JS, Collie AM.",
+      "journal": "The American Journal of dermatopathology",
+      "date": "2026-11-24",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076939/",
+      "abstract": "Background: Anaplastic large cell lymphomas (ALCLs) are a heterogeneous group of CD30-positive mature T-cell lymphomas that share clinical and histopathologic characteristics but are distinct in clinical course, treatment recommendations, and outcomes. Methods: A single-center retrospective review of clinical, histopathologic, and molecular data of adult patients with cutaneous ALCL, for whom clinical features and biopsy tissue were available for review, was performed. Results: Thirteen patients were included: 9 with primary cutaneous ALCL (pcALCL) and 4 with cutaneous involvement of systemic ALCL (3 anaplastic lymphoma kinase-negative systemic ALCL, 1 anaplastic lymphoma kinase-positive systemic ALCL). Ulcerated tumors (69%) and/or nodules (85%) involving the trunk (62%) and lower extremities (54%) were the most common clinical presentation for both groups. Patients with cutaneous involvement of systemic ALCL presented more commonly with clusters of 10 or greater tumors, lymphadenopathy (P = 0.007) and had poor outcomes, including death during the follow-up period (P = 0.014). Histopathologically, patients with systemic ALCL were more likely to have large pleomorphic multinucleated cells within the atypical infiltrate (P = 0.077). Other assessed clinical findings, histopathologic features, and molecular aberrations (including DUSP22 rearrangements), were identified in similar proportions between pcALCL and systemic ALCL. Conclusions: This study confirms that histopathologic, immunophenotypic and molecular features of pcALCL and cutaneous involvement of systemic ALCL demonstrate considerable overlap. This series highlights the necessity of correlation with clinical findings and ancillary studies before rendering a definitive diagnosis.",
+      "summary": "The study looked back at 13 adult cases of CD30‑positive large‑cell skin lymphomas, comparing those that started in the skin (primary cutaneous ALCL) with skin involvement from a systemic disease. It found that patients whose skin lesions were part of systemic ALCL tended to have many tumors, swollen lymph nodes, and a higher death rate, while the microscopic and genetic features of the two groups overlapped a lot. The authors stress that doctors must combine clinical clues with lab tests to tell these two conditions apart.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "review",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43068849",
+      "pmid": "43068849",
+      "doi": "10.1111/cup.70262",
+      "title": "TRBC1 Immunohistochemistry Improves Tissue-Based Assessment of T-Cell Clonality in Cutaneous Lymphoid Infiltrates: A Comparative Study With CD4/CD8 Ratio Assessment.",
+      "authors": "Darwish N, Rothrock AT.",
+      "journal": "Journal of cutaneous pathology",
+      "date": "2026-11-22",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43068849/",
+      "abstract": "Background: Distinguishing reactive from clonal T-cell infiltrates in the skin can be diagnostically challenging. Although PCR-based T-cell receptor (TCR) gene rearrangement testing is widely used, immunohistochemical evaluation of T-cell receptor beta constant region 1 (TRBC1) has emerged as a practical tissue-based surrogate. Its comparative diagnostic performance in routine practice remains incompletely defined. Methods: We retrospectively evaluated 58 cutaneous lymphoid infiltrates with molecular and clinicopathologic data. TRBC1 immunohistochemistry was assessed on CD3-positive T cells and categorized as monotypic (> 75% or Results: TRBC1 IHC demonstrated higher diagnostic performance than CD4/CD8 ratio assessment across all evaluated statistical metrics. With concordant TCRβ and TCRγ PCR as the reference standard, sensitivity and specificity were higher for TRBC1 (70.6% vs. 58.8% and 96.0% vs. 88.0%), with superior agreement (κ = 0.69 vs. 0.49). TRBC1 also demonstrated high diagnostic performance when evaluated against DII. Conclusions: TRBC1 IHC is a reliable, rapid, and effective adjunct for evaluating T-cell clonality in cutaneous lymphoid infiltrates.",
+      "summary": "The researchers compared a new lab stain that detects a protein called TRBC1 on skin T‑cells with the traditional CD4/CD8 ratio test to see which better tells whether a T‑cell infiltrate is reactive (benign) or clonal (potentially cancerous). They found that the TRBC1 stain was more accurate—identifying true clonal cases about 71% of the time and correctly ruling out non‑clonal cases 96% of the time—outperforming the CD4/CD8 method. This suggests TRBC1 immunohistochemistry is a fast, reliable tool for diagnosing cutaneous T‑cell lymphoma.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "MED:43067391",
       "pmid": "43067391",
       "doi": "10.1016/j.clindermatol.2026.11.035",
@@ -16,7 +156,6 @@
       "summary_by": "groq",
       "first_seen": "2026-11-24",
       "pub_types": [
-        "IM",
         "Journal Article"
       ],
       "kind": "research",
@@ -46,6 +185,30 @@
       "stanford": false,
       "vet": false,
       "match": "mention"
+    },
+    {
+      "id": "MED:43088214",
+      "pmid": "43088214",
+      "doi": "10.3390/cancers18223685",
+      "title": "Comparison of Skin and Blood Disease Burden in Patients with Cutaneous T-Cell Lymphoma.",
+      "authors": "Trimark PF, Fu L, Guitart J, Wolniak K.",
+      "journal": "Cancers",
+      "date": "2026-11-18",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43088214/",
+      "abstract": "Background/objectives: Total body surface area (T) and blood (B) staging for cutaneous T-cell lymphoma (CTCL) are associated with disease progression and survival rates. However, the quantitative relationship between skin and blood disease burden in CTCL remains understudied. Methods: This retrospective study assesses total body surface area (TBSA) compared with several quantitative flow cytometry metrics and peripheral blood morphology in 322 patients from 1 January 2012, to 31 December 2021. Sub-analyses also compare the estimated marginal mean TBSA between B stages; between qualitative determinations of blood abnormality by flow cytometry; and between qualitative determinations of blood abnormality by peripheral blood morphology. Lastly, we analyze the association between blood staging by 2007 and 2022 criteria. Results: All possible combinations of T and B stages were represented in the cohort, except for T0-B2. TBSA was significantly but weakly associated with all flow cytometry and peripheral blood morphology metrics except the CD4:CD8 ratio. The estimated marginal mean TBSA was higher for B2 and B1 than the B0 stage but did not differ significantly between B2 and B1. The estimated marginal mean TBSA was higher for positive than for equivocal or negative qualitative determinations of blood disease burden by both flow cytometry and peripheral blood morphology. Comparing the 2007 and 2022 blood-staging flow cytometry criteria demonstrated only moderate correlation between the two classification criteria. Conclusions: The limited association of TBSA with blood disease burden underscores the importance of assessing both skin and blood disease burden in patients being evaluated for CTCL to ensure accurate staging and prognostication.",
+      "summary": "The researchers looked at how the amount of skin involvement (measured by the percentage of body surface covered) relates to the amount of cancer cells found in the blood of 322 people with cutaneous T‑cell lymphoma. They found that skin involvement only weakly predicts blood disease burden, and the two newer blood‑staging systems only moderately agree with each other. This means doctors need to evaluate both the skin and the blood separately to stage the disease accurately and predict outcomes.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
     },
     {
       "id": "MED:43049689",
@@ -281,6 +444,55 @@
       "match": "core"
     },
     {
+      "id": "MED:43081500",
+      "pmid": "43081500",
+      "doi": "10.3390/reports9040381",
+      "title": "Clinical Remission During Extended Follow-Up in Clinically Diagnosed Adult T-Cell Leukemia/Lymphoma Treated with Chemotherapy, Zidovudine, Interferon-Alpha, and Mogamulizumab: A Case Report.",
+      "authors": "Khalid A, Matejuk S, Tuli P.",
+      "journal": "Reports (MDPI)",
+      "date": "2026-11-07",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43081500/",
+      "abstract": "Background and Clinical Significance: Adult T-cell leukemia/lymphoma (ATLL) is an aggressive mature T-cell malignancy associated with human T-lymphotropic virus type 1 (HTLV-1) and generally has poor outcomes in its acute form. Case Presentation: A 39-year-old woman originally from Jamaica presented with leukocytosis greater than 100 × 109/L, hypercalcemia, lymphadenopathy, splenomegaly, lytic osseous lesions, and multilobulated \"flower cells.\" Peripheral-blood flow cytometry identified an abnormal T-cell population comprising approximately 85% of events and expressing CD2, cytoplasmic CD3, CD4, CD5, CD25, bright CD15, and HLA-DR, with loss of surface CD3, CD7, CD8, and other markers. Marrow flow cytometry detected approximately 2% atypical T cells. The clinicopathologic findings supported acute ATLL; however, only a reactive HTLV-I/II screening result was available. HTLV-1-specific confirmation, proviral quantification, and clonal proviral integration analysis were not documented. Cerebrospinal fluid later contained an aberrant T-cell population. The treatment record documented one cycle each of EPOCH, Hyper-CVAD, and CHOEP. Formal response assessments and the reasons for each treatment change were unavailable. Zidovudine plus interferon-alpha began in October 2022. CHOEP was administered on 26 October 2022, and mogamulizumab was initiated on 28 October 2022, precluding independent assessment of the CHOEP response. A January 2023 marrow summary stated that no abnormal cells were seen, although the assessment method and specimen adequacy were not specified. At 41 months after diagnosis, the oncology summary described the patient as being in remission without allogeneic stem-cell transplantation. Conclusions: This case describes clinical remission during extended follow-up after overlapping multimodal therapy. It does not establish refractoriness to each chemotherapy regimen, the contribution of any individual treatment, additive or synergistic benefit, optimal treatment sequencing, or the duration of remission.",
+      "summary": "The report describes a 39‑year‑old woman with aggressive adult T‑cell leukemia/lymphoma who achieved a lasting remission after receiving a combination of chemotherapy, the antiviral drug zidovudine, interferon‑alpha (a protein that boosts immune activity), and mogamulizumab (an antibody that targets a specific T‑cell marker). Even though the exact contribution of each drug isn’t clear, the patient remained disease‑free for over three years without needing a stem‑cell transplant. This suggests that overlapping multimodal therapy can lead to prolonged remission in this normally hard‑to‑treat disease.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "kind": "case",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43091570",
+      "pmid": "43091570",
+      "doi": "10.3390/medicina62112173",
+      "title": "Clinicopathologic Features and Survival Outcomes in Folliculotropic Mycosis Fungoides: Application of a Disease-Specific Staging System in a Retrospective Cohort Study.",
+      "authors": "Li X, Zhang S, Pang Z, Ma DL, Liu J.",
+      "journal": "Medicina (Kaunas, Lithuania)",
+      "date": "2026-11-06",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43091570/",
+      "abstract": "Background and Objectives: Folliculotropic mycosis fungoides (FMF) is a rare variant of mycosis fungoides with diverse clinical manifestations and heterogeneous outcomes. An FMF-specific clinicopathologic staging system has been proposed; however, its utility remains insufficiently validated, particularly in Asian populations. This study aimed to characterize clinicopathologic features of FMF and explore associations between this staging system and survival outcomes in a Chinese cohort. Materials and Methods: This retrospective study included patients diagnosed with FMF at a tertiary center from 1 January 2013 to 1 January 2026. After blinded histopathologic review by two dermatopathologists, patients were classified as early skin-limited (ES), advanced skin-limited (AS), or extracutaneous (EC) according to the FMF-specific staging system. Progression-free survival (PFS) was the primary endpoint; overall survival (OS) was secondary. Analyses used Kaplan-Meier estimation, log-rank tests, and univariable Cox regression. An exploratory plaque-stage subgroup analysis was performed. Results: Among 32 patients, 22 (68.8%) were male; median age at diagnosis was 48.5 years. Furthermore, 9 patients had ES, 20 AS, and 3 EC disease. Moreover, 18 (56.3%) patients had prior misdiagnoses, and 27 (84.4%) had head and/or neck involvement. During a median follow-up of 29 months, 20 PFS events and 3 deaths occurred. PFS differed significantly among clinicopathologic stages (p = 0.004). Median PFS was not reached in ES, compared with 15 months in AS and 9 months in EC stage. Older age, advanced FMF-specific stage, advanced TNMB stage, and angioinvasion/angiodestruction were associated with shorter PFS in univariable analyses. OS did not differ significantly across stages (p = 0.430). Among 15 plaque-stage patients (6 ES, 9 AS), AS had a higher estimated hazard of progression, without statistical significance (HR, 2.91; 95%CI, 0.55-15.28; p = 0.206). Conclusions: FMF-specific clinicopathologic staging was associated with PFS in this Chinese cohort. These exploratory findings support further evaluation of histopathologic stratification, particularly in plaque-stage disease.",
+      "summary": "The researchers looked at 32 Chinese patients with folliculotropic mycosis fungoides—a rare skin lymphoma variant—to see whether a new disease‑specific staging system (early skin‑limited, advanced skin‑limited, or extracutaneous) could predict how long patients would stay free of disease progression. They found that patients classified as advanced or extracutaneous progressed much faster (median 15 months and 9 months, respectively) than those in the early stage, whose disease had not yet reached a median point, showing the staging system correlates with progression‑free survival. This suggests the histologic staging could help doctors identify higher‑risk patients earlier, especially those with plaque‑type lesions.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "MED:42989715",
       "pmid": "42989715",
       "doi": "10.1097/pas.0000000000002640",
@@ -501,6 +713,29 @@
       "vet": false,
       "match": "core",
       "backfill": true
+    },
+    {
+      "id": "MED:43103926",
+      "pmid": "43103926",
+      "doi": "10.1016/j.clml.2026.10.026",
+      "title": "Patient-reported Outcomes in Research of Indolent Lymphoma: Pitfalls, Gaps, and Some Future Directions.",
+      "authors": "Di M, Shinohara MM, Smith SD, Lynch RC, Lim S, Poh C, Gopal AK, Lee SJ.",
+      "journal": "Clinical lymphoma, myeloma & leukemia",
+      "date": "2026-11-02",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103926/",
+      "abstract": "As multiple effective options emerge for lymphoma treatment and survival improves, patient-centered decision-making considering patient experiences becomes increasingly important, particularly in indolent histologies. However, numerous issues with incorporating patient-report outcomes (PRO) in research of indolent lymphoma currently limit direct clinical application of PRO information. In this commentary, we discuss the main challenges and opportunities, and provide recommendations for future PRO research in indolent lymphoma, aiming to bridge the gaps between PRO research and its clinical application.",
+      "summary": "The article points out that while many new treatments are helping people with slow‑growing lymphomas live longer, doctors still lack reliable information about how patients actually feel and function during and after therapy. It explains that current studies using patient‑reported outcomes (surveys where patients describe symptoms, quality of life, and daily challenges) have many flaws—such as inconsistent questionnaires and missing data—making the results hard to use in everyday care. The authors suggest standardizing the tools, collecting data more consistently, and linking patient feedback directly to treatment decisions to make research findings more useful for clinicians and patients alike.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
     },
     {
       "id": "MED:43041731",
@@ -1182,6 +1417,32 @@
       "backfill": true
     },
     {
+      "id": "MED:42886339",
+      "pmid": "42886339",
+      "doi": "10.1007/s00432-026-06646-y",
+      "title": "Management of extravasations of enfortumab vedotin and pembrolizumab: a case report and mini review of the current literature.",
+      "authors": "Dinkel H, Seifert KE, Bögemann M, Schrader AJ, Schlack K.",
+      "journal": "Journal of cancer research and clinical oncology",
+      "date": "2026-10-16",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42886339/",
+      "abstract": "Following the EV-302/KEYNOTE-A39 study, the combination therapy of enfortumab vedotin and pembrolizumab (EV-P) has been established as a new first-line treatment for metastatic urothelial carcinoma. With increasing use, the documentation and publication of unexpected side effects and complications are essential to systematize procedures. We report on a 56-year-old patient who experienced an extravasation of EV-P during the first cycle due to dislocation of the port catheter from the cephalic vein. Extensive subcutaneous necrosis of the infraclavicular region required surgical debridement and application of a vacuum-assisted closure system, followed by secondary wound healing. The wound healed with a residual scar but no functional impairment or persistent pain. The therapy was resumed via a peripheral venous catheter, and the patient achieved a deep partial response. To our knowledge, this represents the first reported case of central venous EV-P extravasation (CTCAE grade 3) requiring surgical therapy. Because of its cytotoxic payload, EV in particular may pose a high risk of local complications in the context of extravasations.",
+      "summary": "A 56‑year‑old patient receiving the new first‑line combo of enfortumab vedotin (a cancer‑killing antibody‑drug) and pembrolizumab (an immune‑boosting drug) for advanced bladder cancer accidentally leaked the infusion into tissue around his chest port, causing a large area of dead skin that needed surgery and a special wound‑healing device. After the wound healed with only a scar, the treatment was restarted through a regular IV line and the cancer responded well. This is the first reported case of such a severe leak from a central line with this drug combo, highlighting the need for careful monitoring because the drug’s toxic payload can cause serious local damage if it escapes the bloodstream.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "Review",
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "kind": "case",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "MED:42887860",
       "pmid": "42887860",
       "doi": "10.1016/j.ad.2026.104752",
@@ -1808,7 +2069,8 @@
       "first_seen": "2026-11-10",
       "pub_types": [
         "Journal Article",
-        "Case Reports"
+        "Case Reports",
+        "case-report"
       ],
       "kind": "case",
       "stanford": false,
@@ -1832,6 +2094,7 @@
       "summary_by": "groq",
       "first_seen": "2026-11-10",
       "pub_types": [
+        "research-article",
         "Journal Article"
       ],
       "kind": "research",
@@ -1905,6 +2168,7 @@
       "summary_by": "groq",
       "first_seen": "2026-11-10",
       "pub_types": [
+        "brief-report",
         "Journal Article"
       ],
       "kind": "case",
@@ -2003,7 +2267,8 @@
       "first_seen": "2026-11-10",
       "pub_types": [
         "Journal Article",
-        "Case Reports"
+        "Case Reports",
+        "case-report"
       ],
       "kind": "case",
       "stanford": false,
@@ -2575,6 +2840,8 @@
       "summary_by": "groq",
       "first_seen": "2026-11-10",
       "pub_types": [
+        "Comparative Study",
+        "research-article",
         "Journal Article"
       ],
       "kind": "research",
@@ -3349,6 +3616,30 @@
       "backfill": true
     },
     {
+      "id": "MED:43079566",
+      "pmid": "43079566",
+      "doi": "10.1186/s40170-026-00453-2",
+      "title": "Interleukin-17A regulates malignant T-cell proliferation via electron transport chain complex I.",
+      "authors": "Attrish D, Dhamija B, Mukherjee D, Sawant V, Marathe S, Saul D, Basu M, Banik A, Sharma N, Shet T, Jain H, Kosinsky RL, Sharma P, Purwar R.",
+      "journal": "Cancer & metabolism",
+      "date": "2026-08-19",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079566/",
+      "abstract": "Cutaneous T-cell lymphoma (CTCL) is a rare malignancy of skin-resident T cells with clinically distinct subtypes characterized by an aberrant cytokine profile, notably elevated Interleukin-17A (IL-17A) levels. However, the functional importance of IL-17A dysregulation in the CTCL pathogenesis remains poorly understood. Immunofluorescence analysis of CTCL patient skin and flow cytometric analysis of blood samples (n = 5) demonstrated increased IL-17A receptor (IL-17RA) levels in clinical biospecimens and T cell lymphoma cell lines. High-throughput label-free quantitative proteomic analysis of IL-17A-treated malignant T cells identified mitochondrial electron transport chain (ETC) complex I as a key protein enriched in IL-17A-induced cells. Further, we confirmed increased levels of ETC complex I via flow cytometry in IL-17A-stimulated T cell lymphoma cell lines and CTCL patients (n = 9), highlighting the clinical relevance of the IL-17A-ETC complex I axis. Flow cytometric analysis also demonstrated increased levels of phosphorylated NF-κB-p65 (pS536). Functionally, IL-17A signaling was associated with increased ETC complex I activity and improved mitochondrial bioenergetics, including increased MMP and ATP levels. These metabolic changes correlated with increased malignant T-cell viability and survival. Genetic knockdown of IL-17RA reduced IL-17A-associated ETC complex I expression and abrogated cell survival. Consistently, pharmacological inhibition and genetic silencing of ETC complex I suppressed IL-17A-induced proliferation in vitro. Altogether, our data reveal the role of IL-17A signaling in the metabolic axis during T cell lymphoma progression and identify the IL-17A-ETC complex I axis as a potential therapeutic target providing mechanistic insights behind IL-17A-mediated metabolic rewiring.",
+      "summary": "The researchers found that the inflammatory molecule IL‑17A, which is unusually high in cutaneous T‑cell lymphoma, drives cancer‑cell growth by boosting a key part of the cell’s energy‑producing machinery called mitochondrial complex I. Blocking the IL‑17A receptor or inhibiting complex I reduced the lymphoma cells’ energy production and stopped them from proliferating, suggesting this pathway could be a new treatment target.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-01",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "MED:42615645",
       "pmid": "42615645",
       "doi": "10.1111/jdv.70674",
@@ -3464,6 +3755,7 @@
       "summary_by": "none",
       "first_seen": "2026-11-10",
       "pub_types": [
+        "brief-report",
         "Journal Article"
       ],
       "kind": "case",
@@ -3586,6 +3878,7 @@
       "summary_by": "groq",
       "first_seen": "2026-11-10",
       "pub_types": [
+        "research-article",
         "Journal Article"
       ],
       "kind": "research",
@@ -9532,238 +9825,6 @@
       "kind": "case",
       "stanford": false,
       "vet": false
-    },
-    {
-      "id": "MED:41105046",
-      "pmid": "41105046",
-      "doi": "10.1097/dad.0000000000003155",
-      "title": "Histopathologic Spectrum of Primary Cutaneous T-Cell Lymphomas: Insights From a Vietnamese Case Series.",
-      "authors": "Tran GH, Nguyen TT, Luong KA, Le TN.",
-      "journal": "The American Journal of dermatopathology",
-      "date": "2025-10-17",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41105046/",
-      "abstract": "BackgroundPrimary cutaneous T-cell lymphomas (PCTCLs) are a rare and heterogeneous group of extranodal non-Hodgkin lymphomas originating from skin-homing T cells. Most current knowledge about PCTCLs is derived from Western populations, with limited data available from Southeast Asia, including Vietnam.ObjectiveTo characterize the clinical, histopathologic, and immunohistochemical features of PCTCLs in a cohort of Vietnamese patients.Materials and methodsA retrospective case series was conducted involving 39 PCTCL cases. Demographic and clinical data were collected from medical records and archived clinical images. Histopathologic and immunohistochemical evaluations were independently performed by 3 pathologists, following the fifth edition of the WHO Classification of Haematolymphoid Tumours.ResultsSubcutaneous panniculitis-like T-cell lymphoma was most frequent (36%), followed by mycosis fungoides (MF, 28%) and primary cutaneous anaplastic large cell lymphoma (pcALCL, 15%). Subcutaneous panniculitis-like T-cell lymphoma predominantly affected young women, whereas MF and pcALCL occurred in older adults (median age, 64 years). Beyond canonical clinicopathologic features, notable findings included high rates of Pautrier microabscesses and eosinophilic infiltration in MF (each 73%), 1 ulcerated MF case, and 1 pcALCL with a CD4-/CD8- phenotype.ConclusionsAlthough clinicopathologic features largely aligned with established diagnostic criteria, several differences from international series were observed. These disparities likely reflect delayed diagnosis, referral bias toward more severe disease, and broader systemic and cultural factors in Vietnam, and constrained availability of advanced diagnostic assays, underscoring the need to strengthen clinicopathologic integration and expand access to specialized care.",
-      "summary": "This study examined 39 Vietnamese patients with primary cutaneous T‑cell lymphoma, describing their symptoms, skin biopsy findings, and immune‑cell markers. The most common type was subcutaneous panniculitis‑like T‑cell lymphoma, mainly in young women, while mycosis fungoides and primary cutaneous anaplastic large cell lymphoma were seen more in older adults. Compared to Western reports, the Vietnamese cases showed some differences—likely due to later diagnosis and limited advanced testing—underscoring the need for better integrated care and access to specialized diagnostics.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41031482",
-      "pmid": "41031482",
-      "doi": "10.1111/jdv.70042",
-      "title": "Allogeneic haematopoietic cell transplant in cutaneous T-cell lymphomas: Recommendations from the EBMT PH&G Committee.",
-      "authors": "Damaj G, de Masson A, Dreger P, Bazarbachi A, Berning P, Duarte RF, Fox CP, Guenova E, Hermine O, Kyriakou C, Tanase A, Tournilhac O, Jurczak W, Karsten IE, Quoc SN, Serroukh Y, Stella F, Wulf G, Sureda A, Papadavid E, Ortiz-Romero PL, Ruggeri A, Sánchez-Ortega I, Scarisbrick JJ, Yakoub-Agha I, Onida F, Schmitz N.",
-      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-      "date": "2025-10-01",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41031482/",
-      "abstract": "This manuscript provides expert recommendations on the role of allogeneic haematopoietic cell transplantation (allo-HCT) for cutaneous T-cell lymphoma (CTCL), specifically mycosis fungoides (MF) and Sezary syndrome (SS). Critical aspects such as patient selection, timing, and bridging therapy are addressed, as well as donor source, conditioning regimens and post-transplant management. These consensus guidelines are based on a thorough literature review and discussions among leading dermatologists and haematologists. These recommendations aim to harmonize clinical practice towards improving patient outcomes in these rare but aggressive lymphomas. It is of critical importance to consider allo-HCT early in the management of eligible patients with high-risk disease. Advanced stage, large-cell transformation, relapsed or refractory disease following systemic treatment, and N3-stage lymph node involvement are indicators that should trigger consultation with a transplant haematologist in parallel with a donor search. Early interaction between dermatologists and transplant haematologists is vital to avoiding delays, which can significantly impact post-transplant outcomes and survival.",
-      "summary": "This paper gives expert guidelines on using allogeneic stem‑cell transplants for rare skin lymphomas such as mycosis fungoides and Sezary syndrome. It recommends that patients with advanced disease, large‑cell transformation, relapse after treatment, or extensive lymph node involvement be referred early for transplant evaluation and donor search. Close collaboration between skin doctors and transplant specialists can help avoid delays that worsen outcomes.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Practice Guideline",
-        "review-article",
-        "Review",
-        "Journal Article"
-      ],
-      "kind": "review",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41025752",
-      "pmid": "41025752",
-      "doi": "10.1111/ddg.15897",
-      "title": "Brentuximab vedotin and radiotherapy for CD30-positive cutaneous T-cell lymphoma - a retrospective multicenter analysis.",
-      "authors": "Schummer P, Glatzel C, Schrüfer P, Lawrenz I, Dobos G, Wehkamp U, Hüning S, Stranzenbach R, Nicolay JP, Goebeler M, Wobser M.",
-      "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
-      "date": "2025-09-30",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41025752/",
-      "abstract": "Background and objectivesWhile brentuximab vedotin (BV) and radiotherapy (RTx) are established treatment options for CD30-positive cutaneous T-cell lymphoma (CTCL), data on their simultaneous or sequential use regarding efficacy and tolerability remain scarce. In this retrospective analysis, we evaluated the combination of BV and RTx in patients with CD30-positive CTCL.Patients and methodsWe included 14 CD30-positive CTCL patients from six German cancer centers receiving BV; RTx was initiated within a timeframe of 3 months prior/after BV treatment. RTx was mainly applied as a low-dose scheme.ResultsAdverse events of any grade occurred in 71% of patients, most commonly peripheral neuropathy, neutropenia, and radiodermatitis. Thirteen patients achieved a complete or partial remission as best overall response, however, 50% of all patients showed disease progression. At a median follow-up of 14.4 months, median progression-free survival was 12.0 months, with a 1-year rate of 34.0%.ConclusionsThe simultaneous or sequential use of RTx during BV treatment was feasible and well tolerated. Future randomized investigations are needed to identify the benefits of this combination treatment regimen as well as adequate dosing of BV and RTx in a prospective manner.",
-      "summary": "The study examined whether giving brentuximab vedotin (a drug that targets the CD30 protein on lymphoma cells) together with low‑dose radiotherapy is safe and effective in 14 patients with CD30‑positive cutaneous T‑cell lymphoma. Most patients tolerated the combination, with 13 of 14 showing a partial or complete response, but about half still experienced disease progression within a year. The authors conclude that the combo appears feasible and well‑tolerated, yet larger, prospective trials are needed to determine the optimal dosing and real benefit.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Multicenter Study",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:40976648",
-      "pmid": "40976648",
-      "doi": "10.1111/vde.70029",
-      "title": "Clinical, Histopathological and Molecular Characterisation of Canine Epitheliotropic Cutaneous T-Cell Lymphoma With Cytotoxic Interface Dermatitis: A Retrospective Case Series.",
-      "authors": "Smith L, Banovic F, Pariser M, Trainor K.",
-      "journal": "Veterinary dermatology",
-      "date": "2025-09-21",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40976648/",
-      "abstract": "BackgroundApoptotic keratinocytes have been described with canine epitheliotropic cutaneous T-cell lymphoma (eCTCL) without further detailed characterisation of this feature.Hypothesis/objectivesThis study aims to characterise confirmed eCTCL cases enriched with apoptotic keratinocytes as a novel cytotoxic variant of canine eCTCL.AnimalsCanine eCTCL cases from a veterinary pathology diagnostic laboratory database were searched from 2018 to 2024.Materials and methodsHaematoxylin and eosin-stained slides were examined for evidence of lymphocytes, apoptotic keratinocytes with lymphocytic satellitosis, and epitheliotropism in the lower half of the epidermis and adnexal structures by a board-certified veterinary pathologist. Immunohistochemical (IHC) staining for CD3 and CD20 was performed in addition to clinical follow-up with response to treatment, and PCR for Antigen Receptor Rearrangement (PARR) assay (T and B cell).ResultsSix cases with representative features were identified. Various breeds were affected with a median age of 10 years at presentation. Skin lesions included generalised crusting, scaling, erythema and erosions/ulcerations; mucocutaneous junctions were involved in three of six dogs. Histopathological results confirmed an interface cytotoxic pattern eCTCL in all cases, marked by lymphocytic epitheliotropism and apoptotic keratinocytes. IHC staining demonstrated > 90% strong CD3+ T-cell immunoreactivity in the epidermis and follicular epithelium in all cases. All six confirmed cases showed clonality for the T-cell receptor gene using PARR analysis.Conclusions and clinical relevanceThis cytotoxic variant of canine eCTCL clinically and histologically can resemble other cutaneous diseases with cytotoxic dermatitis (e.g., hyperkeratotic erythema multiforme). IHC and clonality testing and monitoring response to treatment may be necessary for definitive diagnosis.",
-      "summary": "The study examined dogs with a rare type of skin lymphoma that shows many dying skin cells (apoptotic keratinocytes). Researchers found that all six dogs had a distinctive pattern of immune cells—mostly T cells—in the skin and that a genetic test confirmed the presence of a single clone of T cells, proving the lymphoma. These results show that this cytotoxic variant can look like other skin diseases, so special staining and clonality testing are needed to diagnose it accurately.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": true
-    },
-    {
-      "id": "MED:40970830",
-      "pmid": "40970830",
-      "doi": "10.1111/ddg.15865",
-      "title": "Bacterial skin colonization and systemic antibiotic treatment in patients with cutaneous T-cell lymphoma.",
-      "authors": "Wang H, Li S, Wen Y, Chen Z, Lyu B, Wang Y, Sun J.",
-      "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
-      "date": "2025-09-19",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40970830/",
-      "abstract": "Background and objectivesBacterial colonization, particularly by Staphylococcus aureus (SA), is prevalent on the skin of patients with primary cutaneous T-cell lymphoma (CTCL). This study aimed to investigate risk factors for cutaneous bacterial and Staphylococcus aureus colonization and to evaluate their impact, together with systemic antibiotic use, on the prognosis of patients with CTCL.MethodsThis retrospective study included 113 CTCL patients who underwent skin swab testing at Peking University First Hospital from 2010 to 2024.ResultsEighty-five patients (75.2%) tested positive for bacterial skin colonization (SA, 60.2%). Ulcerated lesions significantly increased the likelihood of a positive result in bacterial/SA skin cultures (multivariate analysis). Additionally, advanced stages, the presence of tumors, erythroderma, lymphopenia, and eosinophilia were associated with an increased risk of positive skin cultures (Univariate analysis). Cox regression analysis indicated that skin bacterial/SA colonization and antibiotic intervention, were not correlated with overall survival (p > 0.05).ConclusionsThis retrospective study presents data on the prevalence of bacterial skin colonization in Asian CTCL patients. Ulcerated lesions emerged as the most significant risk factor associated with cutaneous bacterial/SA colonization. In Asian patients with CTCL, neither bacterial or Staphylococcus aureus skin colonization was associated with a poorer prognosis, nor did short-term systemic antibiotic therapy improve outcomes.",
-      "summary": "The study examined how often skin bacteria, especially Staphylococcus aureus, colonize patients with cutaneous T‑cell lymphoma (CTCL) and whether this affects their survival or benefits from antibiotics. It found that most patients had bacterial colonization—particularly when skin lesions ulcerated or the disease was advanced—but having bacteria on the skin did not worsen overall survival, and short‑term systemic antibiotics did not improve outcomes.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:40900230",
-      "pmid": "40900230",
-      "doi": "10.1007/s00428-025-04244-w",
-      "title": "Skin manifestations uncover underlying Follicular helper T-cell lymphoma, angioimmunoblastic-type in an immunosuppressed patient.",
-      "authors": "García ML, Manso R, Castro JT, Pascual LP, Cillán SR, Morillo D, Hernaez JCC, Climent F, Requena L, Pinilla SMR, de la Pinta FJD.",
-      "journal": "Virchows Archiv : an international journal of pathology",
-      "date": "2025-09-03",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40900230/",
-      "abstract": "In the context of immunosuppression, most lymphoproliferative disorders are of B-cell origin and associated with Epstein-Barr virus (EBV). Follicular Helper T-cell Lymphoma, Angioimmunoblastic type (AITL) is the most frequently encountered T-cell lymphoma subtype. We present a challenging AITL case, initially misinterpreted as a polymorphic EBV + B-cell lymphoma, in a 62-year-old woman with a history of rheumatoid arthritis treated with multiple immunosuppressive agents. Over several years, she developed varied cutaneous manifestations with distinct histopathological infiltration patterns, prompting a diagnostic reassessment. Molecular studies demonstrated T-cell clonality, and RHOA and TET2 mutations, supporting the diagnosis of AITL with associated EBV + B-cell expansion. Notably, the presence of epidermotropic EBV + B-cell infiltrates masked the underlying T-cell neoplasm. This case underscores the importance of integrating histopathological, clinical, and molecular data, and highlights the diagnostic and biological complexity of AITL, particularly when it arises in the setting of immune dysregulation and exhibits features overlapping with EBV-driven B-cell proliferations.",
-      "summary": "The report describes a 62‑year‑old woman on strong immune‑suppressing drugs who developed a range of skin rashes that were first thought to be an EBV‑driven B‑cell lymphoma, but deeper testing showed she actually had a T‑cell lymphoma called angioimmunoblastic T‑cell lymphoma (AITL). Genetic analysis revealed mutations (RHOA and TET2) and a clonal T‑cell population, confirming the T‑cell cancer even though EBV‑infected B‑cells in the skin were hiding it. The case highlights that in immunosuppressed patients, skin lesions can mask an underlying T‑cell lymphoma and that combining tissue, clinical, and molecular clues is essential for accurate diagnosis.",
-      "summary_by": "groq",
-      "first_seen": "2026-07-20",
-      "pub_types": [
-        "Journal Article",
-        "Case Reports"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:40859654",
-      "pmid": "40859654",
-      "doi": "10.4274/tjh.galenos.2025.2025.0193",
-      "title": "Clinical and Prognostic Features of Erythrodermic Cutaneous T-Cell Lymphoma: A Retrospective Study of 35 Patients",
-      "authors": "Şanlı H, Erol Mart HM, Çağlar D, Bayındır Aydemir HB, Öktem A, Akay BN.",
-      "journal": "Turkish journal of haematology : official journal of Turkish Society of Haematology",
-      "date": "2025-08-27",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40859654/",
-      "abstract": "ObjectiveErythrodermic cutaneous T-cell lymphomas (E-CTCLs), including erythrodermic mycosis fungoides (E-MF) and Sezary syndrome (SS), are aggressive and rare variants of CTCL with overlapping clinical and pathological features. Differentiating between E-MF and SS is often challenging due to non-specific symptoms and shared diagnostic criteria. This study aimed to evaluate clinical and laboratory features, progression patterns, prognostic indicators, and survival outcomes in E-CTCL patients, comparing subgroups of E-MF, de novo SS, and secondary SS.Materials and methodsA total of 35 patients with E-CTCL were analyzed (6 with E-MF, 15 with de novo SS, 14 with secondary SS). Comprehensive evaluations encompassed clinical and histopathological data, tumor-lymph node-metastasis-blood staging, flow cytometry findings, laboratory parameters, and survival outcomes. Statistical analyses included Kaplan-Meier survival estimates and Cox regression models.ResultsMost patients were male (74.3%) and presented with advanced-stage disease (60%). Elevated serum lactate dehydrogenase and beta-2 microglobulin levels were common, particularly in cases of B2 blood involvement. Female sex and eosinophilia were independent predictors of mortality. Lymph node involvement was associated with rapid progression to erythroderma. No significant survival differences were observed among the E-MF, de novo SS, and secondary SS subgroups.ConclusionE-CTCL remains a diagnostic and therapeutic challenge. Female sex and eosinophilia emerged as key independent prognostic indicators in our study. While survival rates did not significantly differ between the E-MF and SS subgroups, the overall prognosis was poor. Larger prospective studies are needed to refine prognostic models and treatment strategies.",
-      "summary": "This study reviewed 35 patients with the aggressive, red‑skin form of cutaneous T‑cell lymphoma, comparing those with erythrodermic mycosis fungoides, de novo Sezary syndrome, and secondary Sezary syndrome. Researchers found that women and patients with high eosinophil counts (a type of white blood cell) had a higher risk of death, while overall survival was similar across the three disease subtypes. The findings highlight the need for larger studies to improve risk prediction and treatment.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:40748748",
-      "pmid": "40748748",
-      "doi": "10.1111/febs.70208",
-      "title": "CRISPR-Cas9 screen reveals that inhibition of enhancer of zeste homolog 2 sensitizes malignant T cells to dimethyl-fumarate-induced cell death.",
-      "authors": "Teubner JP, Tümen D, Kandulski A, Heumann P, Mester P, Aschenbrenner E, Pollinger K, Gunckel M, Volz B, Hein T, Beltzig PL, Tengler L, Voll F, Kreutz M, Kunst C, Nicolay JP, Müller M, Gülow K.",
-      "journal": "The FEBS journal",
-      "date": "2025-08-01",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40748748/",
-      "abstract": "Constitutive activation of the nuclear factor kappa-light-chain-enhancer of activated B cells (NF-κB) pathway is a hallmark of many lymphocyte-associated cancers, including cutaneous T-cell lymphoma (CTCL) and its leukemic variant, the Sézary syndrome. Dimethyl fumarate (DMF) has been identified as a promising NF-κB-targeted therapy and has shown positive outcomes in a phase II clinical trial involving patients with Sézary syndrome. However, limited responsiveness remains a significant challenge. Through a genome-wide clustered regularly interspaced short palindromic repeats (CRISPR)-Cas9 screen, we identified enhancer of zeste homolog 2 (EZH2; also known as histone-lysine N-methyltransferase) as a critical target for enhancing DMF-induced cell death. EZH2, the catalytic subunit of Polycomb Repressive Complex 2 (PRC2), is responsible for the methylation of histone H3 (H3K27). Combining DMF with the US Food and Drug Administration (FDA)-approved EZH2 inhibitor tazemetostat significantly increases cell death in patient-derived CTCL cells, offering a promising strategy to improve therapeutic outcomes and overcome limited responsiveness to DMF.",
-      "summary": "Researchers used a genome‑wide CRISPR‑Cas9 screen to identify genes that make malignant T cells more vulnerable to dimethyl fumarate (DMF), a drug that targets an inflammation pathway common in cutaneous T‑cell lymphoma (CTCL). They found that blocking the protein EZH2—an enzyme that normally silences genes by adding",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:40369290",
-      "pmid": "40369290",
-      "doi": "10.1007/s00066-025-02408-w",
-      "title": "Implementing total skin electron irradiation in radiotherapy: a structured change management approach.",
-      "authors": "Baehr A, Grohmann M, Platz V, Booken N, Petersen C.",
-      "journal": "Strahlentherapie und Onkologie : Organ der Deutschen Rontgengesellschaft ... [et al]",
-      "date": "2025-05-14",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40369290/",
-      "abstract": "BackgroundTotal skin electron irradiation (TSEI) is a specialized radiotherapy technique used to treat cutaneous T‑cell lymphoma, including mycosis fungoides and Sézary syndrome. Despite its clinical benefits, TSEI is rarely implemented in clinical practice due to significant technical and organizational challenges. This study explores a structured approach to integrating TSEI into clinical routines by applying a comprehensive change management framework in a German radiotherapy department.MethodsThe implementation process was based on Kotter's eight-step change management model and carried out from 2022 to 2024 by a multidisciplinary team. Key steps included creating a sense of urgency, forming a guiding coalition, developing and communicating a clear vision, and pilot testing to generate short-term successes. A dynamic stakeholder analysis was conducted to continuously identify and manage factors that could promote or hinder the change.ResultsThe structured approach facilitated integration of TSEI into routine practice. The project enabled comprehensive staff training, adaptation of technical workflows, and development of necessary protocols and equipment. Key milestones were achieved, including initial patient treatments and positive staff feedback, demonstrating the method's feasibility and acceptance. The stakeholder analysis was instrumental in reducing apprehensions and maintaining alignment among team members.ConclusionThis study demonstrates that a structured change management approach is effective in integrating complex techniques like TSEI into clinical practice. The findings highlight that a systematic framework can help to overcome organizational and technical challenges, thereby enhancing patient care and operational efficiency. Future efforts should continue to employ structured methodologies for the sustainable integration of new medical technologies.",
-      "summary": "This study examined how to bring a specialized skin‑treating radiation technique called total skin electron irradiation (TSEI) into everyday use in a German cancer center. Using a step‑by‑step change‑management plan, the team trained staff, adjusted equipment, and ran pilot treatments, showing that the method can be successfully added to routine care and is well received by clinicians. The key takeaway is that a structured approach helps overcome technical and organizational hurdles, making advanced treatments more accessible to patients.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "brief-report",
-        "Research Support, Non-U.S. Gov't",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:40065681",
-      "pmid": "40065681",
-      "doi": "10.1111/jdv.20638",
-      "title": "Haematopoietic stem cell transplant in cutaneous T-cell lymphomas: A multicentre propensity-score matched study.",
-      "authors": "Bejarano L, Grau-Pérez M, Paíno-Román M, Muret MPG, Morillo M, Muniesa C, Torre-Castro J, Estrach MT, Díez EA, Belloso RML, Peñate Y, Martínez-Mera C, Botella-Estrada R, Eceiza MJM, Ortiz Romero PL, Blanes M, Fernández-de-Misa R, Prieto-Torres L, Amer MEP, Iznardo H, Moreno-Vílchez C, Servitje O, García-Doval I, Cañueto J.",
-      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-      "date": "2025-03-11",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40065681/",
-      "abstract": "BackgroundAdvanced cutaneous T-cell lymphomas (CTCL) are rare, generally refractory to therapeutic options, and have a poor prognosis. Haematopoietic stem cell transplantation (HSCT), mainly allogeneic HSCT (allo-HSCT), is considered a potentially curative option in CTCL refractory to other therapies. However, around half of patients relapse, and allo-HSCT is associated with significant adverse events. The available evidence on the usefulness of HSCT in CTCL generally comes from isolated cases and case series with a limited number of patients.ObjectivesOur aim was to evaluate the outcome of patients undergoing HSCT for advanced primary CTCL in Spain in a real-world environment and to compare their survival with that of similar patients who did not receive HSCT.MethodsWe performed a retrospective observational study nested within the Primary Cutaneous Lymphoma Registry (RELCP) of the Spanish Academy of Dermatology and Venereology, collecting data on all patients receiving HSCT. Then, we performed propensity score matching (PSM) to pair HSCT patients with non-HSCT patients, adjusting for diagnosis, highest disease stage and age at diagnosis. We then performed survival analysis by means of Cox regression.ResultsOf 2848 patients included in the RELCP, 51 patients underwent HSCT. Thirty-six patients (70.6%) achieved a complete response and seven patients (13.7%) partial response. Relapse was developed by 56.9% of patients, and 39.2% died (19.6% due to disease progression and 15.7% due to HSCT complications, mainly graft-versus-host disease (GVHD) and sepsis). Overall survival (OS) after HSCT at 5 years was 58.9%. No differences in OS were found between HSCT and non-HSCT groups.ConclusionsWe did not observe a survival benefit among HSCT patients compared to non-HSCT patients within the RELCP cohort. This could be due to patients having received a mean of 6.3 lines of treatment before HSCT. Larger studies might help identify subgroups of patients who might benefit from HSCT.",
-      "summary": "Researchers examined 51 patients with advanced skin T‑cell lymphoma who received stem‑cell transplants in Spain and compared them to similar patients who did not get transplants. They found that the transplant group did not live longer than the non‑transplant group, with about 59 % alive after five years and a high relapse rate. The lack of benefit may be because",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Multicenter Study",
-        "Journal Article",
-        "Observational Study"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
     }
   ],
   "title": "CTCL Literature Tracker",
@@ -9771,30 +9832,30 @@
   "query_human": "cutaneous T-cell lymphoma · mycosis fungoides · Sézary syndrome (CTCL)",
   "source": "Europe PMC (PubMed / MEDLINE + preprints)",
   "stats": {
-    "total": 398,
-    "new_this_run": 15,
-    "archived": 0,
+    "total": 400,
+    "new_this_run": 12,
+    "archived": 10,
     "awaiting_summary": 0
   },
-  "updated": "2026-11-24T00:51:29Z",
+  "updated": "2026-12-01T03:51:41Z",
   "overview": {
     "bullets": [
-      "New targeted drugs like mogamulizumab, brentuximab vedotin, and topical chlormethine can shrink tumors, but they may cause serious side effects such as liver problems or graft‑versus‑host disease, so close monitoring is essential.",
-      "Doctors are getting better at spotting early disease using special stains (TRBC1, TCRα) and single‑cell analyses, which can catch cancers that standard DNA tests miss.",
-      "The skin’s immune environment and even the gut microbiome influence how well treatments work, suggesting that therapies that reshape these surroundings (e.g., phototherapy, interferon‑α) may improve outcomes.",
-      "When the disease returns after a transplant or a second round of therapy, response rates drop and survival is limited, highlighting the need for personalized treatment plans and early referral for stem‑cell transplant when appropriate.",
-      "Practical realities matter: many patients travel long distances for radiation, and quality‑of‑life concerns often outweigh pure survival goals, so treatment choices should balance effectiveness with convenience and personal priorities."
+      "New targeted drugs such as brentuximab vedotin, mogamulizumab, JAK‑inhibitors, HDAC inhibitors and topical chlormethine are showing higher response rates, but they can cause serious side effects like liver problems or graft‑versus‑host disease, so close monitoring is essential.",
+      "A simple skin‑stain called TRBC1 and newer blood‑based tests are now better at confirming whether a skin rash is true CTCL or a harmless inflammation, helping doctors start treatment earlier.",
+      "Large‑scale single‑cell studies reveal that CTCL actually consists of several molecular sub‑types, each with a distinct immune environment, which explains why patients respond differently to the same therapy.",
+      "Research links an unhealthy gut microbiome and low‑oxygen (hypoxia) gene activity to weaker immune control of the cancer, suggesting that diet, probiotics or drugs that modify these pathways might become useful adjuncts.",
+      "Social factors matter: older age, Black or Hispanic ethnicity, Medicaid coverage and treatment at non‑academic centers are tied to later‑stage diagnoses, highlighting the need for better access to specialist care and early skin checks."
     ],
-    "generated": "2026-11-24",
-    "n_papers": 398,
+    "generated": "2026-12-01",
+    "n_papers": 400,
     "n_used": 30,
     "by": "groq"
   },
   "coverage": {
     "window_days": 120,
-    "from": "2026-07-27",
-    "core_hits": 175,
-    "mention_hits": 21,
-    "checked": "2026-11-24"
+    "from": "2026-08-03",
+    "core_hits": 160,
+    "mention_hits": 18,
+    "checked": "2026-12-01"
   }
 }
