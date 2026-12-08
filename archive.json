@@ -1,6 +1,122 @@
 {
   "papers": [
     {
+      "id": "MED:41236113",
+      "pmid": "41236113",
+      "doi": "10.1111/cas.70251",
+      "title": "NF-κB Is a Potential Therapeutic Target for Histone Deacetylase Inhibitor-Resistant Cutaneous T-Cell Lymphoma.",
+      "authors": "Takahashi Y, Kitadate A, Iwama S, Kuroki W, Abe K, Yamada M, Ikeda S, Tagawa H, Wakui H, Hikida M, Takahashi N.",
+      "journal": "Cancer science",
+      "date": "2025-11-14",
+      "year": 2025,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41236113/",
+      "abstract": "Histone deacetylase inhibitors, such as vorinostat, show promise as treatment for T-cell lymphomas including cutaneous T-cell lymphoma. However, the emergence of resistance ultimately leads to disease relapse. To elucidate the underlying mechanisms and identify potential countermeasures, we established histone deacetylase inhibitor-resistant cutaneous T-cell lymphoma cell lines by prolonged exposure to vorinostat. We then comprehensively profiled gene expression in these cell lines by using microarrays and in silico analytical approaches. We identified 83 genes that were significantly upregulated in the resistant cell lines. Subsequent enrichment analyses using ChIP-Atlas and Enrichr revealed that these genes are regulated by particular transcription factors, including RELA/p65, GATA3, and EP300, of which RELA (p65) exhibited the highest composite score. RELA is a key subunit of the NF-κB complex, which is involved in inflammation, cell survival, and proliferation. We demonstrated marked upregulation and nuclear enrichment of p65 and pronounced NF-κB pathway activation in the histone deacetylase inhibitor-resistant cells. The mechanism involved acetylation-mediated inhibition of p65 ubiquitination, which resulted in protein stabilization and enhanced transcriptional activity. Histone deacetylase inhibitor-resistant cell lines displayed heightened sensitivity to inhibition of the NF-κB pathway by bortezomib and dimethyl fumarate. These findings implicate aberrant NF-κB activation as a central driver of the emergence of histone deacetylase inhibitor resistance in cutaneous T-cell lymphoma. Ultimately, our results provide a strong rationale for exploring NF-κB inhibition as a therapeutic strategy to restore or enhance the efficacy of histone deacetylase inhibitor-based therapies, overcome histone deacetylase inhibitor resistance, and improve outcomes for patients with cutaneous T-cell lymphoma.",
+      "summary": "Researchers created cutaneous T‑cell lymphoma cells that no longer responded to the drug vorinostat and discovered that they had unusually high activity of NF‑κB, a protein complex that drives inflammation, cell survival and growth. Blocking NF‑κB with drugs such as bortezomib or dimethyl fumarate killed these resistant cells, suggesting that adding an NF‑κB inhibitor could restore the effectiveness of vorinostat in patients.",
+      "summary_by": "groq",
+      "first_seen": "2026-06-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false
+    },
+    {
+      "id": "MED:41224331",
+      "pmid": "41224331",
+      "doi": "10.1292/jvms.25-0185",
+      "title": "Suppressive effects on metastasis and tumor growth by the knockout of chemokine receptors in a canine cutaneous lymphoma model.",
+      "authors": "Kanei T, Murakami M, Yagi H, Ueda H, Mizuno T, Iwata M, Kamishina H, Maeda S.",
+      "journal": "The Journal of veterinary medical science",
+      "date": "2025-11-11",
+      "year": 2025,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41224331/",
+      "abstract": "Canine epitheliotropic cutaneous T-cell lymphoma (ECTCL) is a malignant neoplasm exhibiting various skin lesions. Metastasis to the lymph nodes and distant organs contributes to the poor prognosis of ECTCL; however, the underlying molecular mechanisms remain unclear. In the present study, the roles of chemokine receptors, such as CC chemokine receptor (CCR) 4 and CCR7, in the migration of tumor cells were examined using a canine cutaneous lymphoma model. Three mouse groups were prepared and xenografted with wild-type (WT), CCR4 knockout (KO), or CCR7KO canine ECTCL (EO-1) cells. The proportion of EO-1 cells in tissues and blood was significantly lower in the CCR4KO and CCR7KO groups than in the WT group. Only the iliac lymph node, a sentinel lymph node for the xenograft site, was enlarged with the infiltration of EO-1 cells in all groups. The size of the iliac lymph node was smaller in the KO groups than in the WT group. All mice developed a subcutaneous nodule at the xenograft site, which was smaller in the KO groups. In the cell proliferation assay, chemokine ligands stimulated an increase in EO-1 cells in the WT group, but not in the KO groups. These results suggest that CCR4 or CCR7 plays a vital role in the initial migration to sentinel lymph nodes and proliferation in a canine cutaneous lymphoma model.",
+      "summary": "Researchers gave mice a skin‑derived T‑cell lymphoma from dogs and compared normal tumor cells to cells lacking the movement‑guiding proteins CCR4 or CCR7. Tumors missing either receptor spread less to nearby lymph nodes, grew smaller, and did not respond to growth‑stimulating signals, showing that these receptors help the cancer cells migrate and multiply. The findings point to CCR4 and CCR7 as possible targets for slowing or stopping cutaneous T‑cell lymphoma spread.",
+      "summary_by": "groq",
+      "first_seen": "2026-06-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": true
+    },
+    {
+      "id": "MED:41204060",
+      "pmid": "41204060",
+      "doi": "10.1111/1346-8138.70037",
+      "title": "Japanese Dermatological Association Guidelines: Outlines of Japanese Guidelines for the Management of Primary Cutaneous Lymphomas 2025.",
+      "authors": "Hamada T, Sugaya M, Sakaida T, Hirai Y, Boki H, Shimauchi T, Hisamoto T, Kiyohara E, Fujii K, Sunagawa K, Ozaki S, Ohnishi K, Izutsu K, Shiratori S, Amagai R, Yonekura K, Iwata M, Miyagaki T, Koga H, Uchi H, Nakamura Y.",
+      "journal": "The Journal of dermatology",
+      "date": "2025-11-07",
+      "year": 2025,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41204060/",
+      "abstract": "Since the publication of the Japanese guidelines for the management of cutaneous lymphomas in 2020, the WHO classification of hematolymphoid neoplasms has been updated, and a number of novel systemic drugs for cutaneous T-cell lymphoma have been approved in Japan. In 2025, we revised the Japanese guidelines for the management of cutaneous lymphomas in consideration of recent advances in our understanding of the pathophysiology and classification of cutaneous lymphomas, together with the update in treatment strategies reflecting the advent of novel drugs. This revision was also conducted under the Japanese Dermatological Association's commission, incorporating expert reviews and public comments. In addition to a brief explanation of the epidemiology, diagnosis, staging system, prognosis, and management of the different types of cutaneous lymphomas, we herein provide recommendations for 12 clinical questions (CQs) regarding treatment options that may vary even among experts. A systematic review process and the selection of recommendations to individual CQs were conducted in accordance with the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) scheme by a multidisciplinary expert panel consisting of dermatologists, hematologists, and a radiation oncologist. In these guidelines, we present outlines of the revised Japanese guidelines for the management of cutaneous lymphomas.",
+      "summary": "The authors updated Japan’s official recommendations for diagnosing and treating primary cutaneous lymphomas, incorporating the latest WHO disease classification, new systemic drugs approved since 2020, and recent research on how these cancers develop. Using a systematic review method called GRADE, a panel of dermatologists, blood‑cancer doctors, and a radiation oncologist answered 12 key clinical questions to give clearer, evidence‑based guidance on staging, prognosis, and treatment choices. This revised guideline aims to standardize care across Japan and help clinicians choose the most appropriate therapies for patients with cutaneous T‑cell lymphoma.",
+      "summary_by": "groq",
+      "first_seen": "2026-06-29",
+      "pub_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "kind": "review",
+      "stanford": false,
+      "vet": false
+    },
+    {
+      "id": "MED:41195968",
+      "pmid": "41195968",
+      "doi": "10.1111/jdv.70154",
+      "title": "scRNA-Seq reveals anti-lymphoma immune responses in mogamulizumab-associated skin eruptions.",
+      "authors": "Meledathu S, Kurowski A, Naidu MP, Adalsteinsson J, Meehan SA, Alkon N, Port LR, Chennareddy S, Cohenour ER, Christensen G, Shulman J, Gulati N, Jonak C, Brunner PM.",
+      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+      "date": "2025-11-06",
+      "year": 2025,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41195968/",
+      "abstract": "BackgroundMogamulizumab is an anti-CCR4 therapeutic antibody approved for relapsed or refractory mycosis fungoides, Sézary syndrome and adult T-cell leukaemia/lymphoma. During treatment, a subset of patients develops a mogamulizumab-associated drug rash (MAR) that is associated with a better overall survival, but underlying mechanisms remain unclear. In addition, misinterpretation of MAR as cutaneous T-cell lymphoma (CTCL) progression can lead to unnecessary drug discontinuation.ObjectivesTo conduct a comprehensive molecular characterization of MAR.MethodsWe performed single-cell RNA sequencing of skin biopsies from 4 patients with MAR, compared to untreated erythrodermic CTCL (CTCL, n = 6) and healthy control (HC, n = 4) skin.ResultsCCR4 was primarily expressed in proliferating and non-proliferating malignant T-cell clones and FOXP3+ regulatory T cells in untreated CTCL, which were significantly decreased in MAR. The few residual malignant clones in MAR showed retained CCR4 expression, but decreases in the central memory markers SELL and CCR7, with upregulation of the MMP2 inhibitor TIMP2 and the tumour suppressor gene RUNX3, consistent with a more silenced immune phenotype. In parallel, polyclonal T cells in MAR lesions exhibited decreases in the exhaustion markers TIGIT and TOX, paralleled by upregulation of markers associated with cytotoxicity (GZMA) and anti-cancer properties (ZNF683). This increase in tumour suppressor and cytotoxicity genes potentially reflects an anti-lymphoma immune response within the MAR skin microenvironment.ConclusionsOur study provides novel insights into the molecular properties of residual malignant clones within MAR that appear silenced, surrounded by a putatively anti-tumor immune response.",
+      "summary": "Researchers used single‑cell RNA sequencing to examine skin rashes that appear during mogamulizumab therapy for cutaneous T‑cell lymphoma. They found that these rashes contain very few cancerous T cells and show a stronger anti‑tumor immune response, with immune cells expressing more cytotoxic and tumor‑suppressing genes. The study suggests the rash may actually help fight the lymphoma rather than signal disease progression.",
+      "summary_by": "groq",
+      "first_seen": "2026-06-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false
+    },
+    {
+      "id": "MED:41168136",
+      "pmid": "41168136",
+      "doi": "10.1111/cup.70005",
+      "title": "Primary Cutaneous Peripheral T-Cell Lymphoma With Follicular Helper T-Cell Phenotype.",
+      "authors": "Planella-Fontanillas N, Molina-Alvarez A, Colomo-Saperas L, Rovira R, Gonzàlez-Farré M, Barranco-Sanz C, Calvo X, Nadal-Pellisé C, Gallardo F, Pujol RM.",
+      "journal": "Journal of cutaneous pathology",
+      "date": "2025-10-30",
+      "year": 2025,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41168136/",
+      "abstract": "An otherwise healthy 82-year-old woman presented with recurrent, asymptomatic erythematous papulo-nodular lesions on the face and extremities. A skin biopsy revealed a dense, non-epidermotropic lymphohistiocytic infiltrate with granulomatous features and a mixed population of medium-sized atypical lymphoid cells and plasma cells. Immunohistochemistry demonstrated a predominant CD4+ T-cell population with a T-follicular helper (TFH) phenotype (PD1+, CXCL13+, BCL6+), admixed with EBV-negative monotypic B-cells. Clonality was confirmed for both T and B cells by BIOMED2 PCR, and a RHOA p.G17V mutation was identified. Next-generation sequencing revealed additional mutations in TET2 and DNMT3A. Complete staging studies showed no nodal or visceral involvement. A minimal circulating population (0.11%) of atypical CD4+ T-cells with surface CD3 loss and TFH markers was detected in peripheral blood. Based on clinical and histopathological findings, a diagnosis of primary cutaneous peripheral T-cell lymphoma with TFH phenotype (pcPTCL-TFH) was made. The patient also developed a cutaneous squamous cell carcinoma, in which a peritumoral TFH lymphoid infiltrate with the same clonal features was identified. This case illustrates the diagnostic complexity of pcPTCL-TFH and its potential overlap with systemic TFH-derived lymphomas, underscoring the need for molecular work-up and close clinical follow-up to detect possible extracutaneous progression.",
+      "summary": "The study reports an 82‑year‑old woman who developed red, painless bumps on her face and limbs that, on skin biopsy, were found to be a rare type of skin lymphoma made up mainly of CD4+ T cells that look like follicular helper T cells (cells that help B cells in lymph nodes). Genetic testing showed the cancer cells carried specific mutations (RHOA, TET2, DNMT3A) and that a tiny fraction of the same abnormal T cells were also present in her blood, suggesting the disease could spread beyond the skin. The authors emphasize that because this lymphoma can resemble other systemic T‑cell cancers, detailed",
+      "summary_by": "groq",
+      "first_seen": "2026-06-29",
+      "pub_types": [
+        "case-study",
+        "Journal Article",
+        "Case Reports"
+      ],
+      "kind": "case",
+      "stanford": false,
+      "vet": false
+    },
+    {
       "id": "MED:41105046",
       "pmid": "41105046",
       "doi": "10.1097/dad.0000000000003155",
@@ -233,5 +349,5 @@
       "vet": false
     }
   ],
-  "updated": "2026-12-01T03:51:41Z"
+  "updated": "2026-12-08T02:59:07Z"
 }

@@ -5,32 +5,48 @@
   "source": "Europe PMC (PubMed / MEDLINE + preprints)",
   "stats": {
     "total": 400,
-    "new_this_run": 12,
-    "archived": 10,
+    "new_this_run": 5,
+    "archived": 15,
     "awaiting_summary": 0
   },
-  "updated": "2026-12-01T03:51:41Z",
+  "updated": "2026-12-08T02:59:07Z",
   "overview": {
     "bullets": [
-      "New targeted drugs such as brentuximab vedotin, mogamulizumab, JAK‑inhibitors, HDAC inhibitors and topical chlormethine are showing higher response rates, but they can cause serious side effects like liver problems or graft‑versus‑host disease, so close monitoring is essential.",
-      "A simple skin‑stain called TRBC1 and newer blood‑based tests are now better at confirming whether a skin rash is true CTCL or a harmless inflammation, helping doctors start treatment earlier.",
-      "Large‑scale single‑cell studies reveal that CTCL actually consists of several molecular sub‑types, each with a distinct immune environment, which explains why patients respond differently to the same therapy.",
-      "Research links an unhealthy gut microbiome and low‑oxygen (hypoxia) gene activity to weaker immune control of the cancer, suggesting that diet, probiotics or drugs that modify these pathways might become useful adjuncts.",
-      "Social factors matter: older age, Black or Hispanic ethnicity, Medicaid coverage and treatment at non‑academic centers are tied to later‑stage diagnoses, highlighting the need for better access to specialist care and early skin checks."
+      "New drugs that target specific markers on the cancer cells—like brentuximab vedotin (CD30), mogamulizumab (CCR‑4), and JAK/STAT inhibitors—are showing higher response rates, but they can cause serious side effects such as liver problems or graft‑versus‑host disease, so close monitoring is essential.",
+      "Better lab tests, especially the TRBC1 stain and improved skin‑exam protocols, are helping doctors tell early‑stage disease apart from harmless skin changes and avoid misdiagnoses that can delay proper treatment.",
+      "Research shows that the tumor’s surrounding immune environment and even the gut microbiome influence how well treatments work, suggesting that future therapies may combine drugs with approaches that modify these ecosystems.",
+      "Large‑cell transformation and spread to other organs (brain, muscle, blood) remain the biggest warning signs of aggressive disease, underscoring the need for full‑body skin checks and regular blood monitoring even when skin looks stable.",
+      "International guidelines now recommend a step‑wise, personalized plan—starting with less toxic options like phototherapy or interferon, moving to targeted agents, and considering stem‑cell transplant for suitable patients—so treatment can be matched to where the disease is active (skin, blood, nodes)."
     ],
-    "generated": "2026-12-01",
+    "generated": "2026-12-08",
     "n_papers": 400,
     "n_used": 30,
     "by": "groq"
   },
   "coverage": {
     "window_days": 120,
-    "from": "2026-08-03",
-    "core_hits": 160,
+    "from": "2026-08-10",
+    "core_hits": 152,
     "mention_hits": 18,
-    "checked": "2026-12-01"
+    "checked": "2026-12-08"
   },
   "papers": [
+    {
+      "title": "Mycosis Fungoides With Large Cell Transformation Miscategorized as Primary Cutaneous Anaplastic Large Cell Lymphoma Before Correlation With Complete Skin Exam: A Report of 3 Cases.",
+      "journal": "Journal of cutaneous pathology",
+      "date": "2026-12-06",
+      "first_seen": "2026-12-08",
+      "kind": "case",
+      "stanford": false
+    },
+    {
+      "title": "Mycosis fungoides with large-cell transformation metastatic to the central nervous system.",
+      "journal": "Journal of hematopathology",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-08",
+      "kind": "case",
+      "stanford": false
+    },
     {
       "title": "Nocardiosis in the COVID-19 Era: A Narrative Review of Pathogenesis, Clinical Challenges, and the Gut-Lung Axis.",
       "journal": "MicrobiologyOpen",
@@ -314,11 +330,27 @@
       "backfill": true
     },
     {
+      "title": "Letter of Thanks for UEG Week 2026 Reviewers",
+      "journal": "United European gastroenterology journal",
+      "date": "2026-11-01",
+      "first_seen": "2026-12-08",
+      "kind": "research",
+      "stanford": false
+    },
+    {
       "title": "FoxP3+ Regulatory T-Cells in Canine Cutaneous Lymphoma and Their Role in Immune Modulation.",
       "journal": "In vivo (Athens, Greece)",
       "date": "2026-11-01",
       "first_seen": "2026-11-02",
       "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Mycosis Fungoides With Skeletal Muscle Invasion: A Rare Aggressive Presentation With Fatal Outcome.",
+      "journal": "Cureus",
+      "date": "2026-10-31",
+      "first_seen": "2026-12-08",
+      "kind": "case",
       "stanford": false
     },
     {
@@ -1061,6 +1093,14 @@
       "backfill": true
     },
     {
+      "title": "Absence of Cutaneous T-Cell Lymphoma Diagnoses Among Dupilumab-Treated Eosinophilic Esophagitis Patients in a National Real-World Cohort.",
+      "journal": "Foregut (Thousand Oaks, Calif.)",
+      "date": "2026-09-02",
+      "first_seen": "2026-12-08",
+      "kind": "research",
+      "stanford": false
+    },
+    {
       "title": "Ropeginterferon-α2b in mycosis fungoides and Sézary syndrome: Safety and efficacy in 41 patients.",
       "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
       "date": "2026-09-02",
@@ -1233,7 +1273,7 @@
       "journal": "The Australasian journal of dermatology",
       "date": "2026-08-31",
       "first_seen": "2026-11-10",
-      "kind": "research",
+      "kind": "case",
       "stanford": false,
       "backfill": true
     },
@@ -3477,46 +3517,6 @@
       "date": "2025-12-01",
       "first_seen": "2026-06-29",
       "kind": "review",
-      "stanford": false
-    },
-    {
-      "title": "NF-κB Is a Potential Therapeutic Target for Histone Deacetylase Inhibitor-Resistant Cutaneous T-Cell Lymphoma.",
-      "journal": "Cancer science",
-      "date": "2025-11-14",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Suppressive effects on metastasis and tumor growth by the knockout of chemokine receptors in a canine cutaneous lymphoma model.",
-      "journal": "The Journal of veterinary medical science",
-      "date": "2025-11-11",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Japanese Dermatological Association Guidelines: Outlines of Japanese Guidelines for the Management of Primary Cutaneous Lymphomas 2025.",
-      "journal": "The Journal of dermatology",
-      "date": "2025-11-07",
-      "first_seen": "2026-06-29",
-      "kind": "review",
-      "stanford": false
-    },
-    {
-      "title": "scRNA-Seq reveals anti-lymphoma immune responses in mogamulizumab-associated skin eruptions.",
-      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-      "date": "2025-11-06",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Primary Cutaneous Peripheral T-Cell Lymphoma With Follicular Helper T-Cell Phenotype.",
-      "journal": "Journal of cutaneous pathology",
-      "date": "2025-10-30",
-      "first_seen": "2026-06-29",
-      "kind": "case",
       "stanford": false
     }
   ]
