@@ -5,63 +5,148 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CTCL Literature Tracker · hlash99</title>
 <style>
-  :root{--bg:#0f1115;--surface:#171a21;--surface2:#1e222b;--line:#272c36;--ink:#e9ecf1;--muted:#9aa3af;--accent:#6ea8fe;--new:#3ad29f;--pre:#e0a458;}
-  @media (prefers-color-scheme: light){
-    :root{--bg:#f6f7f9;--surface:#ffffff;--surface2:#f0f2f5;--line:#e3e6ea;--ink:#1a1d21;--muted:#5f6772;--accent:#185FA5;--new:#13855f;--pre:#9a6411;}
-  }
+  /* Dark "dazzle" look shared with the San Carlos review tracker. Accent: teal. */
+  :root{--bg:#070d17;--surface:rgba(16,27,43,.72);--surface2:rgba(22,39,60,.8);--line:rgba(255,255,255,.08);--ink:#eef4fc;--muted:#8fa6bd;
+    --accent:#3ec9c4;--accent2:#5eead4;--sky:#38bdf8;--violet:#8b7bff;--new:#4ade80;--pre:#e0a458;
+    --glass:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}
+  @property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
   *{box-sizing:border-box}
+  html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
-  a{color:var(--accent);text-decoration:none}
+    background:transparent;color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden;min-height:100vh}
+  /* slow-drifting aurora behind everything (transform-only, cheap on a phone) */
+  .aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+  .aurora i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;opacity:.55;will-change:transform}
+  .aurora i:nth-child(1){left:-25vmax;top:-30vmax;background:radial-gradient(circle,rgba(62,201,196,.32),transparent 62%);animation:drift1 26s ease-in-out infinite alternate}
+  .aurora i:nth-child(2){right:-30vmax;top:-20vmax;background:radial-gradient(circle,rgba(56,189,248,.22),transparent 62%);animation:drift2 32s ease-in-out infinite alternate}
+  .aurora i:nth-child(3){left:-10vmax;bottom:-40vmax;background:radial-gradient(circle,rgba(139,123,255,.2),transparent 62%);animation:drift3 38s ease-in-out infinite alternate}
+  @keyframes drift1{to{transform:translate(18vmax,22vmax) scale(1.15)}}
+  @keyframes drift2{to{transform:translate(-20vmax,26vmax) scale(.9)}}
+  @keyframes drift3{to{transform:translate(24vmax,-18vmax) scale(1.2)}}
+
+  a{color:#7fdcd8;text-decoration:none}
   a:hover{text-decoration:underline}
-  .wrap{max-width:900px;margin:0 auto;padding:40px 20px 90px}
-  .crumb{font-size:13px;color:var(--muted);margin-bottom:8px}
-  h1{font-size:28px;margin:0 0 4px;font-weight:700;letter-spacing:-.5px}
+  .wrap{max-width:900px;margin:0 auto;padding:34px 20px 90px;position:relative}
+  .crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .crumb a{color:var(--muted);transition:color .12s}
+  .crumb a:hover{color:var(--accent);text-decoration:none}
+  h1{font-size:30px;margin:0 0 6px;font-weight:800;letter-spacing:-.6px;line-height:1.15}
+  h1 .ico{display:inline-block;animation:bob 3.4s ease-in-out infinite;filter:drop-shadow(0 4px 14px rgba(62,201,196,.5))}
+  @keyframes bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-4px) rotate(6deg)}}
+  .grad{background:linear-gradient(92deg,#fff 0%,#c9f5f1 32%,var(--accent) 60%,var(--sky) 82%,var(--violet) 100%);
+    background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+    animation:sheen 9s ease-in-out infinite alternate}
+  @keyframes sheen{to{background-position:100% 0}}
   .sub{color:var(--muted);margin:0;font-size:14.5px}
-  .kpis{display:flex;gap:26px;flex-wrap:wrap;margin:18px 0 4px}
-  .kpi .v{font-size:22px;font-weight:700;line-height:1.1}
-  .kpi .l{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
-  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:26px 0 6px}
-  input[type=search]{flex:1;min-width:180px;background:var(--surface);border:1px solid var(--line);
-    border-radius:10px;padding:9px 12px;color:var(--ink);font-size:14px;outline:none}
-  input[type=search]:focus{border-color:var(--accent)}
-  .seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
-  .seg button{background:var(--surface);color:var(--muted);border:0;padding:8px 13px;font-size:12.5px;cursor:pointer}
-  .seg button.on{background:var(--accent);color:#fff}
+  .updated{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-size:12.5px;color:#b9cbe0;background:rgba(16,27,43,.7);
+    border:1px solid rgba(74,222,128,.22);border-radius:99px;padding:6px 13px;box-shadow:0 0 24px rgba(74,222,128,.08)}
+  .updated[hidden]{display:none}
+  .updated .pulse{width:7px;height:7px;border-radius:99px;background:var(--new);animation:pulse 2.2s infinite;flex:none}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.45)}70%{box-shadow:0 0 0 7px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+
+  /* ---- hero: KPI tiles inside a card with a rotating light around its edge ---- */
+  .hero{margin:24px 0 6px;padding:18px;border-radius:22px;position:relative;overflow:hidden;border:1px solid var(--line);
+    background:radial-gradient(500px 240px at 100% 0%,rgba(56,189,248,.16),transparent 65%),
+      radial-gradient(420px 220px at 0% 100%,rgba(62,201,196,.18),transparent 65%),linear-gradient(140deg,#123444,#0f1f33 60%,#0c1828);
+    box-shadow:0 20px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.02) inset}
+  .hero::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
+    background:conic-gradient(from var(--ang),transparent 0 62%,rgba(62,201,196,.95) 74%,rgba(94,234,212,.95) 80%,rgba(56,189,248,.6) 88%,transparent 96%);
+    -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+    animation:spin 7s linear infinite}
+  @keyframes spin{to{--ang:360deg}}
+  .hero > *{position:relative;z-index:1}
+  .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0}
+  .kpi{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:15px;
+    padding:12px 14px;position:relative;overflow:hidden;animation:pop .6s cubic-bezier(.2,.9,.3,1.25) backwards;transition:transform .2s,border-color .2s}
+  .kpi::before{content:'';position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--accent),var(--sky));opacity:.8}
+  .kpi:nth-child(2)::before{background:linear-gradient(90deg,var(--new),var(--accent))}
+  .kpi:nth-child(3)::before{background:linear-gradient(90deg,var(--pre),#ffd34d)}
+  .kpi:nth-child(2){animation-delay:.08s}.kpi:nth-child(3){animation-delay:.16s}
+  .kpi:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.16)}
+  @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+  .kpi .v{font-size:26px;font-weight:850;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:#dffaf7;text-shadow:0 0 18px rgba(62,201,196,.45)}
+  .kpi:nth-child(2) .v{color:#c9f9da;text-shadow:0 0 18px rgba(74,222,128,.4)}
+  .kpi:nth-child(3) .v{color:#ffe2b8;text-shadow:0 0 18px rgba(224,164,88,.4)}
+  .kpi .l{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:700;margin-top:3px}
+  /* peer-reviewed vs preprint split of the tracked papers */
+  .split{margin-top:14px}
+  .split[hidden]{display:none}
+  .split-bar{display:flex;height:10px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.07);border:1px solid var(--line)}
+  .split-bar i{display:block;height:100%;width:0;transition:width 1.3s cubic-bezier(.2,.8,.2,1);position:relative;overflow:hidden}
+  .split-bar i.peer{background:linear-gradient(90deg,var(--sky),var(--accent));box-shadow:0 0 14px rgba(62,201,196,.55)}
+  .split-bar i.pre{background:linear-gradient(90deg,var(--pre),#ffd34d)}
+  .split-bar i.peer::after{content:'';position:absolute;inset:0;transform:translateX(-100%);
+    background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);animation:shimmer 2.8s 1.4s infinite}
+  @keyframes shimmer{to{transform:translateX(100%)}}
+  .split-legend{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:var(--muted);margin-top:7px}
+  .split-legend span{display:inline-flex;align-items:center;gap:6px}
+  .split-legend b{width:8px;height:8px;border-radius:99px;display:inline-block}
+
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:24px 0 6px}
+  input[type=search]{flex:1;min-width:180px;background:var(--glass),rgba(16,27,43,.8);border:1px solid var(--line);
+    border-radius:12px;padding:10px 13px;color:var(--ink);font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+  input[type=search]::placeholder{color:#6f8399}
+  input[type=search]:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(62,201,196,.18),0 0 24px rgba(62,201,196,.2)}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:rgba(16,27,43,.75);max-width:100%;flex-wrap:wrap}
+  .seg button{background:transparent;color:var(--muted);border:0;padding:8px 13px;font-size:12.5px;cursor:pointer;font-weight:600;transition:color .15s,background .2s}
+  .seg button:hover{color:var(--ink)}
+  .seg button.on{background:linear-gradient(135deg,var(--accent2),var(--accent) 55%,#2a9fd0);color:#04211f;box-shadow:0 0 18px rgba(62,201,196,.45)}
   /* plain-language takeaways */
-  .tldr-btn{display:flex;align-items:center;gap:9px;width:100%;margin:20px 0 0;
-    background:linear-gradient(135deg,rgba(62,201,196,.12),rgba(62,201,196,.04));
-    border:1px solid var(--accent);color:var(--ink);border-radius:12px;padding:13px 16px;
-    font-size:14.5px;font-weight:600;cursor:pointer;text-align:left;transition:background .15s}
-  .tldr-btn:hover{background:linear-gradient(135deg,rgba(62,201,196,.2),rgba(62,201,196,.07))}
-  .tldr-ic{font-size:17px;flex:none}
+  .tldr-btn{display:flex;align-items:center;gap:9px;width:100%;margin:18px 0 0;
+    background:linear-gradient(135deg,rgba(62,201,196,.16),rgba(56,189,248,.05)),rgba(16,27,43,.72);
+    border:1px solid rgba(62,201,196,.55);color:var(--ink);border-radius:12px;padding:13px 16px;
+    font-size:14.5px;font-weight:650;cursor:pointer;text-align:left;transition:background .15s,box-shadow .2s;box-shadow:0 0 30px -10px rgba(62,201,196,.45)}
+  .tldr-btn:hover{background:linear-gradient(135deg,rgba(62,201,196,.24),rgba(56,189,248,.08)),rgba(16,27,43,.72);box-shadow:0 0 34px -6px rgba(62,201,196,.5)}
+  .tldr-ic{font-size:17px;flex:none;animation:twinkle 3s ease-in-out infinite}
+  @keyframes twinkle{0%,100%{transform:scale(1) rotate(0);filter:drop-shadow(0 0 0 rgba(94,234,212,0))}50%{transform:scale(1.15) rotate(12deg);filter:drop-shadow(0 0 8px rgba(94,234,212,.7))}}
   .tldr-chev{margin-left:auto;color:var(--muted);transition:transform .2s}
   .tldr-btn[aria-expanded="true"] .tldr-chev{transform:rotate(180deg)}
-  .tldr-panel{border:1px solid var(--line);border-top:none;border-radius:0 0 12px 12px;
-    background:var(--surface);padding:6px 20px 16px;margin-bottom:6px}
+  .tldr-panel{border:1px solid rgba(62,201,196,.35);border-top:none;border-radius:0 0 12px 12px;
+    background:var(--glass),rgba(16,27,43,.78);padding:6px 20px 16px;margin-bottom:6px}
   .tldr-panel ul{margin:10px 0 0;padding:0;list-style:none}
   .tldr-panel li{position:relative;padding:8px 0 8px 24px;font-size:14px;line-height:1.55;
-    border-bottom:1px solid var(--line)}
+    border-bottom:1px solid var(--line);animation:rise .5s cubic-bezier(.2,.8,.2,1) backwards}
+  .tldr-panel li:nth-child(2){animation-delay:.06s}.tldr-panel li:nth-child(3){animation-delay:.12s}
+  .tldr-panel li:nth-child(4){animation-delay:.18s}.tldr-panel li:nth-child(5){animation-delay:.24s}
   .tldr-panel li:last-child{border-bottom:none}
-  .tldr-panel li::before{content:"→";position:absolute;left:2px;color:var(--accent);font-weight:700}
+  .tldr-panel li::before{content:"→";position:absolute;left:2px;color:var(--accent);font-weight:700;text-shadow:0 0 10px rgba(62,201,196,.6)}
   .tldr-cap{font-size:11.5px;color:var(--muted);margin-top:12px;line-height:1.5}
   .tldr-act{color:var(--accent);cursor:pointer;text-decoration:none}
   .tldr-act:hover{text-decoration:underline}
   .count{font-size:12.5px;color:var(--muted);margin:14px 0 4px}
-  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
-  .card h3{margin:0 0 6px;font-size:16.5px;font-weight:650;line-height:1.35}
+
+  /* ---- paper cards: glass, rise in as they scroll into view, glowing edge ---- */
+  .card{background:var(--glass),var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:12px 0;position:relative;
+    box-shadow:0 18px 50px -28px rgba(0,0,0,.75);transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .25s,box-shadow .25s}
+  .card::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;opacity:0;transition:opacity .3s;
+    background:linear-gradient(135deg,rgba(94,234,212,.9),rgba(56,189,248,.35) 40%,transparent 65%,rgba(139,123,255,.45));
+    -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+  .card:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.12);box-shadow:0 22px 50px -24px rgba(0,0,0,.8),0 0 34px -12px rgba(62,201,196,.45)}
+  .card:hover::before{opacity:1}
+  .card.is-new{background:radial-gradient(420px 140px at 0% 0%,rgba(74,222,128,.1),transparent 70%),var(--glass),var(--surface);
+    box-shadow:0 18px 50px -28px rgba(0,0,0,.75),0 0 30px -12px rgba(74,222,128,.45)}
+  .card.is-new::before{opacity:1;background:linear-gradient(135deg,rgba(74,222,128,.95),rgba(62,201,196,.5) 40%,transparent 70%,rgba(94,234,212,.4))}
+  .card.is-st{box-shadow:inset 3px 0 0 rgba(255,107,122,.7),0 18px 50px -28px rgba(0,0,0,.75)}
+  .js-reveal #list .card:not(.in){opacity:0}
+  #list .card.in{animation:rise .55s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:var(--d,0ms)}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .card h3{margin:0 0 6px;font-size:16.5px;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
+  .card h3 a{color:#e8fbf9}
+  .card h3 a:hover{color:var(--accent2);text-decoration:none;text-shadow:0 0 16px rgba(94,234,212,.5)}
   .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted);margin-bottom:9px}
   .meta .j{color:var(--ink);font-weight:600}
   .badge{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;border-radius:20px;padding:2px 8px;border:1px solid}
-  .badge.new{color:var(--new);border-color:var(--new)}
-  .badge.pre{color:var(--pre);border-color:var(--pre)}
-  .badge.st{color:var(--accent);border-color:var(--accent)}
-  .badge.k{color:var(--muted);border-color:var(--line)}
+  .badge.new{color:var(--new);border-color:rgba(74,222,128,.55);background:rgba(74,222,128,.1);box-shadow:0 0 12px -2px rgba(74,222,128,.45)}
+  .badge.pre{color:var(--pre);border-color:rgba(224,164,88,.55);background:rgba(224,164,88,.08)}
+  .badge.st{color:#ff9aa5;border-color:rgba(255,107,122,.5);background:rgba(255,107,122,.08)}
+  .badge.k{color:var(--muted);border-color:var(--line);background:rgba(255,255,255,.03)}
   .toolbar.t2{margin:8px 0 6px}
-  .more{display:block;width:100%;margin:14px 0;background:var(--surface);color:var(--accent);border:1px solid var(--line);
-    border-radius:10px;padding:11px;font-size:13.5px;cursor:pointer}
-  .stale{display:none;margin:14px 0 0;padding:9px 12px;border:1px solid var(--pre);border-radius:10px;color:var(--pre);font-size:13px}
-  .summary{font-size:14.5px;margin:0 0 8px}
+  .more{display:block;width:100%;margin:14px 0;background:var(--glass),rgba(16,27,43,.75);color:var(--accent);border:1px solid rgba(62,201,196,.35);
+    border-radius:12px;padding:12px;font-size:13.5px;font-weight:650;cursor:pointer;transition:box-shadow .2s,border-color .2s}
+  .more:hover{border-color:var(--accent);box-shadow:0 0 26px -6px rgba(62,201,196,.5)}
+  .stale{display:none;margin:14px 0 0;padding:10px 13px;border:1px solid var(--pre);border-radius:12px;color:var(--pre);font-size:13px;
+    background:rgba(224,164,88,.08);box-shadow:0 0 26px -10px rgba(224,164,88,.45)}
+  .summary{font-size:14.5px;margin:0 0 8px;color:#dbe6f2}
   .src{font-size:11px;color:var(--muted);margin-top:2px}
   details{margin-top:6px}
   summary{cursor:pointer;font-size:12.5px;color:var(--accent);list-style:none}
@@ -71,17 +156,41 @@
   .abstract{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.55}
   .authors{font-size:12px;color:var(--muted);margin-top:8px;font-style:italic}
   footer{margin-top:46px;color:var(--muted);font-size:12px;text-align:center;line-height:1.7}
+  footer a{color:var(--accent)}
   .err{color:var(--pre);font-size:14px}
-  @media (max-width:560px){.wrap{padding:26px 14px 70px}h1{font-size:23px}}
+  @media (max-width:560px){
+    .wrap{padding:22px 14px 70px}
+    h1{font-size:23px}
+    .hero{padding:14px 12px;border-radius:18px;margin-top:20px}
+    .kpis{gap:8px}
+    .kpi{padding:10px 10px}
+    .kpi .v{font-size:21px}
+    .kpi .l{font-size:9.5px;letter-spacing:.05em}
+    .card{padding:14px 14px;border-radius:16px}
+    .card h3{font-size:15.5px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+    .js-reveal #list .card:not(.in){opacity:1}
+  }
 </style>
 </head>
 <body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="wrap">
   <div class="crumb"><a href="https://hlash99.github.io/">← hlash99 dashboard</a></div>
-  <h1>CTCL Literature Tracker</h1>
+  <h1><span class="ico">🔬</span> <span class="grad">CTCL Literature Tracker</span></h1>
   <p class="sub" id="sub">Latest papers on cutaneous T-cell lymphoma — auto-collected &amp; summarized.</p>
 
-  <div class="kpis" id="kpis"></div>
+  <div class="updated" id="updated" hidden><span class="pulse"></span><span id="updatedtext"></span></div>
+
+  <section class="hero">
+    <div class="kpis" id="kpis"></div>
+    <div class="split" id="split" hidden>
+      <div class="split-bar"><i class="peer" id="splitpeer"></i><i class="pre" id="splitpre"></i></div>
+      <div class="split-legend"><span><b style="background:var(--accent)"></b>Peer-reviewed</span><span><b style="background:var(--pre)"></b>Preprints</span></div>
+    </div>
+  </section>
   <div class="stale" id="stale"></div>
 
   <button id="tldrBtn" class="tldr-btn" style="display:none" aria-expanded="false">
@@ -119,6 +228,43 @@
 
 <script>
 const $ = s => document.querySelector(s);
+
+/* ── Look-only motion helpers (no effect on the data) ─────────────── */
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Count a number already on screen up from zero, then put back the exact original text.
+function countIn(el, dur = 1100){
+  if(!el || REDUCED) return;
+  const orig = el.textContent, m = orig.match(/^(\D*?)(\d[\d,]*)([\s\S]*)$/);
+  if(!m) return;
+  const to = parseInt(m[2].replace(/,/g,''), 10);
+  if(!to) return;
+  const fmt = v => m[1] + (m[2].includes(',') ? Math.round(v).toLocaleString('en') : String(Math.round(v))) + m[3];
+  const t0 = performance.now();
+  let last = fmt(0); el.textContent = last;
+  const step = now => {
+    if(el.textContent !== last) return;
+    const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    last = k < 1 ? fmt(to * e) : orig; el.textContent = last;
+    if(k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+// Paper cards rise in (staggered) as they scroll into view.
+const cardIO = (!REDUCED && 'IntersectionObserver' in window) ? new IntersectionObserver(entries => {
+  let n = 0;
+  entries.forEach(e => {
+    if(!e.isIntersecting) return;
+    e.target.style.setProperty('--d', Math.min(n++, 8) * 55 + 'ms');
+    e.target.classList.add('in'); cardIO.unobserve(e.target);
+  });
+}, { threshold: 0.04 }) : null;
+if(cardIO) document.documentElement.classList.add('js-reveal');
+function revealCards(){
+  const cards = document.querySelectorAll('#list .card:not(.in)');
+  if(!cardIO){ cards.forEach(c => c.classList.add('in')); return; }
+  cardIO.disconnect();
+  cards.forEach(c => cardIO.observe(c));
+}
 const esc = s => (s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 function fmtDate(d){ if(!d) return ""; const [y,m,da]=d.split("-").map(Number);
@@ -161,7 +307,7 @@ function render(){
       (p.match==="mention" ? '<span class="badge k" title="CTCL is named in the abstract, not the title or keywords">Mention</span>' : '');
     const src = (p.summary_by && p.summary_by!=="abstract" && p.summary_by!=="none") ? "AI summary" :
                 p.summary_by==="abstract" ? "Abstract excerpt" : "";
-    return `<div class="card">
+    return `<div class="card${isNew ? ' is-new' : ''}${p.stanford ? ' is-st' : ''}">
       <h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></h3>
       <div class="meta">
         ${p.journal ? '<span class="j">'+esc(p.journal)+'</span>' : ''}
@@ -174,6 +320,7 @@ function render(){
       ${p.authors ? '<div class="authors">'+esc(p.authors)+'</div>' : ''}
     </div>`;
   }).join("") + more;
+  revealCards();
 }
 
 function loadArchive(btn){
@@ -204,6 +351,14 @@ fetch("data.json?_=" + Date.now()).then(r => r.json()).then(d => {
     `<div class="kpi"><div class="v">${PAPERS.length}</div><div class="l">Papers tracked</div></div>
      <div class="kpi"><div class="v">${newCount||caught}</div><div class="l">${!newCount&&caught?"Added by catch-up":"New this run"}</div></div>
      <div class="kpi"><div class="v">${preCount}</div><div class="l">Preprints</div></div>`;
+  document.querySelectorAll("#kpis .kpi .v").forEach(el => countIn(el));
+  if(PAPERS.length){
+    $("#split").hidden = false;
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      $("#splitpeer").style.width = ((PAPERS.length - preCount) / PAPERS.length * 100).toFixed(2) + "%";
+      $("#splitpre").style.width  = (preCount / PAPERS.length * 100).toFixed(2) + "%";
+    }));
+  }
   const updated = d.updated ? new Date(d.updated).toLocaleString() : "—";
   $("#foot").innerHTML =
     `Source: ${esc(d.source||"Europe PMC")} · query: ${esc(d.query_human||"CTCL")}<br>` +
@@ -211,6 +366,7 @@ fetch("data.json?_=" + Date.now()).then(r => r.json()).then(d => {
       d.stats&&d.stats.awaiting_summary ? " · "+d.stats.awaiting_summary+" awaiting an AI summary" : ""}<br>` : "") +
     `Updated ${esc(updated)} · refreshed weekly by GitHub Actions · ` +
     `<a href="https://hlash99.github.io/">hlash99 dashboard</a>`;
+  if(d.updated){ $("#updatedtext").textContent = "Updated " + updated; $("#updated").hidden = false; }
   render();
 }).catch(e => {
   $("#list").innerHTML = '<p class="err">Could not load data.json — '+esc(String(e))+'</p>';
