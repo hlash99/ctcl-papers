@@ -1,6 +1,122 @@
 {
   "papers": [
     {
+      "id": "MED:43179405",
+      "pmid": "43179405",
+      "doi": "10.1007/978-1-0716-5614-3_6",
+      "title": "Nitrogen Mustard-Induced Wound Model for Epithelial Tissue.",
+      "authors": "Sandoval-Castellanos AM, Min W, Ke Y, Mannis MJ, Maverakis E, Wang XJ, Zhao M.",
+      "journal": "Methods in molecular biology (Clifton, N.J.)",
+      "date": "2027-01-01",
+      "year": 2027,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179405/",
+      "abstract": "Sulfur mustard (SM) is a highly toxic vesicant that causes severe ocular, cutaneous, and pulmonary injury, yet its extreme handling restrictions limit experimental use for the development of therapeutics in regular research laboratories. Nitrogen mustard (NM) is often employed as an alternative for research, but conventional liquid NM formulations remain very hazardous and technically challenging, which also limits laboratory research. To address these limitations, we developed a practical, reproducible, and safe injury model in any regular laboratory. Here, we report a detailed protocol using 0.016% mechlorethamine gel, a clinically approved NM formulation for the treatment of cutaneous T-cell lymphoma. This gel can be handled without specialized facilities. We detail the protocol using an ex vivo porcine corneal model, but the application can be used for other tissues, like skin, and in vivo too. Mechlorethamine gel is applied via a 3-mm filter paper disk to generate controlled epithelial injury characterized by de-epithelialization and stromal opacity, recapitulating hallmark features of NM-induced corneal toxicity. The protocol integrates optimized organ culture conditions, fluorescein-based pre-injury screening, and adjustable exposure parameters to modulate injury severity. Because mechlorethamine gel is stable, accessible, and safe to manipulate, this platform provides a versatile alternative for studying vesicant-induced pathology in cornea and other epithelial tissues, thus providing a model for mechanistic studies and therapeutic screening while reducing risk, cost, and regulatory burden associated with traditional SM and NM research.",
+      "summary": "Researchers adapted a chemotherapy gel (mechlorethamine) that’s already used to treat cutaneous T‑cell lymphoma into a safe, easy‑to‑handle tool for creating controlled skin‑or‑eye injuries in the lab. By applying a tiny amount of the gel to tissue samples, they can reliably mimic the damage caused by more dangerous chemical weapons, allowing scientists to study how such injuries develop and to test potential treatments without the high safety hurdles of those agents. This method makes vesicant‑injury research more accessible and less risky for ordinary research labs.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-15",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "mention"
+    },
+    {
+      "id": "MED:43164338",
+      "pmid": "43164338",
+      "doi": "10.1111/ddg.70804x",
+      "title": "Sézary syndrome with phenotypic shift and large-cell transformation following mogamulizumab therapy - a case series.",
+      "authors": "Hempel C, Mitteldorf C, Livingstone E, Tesching YK, Dobos G, Booken N, Wobser M, Ziemer M.",
+      "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
+      "date": "2026-12-10",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164338/",
+      "abstract": "",
+      "summary": "",
+      "summary_by": "none",
+      "first_seen": "2026-12-15",
+      "pub_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "kind": "case",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43160090",
+      "pmid": "43160090",
+      "doi": "10.1016/j.arcped.2026.105657",
+      "title": "Hypopigmented mycosis fungoides in children: diagnostic pitfalls and management considerations.",
+      "authors": "Korbi M, Aly A, Ben Hamouda S, Trimeche R, Mribah M, BelKahla M, Youssef M, Belhadjali H, Denguezli M, Zili J.",
+      "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+      "date": "2026-12-09",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160090/",
+      "abstract": "Hypopigmented mycosis fungoides (HMF) is an uncommon clinical presentation of cutaneous T-cell lymphoma that is frequently encountered in children and adolescents, but it also occurs in adults, particularly in individuals with darker skin phototypes. Its subtle presentation may mimic benign inflammatory or pigmentary disorders and lead to diagnostic delay. In children, HMF commonly presents at an early stage and follows an indolent course, although persistence or recurrence into adulthood has been documented. Diagnosis relies on clinicopathological correlation, with skin biopsy, immunophenotyping, and T-cell receptor clonality assessment recommended when HMF is suspected. Management is stage-adapted and predominantly skin-directed in early-stage disease. Narrowband ultraviolet B (NB-UVB) is frequently used because it avoids psoralen exposure and is practical in children, although long-term phototherapy safety must be considered. A representative pediatric case is presented to illustrate the diagnostic and therapeutic challenges.",
+      "summary": "The study looks at hypopigmented mycosis fungoides—a rare, light‑colored skin form of cutaneous T‑cell lymphoma that often appears in children and can be mistaken for harmless skin conditions, causing delays in diagnosis. It shows that early‑stage disease in kids usually runs slowly and can be treated effectively with skin‑focused therapies, especially narrowband UV‑B light, though long‑term safety of repeated light exposure needs monitoring.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-15",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43149975",
+      "pmid": "43149975",
+      "doi": "10.1111/ijd.70805",
+      "title": "Asymptomatic Erythematous-Brownish Plaques Revealing an Unexpected Diagnosis.",
+      "authors": "Calleja Algarra A, Porres López E, Puerta Peña M, Rodríguez Peralto JL, Ortiz Romero PL, Arroyo Andrés J.",
+      "journal": "International journal of dermatology",
+      "date": "2026-12-07",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149975/",
+      "abstract": "T-cell lymphoblastic lymphoma (T-LBL) is an aggressive hematologic malignancy in which cutaneous involvement is uncommon. We report a 30-year-old man who presented with asymptomatic erythematous-violaceous macules and plaques on the face and neck. Skin biopsy and immunohistochemistry confirmed specific cutaneous infiltration by T-LBL, and subsequent staging demonstrated lymph node and bone marrow involvement. Early recognition of these atypical cutaneous lesions may facilitate the diagnosis of this aggressive systemic malignancy.",
+      "summary": "A 30‑year‑old man was found to have painless red‑purple patches on his face and neck that turned out to be skin involvement by T‑cell lymphoblastic lymphoma, a fast‑growing blood cancer that rarely shows up in the skin. A skin biopsy confirmed the diagnosis, and further tests revealed that the disease had already spread to his lymph nodes and bone marrow. Spotting such unusual skin lesions early can lead to quicker identification of this aggressive systemic cancer.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-15",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:32644754",
+      "pmid": "32644754",
+      "doi": null,
+      "title": "Non-Hodgkin Lymphoma",
+      "authors": "Niraula S, Fatima SA, Shaikh H.",
+      "journal": "",
+      "date": "2026-12-07",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32644754/",
+      "abstract": "Non-Hodgkin lymphoma (NHL) is a neoplasm of lymphoid tissues that originates from B-cell progenitors, T-cell progenitors, mature B cells, mature T cells, or (rarely) natural killer (NK) cells. NHL comprises various subtypes, each with distinct epidemiology, etiology, immunophenotypic, genetic, and clinical features, as well as response to therapy. Lymphoid neoplasms are currently classified according to the World Health Organization Classification of Haematolymphoid Tumours, 5th edition (WHO-HAEM5), and the International Consensus Classification (ICC), both published in 2022. Mature B-cell neoplasms account for the large majority of NHL cases; the most common include diffuse large B-cell lymphoma (DLBCL), chronic lymphocytic leukemia/small lymphocytic lymphoma (CLL/SLL), follicular lymphoma, marginal zone lymphoma, and mantle cell lymphoma (see Image. Mantle Cell Lymphoma). Mature T-cell and NK-cell lymphomas are less common; the most frequent subtypes are peripheral T-cell lymphoma, not otherwise specified (PTCL-NOS), angioimmunoblastic T-cell lymphoma (termed nodal T-follicular helper cell lymphoma, angioimmunoblastic type, in WHO-HAEM5), extranodal NK/T-cell lymphoma, and adult T-cell leukemia/lymphoma. Extranodal NK/T-cell lymphoma is most common in East Asia and Latin America, and adult T-cell leukemia/lymphoma occurs in human T-lymphotropic virus type 1 (HTLV-1)–endemic regions, particularly southwestern Japan and the Caribbean. Mycosis fungoides is the most common cutaneous T-cell lymphoma. NHL treatment varies widely, depending on tumor stage, grade, lymphoma type, and patient factors (eg, symptoms, age, performance status). NHL can be divided into 2 groups, 'indolent' and 'aggressive,' based on the disease's prognosis and its natural history, as these tumors show significant variation. Indolent lymphomas: Present with slowly growing or waxing and waning lymphadenopathy over months or years, hepatosplenomegaly, and/or cytopenias. Examples include follicular lymphoma, CLL/SLL, marginal zone lymphomas, and lymphoplasmacytic lymphoma. Aggressive/highly aggressive lymphomas: Commonly present with a rapidly growing mass, constitutional symptoms like fever, night sweats, weight loss, and/or tumor lysis syndrome. Examples are DLBCL, Burkitt lymphoma, Mantle cell lymphoma, B-lymphoblastic and T-lymphoblastic leukemia/lymphoma, adult T-cell leukemia/lymphoma, and certain other peripheral T-cell lymphomas. A minority of patients present with extranodal lymphoma (primary extranodal NHL, about 10%-35%), but most of the time patients develop extranodal disease during the course of the primary disease progression, called secondary extranodal NHL. Examples are as follows: Gastrointestinal (GI) tract lymphoma: May present with early satiety, anorexia, weight loss, nausea, vomiting, abdominal fullness/bloating, and/or obstruction, perforation, or hemorrhage. Primary central nervous system (CNS) lymphoma: May present with focal neurologic deficits, neuropsychiatric or behavioral changes, headache and other signs of increased intracranial pressure, seizures, or visual symptoms (eg, blurred vision, floaters) from vitreoretinal involvement (see Image. Central Nervous System Lymphoma, MRI). Cutaneous lymphoma: May present with a rash that progresses slowly or waxes and wanes, or with cutaneous plaques, tumors, or ulcers.",
+      "summary": "The review explains that cutaneous T‑cell lymphoma (CTCL), with mycosis fungoides as its most common form, is a type of non‑Hodgkin lymphoma that arises from mature T‑cells in the skin, producing rashes, plaques, or tumors that can wax and wane over time. It highlights that CTCL behaves differently from other lymphomas, ranging from slow‑growing (indolent) to more aggressive disease, and that treatment decisions depend on the specific subtype, stage, and patient health.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-15",
+      "pub_types": [
+        "Study Guide"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "mention"
+    },
+    {
       "id": "MED:43145676",
       "pmid": "43145676",
       "doi": "10.1111/cup.70267",
@@ -136,6 +252,29 @@
       "first_seen": "2026-12-01",
       "pub_types": [
         "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43157333",
+      "pmid": "43157333",
+      "doi": "10.3389/fimmu.2026.2067950",
+      "title": "Correction: Gut microbiome in cutaneous T-cell lymphoma: emerging insights into systemic immunity and the gut-skin-tumor axis.",
+      "authors": "Balachandar S, Xia SW, Hooper MJ, Guitart J, Burns MB, Zhou XA.",
+      "journal": "Frontiers in immunology",
+      "date": "2026-11-24",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157333/",
+      "abstract": "[This corrects the article DOI: 10.3389/fimmu.2026.2008733.].",
+      "summary": "This brief notice corrects the digital identifier for a recent review that explored how the community of gut microbes may influence the immune system and skin tumors in cutaneous T‑cell lymphoma, highlighting a possible gut‑skin‑tumor connection. No new data are presented; the correction simply ensures readers can locate the original article.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-15",
+      "pub_types": [
+        "Published Erratum"
       ],
       "kind": "research",
       "stanford": false,
@@ -445,6 +584,30 @@
       "match": "core"
     },
     {
+      "id": "MED:43178587",
+      "pmid": "43178587",
+      "doi": "10.1177/2050313x261505515",
+      "title": "Cutaneous T-cell lymphoma associated with biologic therapy of psoriasis: A case series.",
+      "authors": "Gniadecki R, Chan AR, Prajapati V, Hardin J.",
+      "journal": "SAGE open medical case reports",
+      "date": "2026-11-10",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178587/",
+      "abstract": "Cutaneous T-cell lymphoma (CTCL), including mycosis fungoides (MF) and Sézary syndrome (SS), may clinically and histopathologically mimic psoriasis, resulting in delayed or inaccurate diagnosis. We report four cases of the skin biopsy-confirmed MF/SS in patients initially diagnosed with psoriasis and treated with biologic agents targeting the interleukin (IL)-17 or IL-23 pathways. Disease progression was characterized by atypical, treatment-refractory, or erythrodermic presentations, prompting repeat skin biopsies and molecular studies that confirmed clonal T-cell populations. While causality cannot be established, the temporal association with biologic therapy in the context of cumulative immunosuppression raises the possibility of disease unmasking or acceleration in predisposed individuals. These observations underscore the importance of careful clinicopathologic correlation, repeated tissue evaluation, and heightened diagnostic vigilance in patients with atypical or refractory psoriasiform disease undergoing biologic therapy.",
+      "summary": "The report describes four patients who were first thought to have psoriasis and were given biologic drugs that block immune signals called IL‑17 or IL‑23, but later were found to have cutaneous T‑cell lymphoma (a skin cancer of immune cells) after repeat biopsies showed abnormal T‑cell clones. Their disease showed unusual, treatment‑resistant or widespread redness, suggesting the lymphoma may have been uncovered or sped up by the immunosuppressive therapy. The authors stress that doctors should re‑biopsy and closely monitor any psoriasis‑like rash that doesn’t respond as expected when patients are on these biologics.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-15",
+      "pub_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "kind": "case",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "MED:43004205",
       "pmid": "43004205",
       "doi": "10.1080/10428194.2026.2715822",
@@ -460,6 +623,7 @@
       "summary_by": "groq",
       "first_seen": "2026-11-16",
       "pub_types": [
+        "Multicenter Study",
         "Journal Article"
       ],
       "kind": "research",
@@ -2646,6 +2810,32 @@
       "vet": false,
       "match": "core",
       "backfill": true
+    },
+    {
+      "id": "MED:43150381",
+      "pmid": "43150381",
+      "doi": "10.1186/s13052-026-02340-4",
+      "title": "Prolonged remission of pediatric pityriasis lichenoides et varioliformis acuta after systemic corticosteroid therapy: a case report and scoping review.",
+      "authors": "Saia GF, Farruggia P, Guida M, Milioto M, Levita A, Cancila S, Marino C, Menager S, Mescolo F, Rutilio TG, Sciortino MG, Torrente B, Volpe F, Corsello G.",
+      "journal": "Italian journal of pediatrics",
+      "date": "2026-09-12",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150381/",
+      "abstract": "Background: Pityriasis lichenoides is a rare inflammatory dermatosis characterized by a heterogeneous clinical course and poorly standardized treatment strategies. Approximately 20% of cases occur during childhood, yet evidence regarding systemic corticosteroid therapy remains limited. Methods: We report the case of a 2-year-old boy with pityriasis lichenoides et varioliformis acuta (PLEVA) treated with systemic corticosteroids. A scoping review of the literature was also performed to summarize current therapeutic approaches in pediatric PLEVA. Results: The child developed PLEVA after an episode of acute gastroenteritis. Initial treatment with acyclovir and azithromycin resulted in minimal clinical benefit. A subsequent severe relapse with intense pruritus and secondary impetiginisation required hospitalization. Systemic corticosteroid therapy administered with gradual tapering produced rapid and marked clinical improvement, followed by complete remission after 4 weeks. A later flare associated with febrile pharyngotonsillitis responded promptly to another short steroid course. No additional relapses occurred during 15 months of follow-up. Conclusions: Although current evidence does not support systemic corticosteroids as standard therapy for PLEVA, selected clinical experiences suggest that carefully tapered regimens may contribute to rapid disease control and sustained remission. Larger prospective studies are needed to better define their efficacy and safety profile.",
+      "summary": "A 2‑year‑old boy with a sudden, itchy skin rash called pityriasis lichenoides et varioliformis acuta (PLEVA) got little relief from antiviral and antibiotic pills, but improved quickly when doctors gave him a short course of oral steroids that was slowly reduced. The steroids cleared the rash within a month, and a second brief steroid treatment stopped a later flare, with no further recurrences over 15 months. Although steroids aren’t the usual first‑line treatment for PLEVA, this case suggests they can provide fast, lasting control in selected children, but larger studies are needed to confirm safety and effectiveness.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-15",
+      "pub_types": [
+        "Scoping Review",
+        "research-article",
+        "Journal Article",
+        "Case Reports"
+      ],
+      "kind": "case",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
     },
     {
       "id": "MED:42728882",
@@ -9642,196 +9832,6 @@
       "kind": "research",
       "stanford": false,
       "vet": false
-    },
-    {
-      "id": "MED:41663118",
-      "pmid": "41663118",
-      "doi": "10.4142/jvs.25232",
-      "title": "Cutaneous epitheliotropic lymphoma with marked nuclear pleomorphism in a dog.",
-      "authors": "Lee DH, Song WJ, Cheong J, Yun Y, Kim MC.",
-      "journal": "Journal of veterinary science",
-      "date": "2026-01-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41663118/",
-      "abstract": "ImportanceCutaneous epitheliotropic lymphoma (CEL) is a rare neoplastic disease in dogs, for which cases of atypical immunophenotypes or anaplastic morphological features have rarely been documented. Herein, we describe a rare case of CEL exhibiting marked cellular pleomorphism, complicating the cytological diagnoses, which included amelanotic melanoma.Case presentationA 12-year-old spayed female Golden Retriever presented with a rapidly growing oral mass, with an additional cutaneous lesion on the dorsum. Hematologic and biochemical analyses were unremarkable. Computed tomography revealed heterogeneously enhanced lymph nodes in the head and thorax. Fine needle aspirates from both lesions revealed individualized round cells, some of which exhibited multinucleation and giant cell morphology. Cytologic findings were suggestive of malignant round cell tumors, including lymphoma and amelanotic melanoma. Histopathologic examination confirmed the diagnosis of CEL. Flow cytometry revealed a CD45⁺CD21⁻CD3⁻CD5⁺CD4⁻CD8⁻CD25⁻ immunophenotype. Polymerase chain reaction for antigen receptor rearrangement revealed clonality in the T-cell receptor γδ region. The dog did not respond to lomustine and eventually showed rapid clinical deterioration shortly before euthanasia.Conclusions and relevanceHere, we report atypical clinicopathological features observed in the case of CEL. These findings have potential biological, diagnostic, and prognostic relevance, emphasizing the need for further studies to elucidate their clinical significance and to expand the understanding of this disease.",
-      "summary": "Researchers described a rare form of skin‑origin T‑cell lymphoma in a Golden Retriever that showed highly abnormal, oddly shaped cancer cells, making it difficult to tell apart from other tumors like amelanotic melanoma. Detailed lab tests—including cell‑marker analysis (flow cytometry) and a genetic test for T‑cell receptor clonality—confirmed it was a cutaneous epitheliotropic lymphoma of the γδ‑type T‑cells, but the tumor did not respond to the chemotherapy drug lomustine and the dog deteriorated quickly. The case highlights that this lymphoma can appear atypical and may carry a poor prognosis, underscoring the need for better diagnostic tools.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article",
-        "Case Reports",
-        "case-report"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": true
-    },
-    {
-      "id": "MED:41296329",
-      "pmid": "41296329",
-      "doi": "10.1001/jamadermatol.2025.4688",
-      "title": "JAK2 Fusions in Adult Patients With Mycosis Fungoides and CD30 Lymphoproliferative Disorders.",
-      "authors": "Geller S, Liao V, Lavin L, Tang H, Do M, Moy A, Virgen CA, Donnelly L, Pulitzer MP.",
-      "journal": "JAMA dermatology",
-      "date": "2026-01-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41296329/",
-      "abstract": "ImportanceJanus kinase 2 (JAK2) gene fusions characterize cytotoxic cutaneous T-cell lymphoma (CTCL) including primary cutaneous CD8-positive aggressive epidermotropic cytotoxic T-cell lymphoma (pcAETCL). The identification of these fusions is rarely reported in indolent CTCL.ObjectiveTo characterize patients with CTCL to better understand the diagnostic, prognostic, and therapeutic significance of this molecular alteration in CTCL.Design, setting, and participantsA retrospective case series of patients with CTCL with JAK2 fusions identified between the years 2000 and 2025. Fusions were identified by a custom RNA sequencing panel and by a targeted hybrid-capture-based next-generation DNA sequencing-based panel. The study included a single referral cancer center in the US.ResultsOverall, 43 patients (12 female [27.9%] and 31 male individuals [72.1%]; median [range] age, 45 [16-65] years) with CTCL who were found to have JAK2 gene fusions during evaluation and follow-up were included. Thirty-eight of the 43 identified patients (88.4%) with fusions of JAK2 and 10 different gene partners (most frequently ATXN2L, CAPRIN1, and PCM1) had mycosis fungoides (MF), CD30-positive lymphoproliferative disorders (LPD), or overlap presentations, whereas 4 pcAETCL and 1 peripheral T-cell lymphoma not otherwise specified were identified. Secondary genetic events included mutations of epigenetic and transcriptional regulators. Neither mutational burden, type, or fusion partner distinguished cases with early-stage or aggressive CTCL.Conclusions and relevanceThis case series found that JAK2 fusions were seen in aggressive cytotoxic CTCL as well as in T-cell lymphomas with more indolent behavior, possibly representing a precursor lesion to aggressive evolution with age and comorbidities. The prominence of these fusions supports a potentially larger role for JAK2 targeting in patients with early-stage MF, CD30-positive LPD, or overlap presentations.",
-      "summary": "Researchers examined 43 adults with cutaneous T‑cell lymphoma—including mycosis fungoides and CD30‑positive skin lesions—to see how often they carried JAK2 gene fusions, which are abnormal joins between the JAK2 signaling gene and other partner genes. They found JAK2 fusions in the majority of cases, present in both aggressive and slower‑growing disease, indicating the fusions may act as an early marker and a potential therapeutic target even in early‑stage disease.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article",
-        "Research Support, N.I.H., Extramural"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41123901",
-      "pmid": "41123901",
-      "doi": "10.1001/jamadermatol.2025.4081",
-      "title": "T-Cell Receptor Clonotypes and Aggressive Subtypes in Cutaneous T-Cell Lymphoma.",
-      "authors": "Crisan LL, Li SJ, Afkhami M, Zain J, Rosen ST, Pillai R, Querfeld C.",
-      "journal": "JAMA dermatology",
-      "date": "2026-01-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41123901/",
-      "abstract": "ImportanceT-cell receptor (TCR) clonotype patterns across disease stages and histologic subtypes in mycosis fungoides (MF) and Sézary syndrome (SS) remain poorly characterized, limiting their use in risk stratification.ObjectivesTo assess the association of TCR β (TCRB) and γ (TCRG) clonotypes with disease stage, folliculotropism, large-cell transformation, and overall survival (OS) as well as clonal abundance (percentage of total reads) with immune checkpoint expression.Design, setting, and participantsThis retrospective cohort study conducted at City of Hope (Duarte, California) included patients with stage IA to IVB MF/SS who underwent TCR next-generation sequencing on lesional skin biopsy specimens collected between June 2020 to October 2024; duplicate samples were excluded. Analyses were performed from November 2024 to April 2025.Main outcomes and measuresAssociations between clinical and genetic categorical variables were evaluated using the Fisher exact test. OS was analyzed using Kaplan-Meier estimates, with univariate and multivariable models applied to assess prognostic factors.ResultsOf the 125 patients (42 female [33.6%] and 74 male individuals [66.4%]; mean [SD] age, 62.4 [15.9] years) who underwent TCR sequencing, at least 1 clonal TCRB and/or TCRG gene segment was identified in 98 patients (78%). Clonal TCRB and TCRG segments were detected in 72 (57.6%) and 92 patients (73.6%), respectively. The clonal Vb20 segment was significantly associated with folliculotropism and concurrent large-cell transformation compared with classic MF/SS (7 of 17 [41%] vs 0 of 30 [0%]; P Conclusions and relevanceThis cohort study's analysis of TCRB and TCRG repertoires identified specific clonotypes that were associated with more aggressive subtypes and poorer survival in patients with MF/SS. Incorporating TCR sequencing into clinical practice may enhance risk stratification, enabling earlier identification of high-risk patients who could benefit from closer monitoring and timely implementation of more intensive treatment strategies in the disease course to improve clinical outcomes.",
-      "summary": "Researchers examined the patterns of T‑cell receptor genes—a molecular “ID tag” on immune cells—in skin biopsies from patients with mycosis fungoides and Sézary syndrome, the two main forms of cutaneous T‑cell lymphoma. They discovered that a specific receptor pattern (the Vb20 segment) was tied to more aggressive disease features and poorer survival, indicating that routine gene sequencing could help doctors spot high‑risk patients earlier and adjust treatment accordingly.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article",
-        "Research Support, N.I.H., Extramural"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41417214",
-      "pmid": "41417214",
-      "doi": "10.1007/s13555-025-01619-4",
-      "title": "Clinical Implications of the Skin Microbiota in the Therapy of Cutaneous T Cell Lymphoma: A Scoping Review.",
-      "authors": "Czyz S, Quan J, Yang K, Alhusayen R, Hardin J.",
-      "journal": "Dermatology and therapy",
-      "date": "2025-12-19",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41417214/",
-      "abstract": "Cutaneous T cell lymphomas (CTCL) are non-Hodgkin T cell malignancies defined by malignant T cell transformation and accumulation in the skin. Limited understanding of CTCL pathogenesis, including the role of the tumor microenvironment, hinders effective treatment. Emerging evidence implicates the skin microbiota as a key modulator of disease, with microbial dysbiosis contributing to progression and representing a novel therapeutic target. This review synthesizes findings from 37 rigorously selected studies, outlining current knowledge of the CTCL-associated microbiome, mycobiome, and virome. It evaluates therapeutic strategies aimed at microbial colonization, emphasizing the potential of modulating host-microbe interactions. Additionally, we provide comprehensive clinical insight into the indications for microbial-modulating strategies of the microbiota in CTCL.",
-      "summary": "The review examined dozens of studies on the bacteria, fungi and viruses that normally live on the skin (the skin microbiota) of people with cutaneous T‑cell lymphoma and how these microbes influence the disease and its treatment. It found that an imbalance of these microbes—called dysbiosis—appears to drive disease progression, and that therapies aimed at restoring a healthy skin microbial community could become a useful new strategy for patients. The authors also outline practical guidance on when and how such microbiome‑targeted approaches might be applied in clinical care.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "review-article",
-        "Review",
-        "Journal Article"
-      ],
-      "kind": "review",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41400112",
-      "pmid": "41400112",
-      "doi": "10.1111/cup.70037",
-      "title": "Pediatric Primary Cutaneous CD8+ Aggressive Epidermotropic Cytotoxic T-Cell Lymphoma With Unusually Long Clinical Course.",
-      "authors": "Meng C, Huen A, McCall D, Aung PP, Nagarajan P, Nardi V, Torres-Cabala CA.",
-      "journal": "Journal of cutaneous pathology",
-      "date": "2025-12-16",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41400112/",
-      "abstract": "Primary cutaneous aggressive epidermotropic CD8+ cytotoxic T-cell lymphoma (PCAECTCL) is a rare and aggressive malignancy, with limited documented cases in pediatric patients. This report presents a unique case of a 9-year-old female with PCAECTCL, characterized by widespread erythematous annular lesions that exhibited an indolent clinical course that lasted four years after the development of the initial lesion, contrasting with the typically rapid progression seen in adults. Histopathological and immunohistochemical analyses revealed an atypical CD8+ T-cell infiltrate with marked epidermotropism, loss of CD2 and CD5 expression, and positivity for cytotoxic markers TIA-1 and granzyme B. Molecular studies identified a PCM1::JAK2 gene fusion, linking the disease to JAK/STAT pathway dysregulation, which is a finding previously unreported in pediatric PCAECTCL. Despite partial responses to topical therapies, oral prednisone, and methotrexate, the disease persisted, highlighting therapeutic challenges. This case underscores the importance of molecular profiling in PCAECTCL and suggests potential utility for JAK inhibitors like ruxolitinib.",
-      "summary": "The report describes a 9‑year‑old girl with a rare skin T‑cell lymphoma that usually progresses quickly, but in her case it followed a slow, four‑year course. Laboratory analysis showed the cancer cells were CD8⁺ cytotoxic T‑cells (a type of immune cell that can kill other cells) and carried a PCM1‑JAK2 gene fusion that activates the JAK/STAT signaling pathway, a mutation not previously reported in children with this disease. The authors highlight that molecular profiling can uncover such targets and suggest that JAK‑inhibitor drugs might be useful, although standard treatments only achieved partial responses.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "case-study",
-        "Journal Article",
-        "Case Reports"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41388569",
-      "pmid": "41388569",
-      "doi": "10.1111/ddg.15904",
-      "title": "Recent trends of incidence and mortality of cutaneous lymphomas in Germany.",
-      "authors": "El Najjarine KC, Kajüter H, Wellmann I, Wellmann I, Stang A, Assaf C.",
-      "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
-      "date": "2025-12-12",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41388569/",
-      "abstract": "BackgroundPrimary cutaneous lymphomas (PCL) are primarily composed of cutaneous T-cell lymphomas (CTCL), followed by cutaneous B-cell lymphomas (CBCL). This study aimed to assess the incidence and survival rates of PCL in Germany.MethodsWe analyzed data from the North Rhine-Westphalia Cancer Registry (2008-2021), which covers a population of 18 million. Age-standardized incidence rates and relative survival were calculated.ResultsThe analysis included 3,853 patients with newly diagnosed PCL. Of these, 69.5% were CTCL, and 24.9% were CBCL. The age-standardized incidence of PCL was 10.8 per million person-years. The incidence of both CTCL and CBCL increased over time. PCL cases were also identified in children. The overall five-year relative survival for PCL was 89% (95% CI: 87-92%), with CTCL patients having a survival rate of 91% (95% CI: 88-94%) and CBCL patients of 86% (95% CI: 81-91%). Among patients with Sézary syndrome, the five-year relative survival was 53% (95%: CI:29-77%).ConclusionsThis study represents the largest population-based analysis of PCL in Germany, including both adults and children. The incidence of PCL was higher than previously reported. Additionally, we present the first survival data for PCL in Germany, revealing a notably higher survival probability for patients with Sézary syndrome.",
-      "summary": "Researchers examined German cancer‑registry data from 2008‑2021 to see how often primary cutaneous lymphomas—skin‑based cancers of T‑cells (CTCL) and B‑cells (CBCL)—occur and how long patients survive. They found that both types are becoming more common (about 11 new cases per million people each year) and that overall five‑year survival is high at roughly 89%, though the rare Sézary syndrome subtype has a much lower five‑year survival of about 53%.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41371249",
-      "pmid": "41371249",
-      "doi": "10.1111/cup.70035",
-      "title": "An Unusual Case of Primary Mucocutaneous Cytotoxic T-Cell Lymphoma With Epidermotropism and Phenotype Switch: Diagnostic and Molecular Insights.",
-      "authors": "Singh AP, Obiorah IE.",
-      "journal": "Journal of cutaneous pathology",
-      "date": "2025-12-10",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41371249/",
-      "abstract": "Primary cutaneous aggressive epidermotropic CD8+ cytotoxic T-cell lymphoma (PCAECTCL) is a rare, rapidly progressive cutaneous T-cell lymphoma that poses significant diagnostic challenges, particularly in mucocutaneous variants. We report a case in a 49-year-old man who presented with upper lip swelling initially misdiagnosed as angioedema and cheilitis granulomatosa. A lip biopsy revealed atypical CD4/CD8 double-negative T cells with marked epidermotropism, initially interpreted as pagetoid mycosis fungoides. Subsequent immunophenotyping demonstrated a cytotoxic profile (CD3+, CD2+, CD7+, CD5-, CD4-, CD8+, CD20+, perforin+, granzyme B+, TCRBF1+, CD56-, and TCRδ-). Imaging later identified tongue involvement with a similar phenotype, though CD8 expression was weak and CD20 expression was absent. The disease progressed to lymph nodes, oropharynx, and stomach, with an eventual phenotypic switch to CD8+. Molecular testing confirmed similar clonal T-cell rearrangements across all sites. Sequencing identified JAK3 and TP53 mutations, while chromosomal microarray revealed recurrent losses (1p, 2q, 3p, 4p, 11q, 13q, and 17q) and gains (7q, 17p), without JAK2 fusion. Despite aggressive therapy, the patient died 21 months after diagnosis. This case delineates the importance of early biopsy, integration of molecular studies, and the urgent need for therapies to improve outcomes in this aggressive lymphoma.",
-      "summary": "The report describes a 49‑year‑old man with a very rare, fast‑growing skin T‑cell cancer that first looked like a lip swelling and was initially misdiagnosed; biopsies showed abnormal T cells that changed their surface markers (from CD8‑positive to CD4/CD8‑negative and back) as the disease spread to the tongue, lymph nodes and stomach. Genetic testing found the same cancer clone in all sites and identified mutations in the JAK3 and TP53 genes, which are known to drive aggressive behavior. The authors stress that early tissue sampling and molecular analysis are crucial for correctly diagnosing this lethal lymphoma and highlight the urgent need for better treatments.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article",
-        "Case Reports"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41502290",
-      "pmid": "41502290",
-      "doi": "10.19746/j.cnki.issn.1009-2137.2025.06.044",
-      "title": "[Recent Research Advances in Classification and Treatment of Primary Cutaneous Lymphoma--Review].",
-      "authors": "Yang J, Zheng H, Yiliya A, Tian C.",
-      "journal": "Zhongguo shi yan xue ye xue za zhi",
-      "date": "2025-12-01",
-      "year": 2025,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41502290/",
-      "abstract": "Primary cutaneous lymphoma (PCL) is a group of heterogeneous diseases. Traditional chemotherapy methods often result in substantial toxic side effects due to their low tumor selectivity. Currently, individualized therapy based on the genetic characteristics and target molecules of tumors constitutes the main treatment strategy for managing PCL. In recent years, research on novel treatment options has developed rapidly. These innovative therapies, which primarily include monoclonal antibodies, immune checkpoint inhibitors, small-molecule inhibitors, and chimeric antigen receptor T-cell (CAR-T) therapies, not only expand the treatment options for patients but also significantly improve their survival outcomes. The objective of this article is to provide a comprehensive review of the latest classification system for PCL and the most recent research advancements in cutting-edge treatment strategies.",
-      "summary": "The article reviews how primary cutaneous lymphomas, including cutaneous T‑cell lymphoma, are now classified and treated, emphasizing a shift from traditional chemotherapy toward personalized therapies that target each tumor’s genetic traits. It explains that newer options—such as lab‑made antibodies that lock onto cancer cells, drugs that lift the immune system’s “brakes” (checkpoint inhibitors), tiny molecules that block specific growth signals, and engineered patient T‑cells (CAR‑T) that hunt the cancer—are expanding treatment choices and have been linked to better survival outcomes.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Review",
-        "Journal Article",
-        "English Abstract"
-      ],
-      "kind": "review",
-      "stanford": false,
-      "vet": false
     }
   ],
   "title": "CTCL Literature Tracker",
@@ -9840,29 +9840,29 @@
   "source": "Europe PMC (PubMed / MEDLINE + preprints)",
   "stats": {
     "total": 400,
-    "new_this_run": 5,
-    "archived": 15,
+    "new_this_run": 8,
+    "archived": 23,
     "awaiting_summary": 0
   },
-  "updated": "2026-12-08T02:59:07Z",
+  "updated": "2026-12-15T10:48:58Z",
   "overview": {
     "bullets": [
-      "New drugs that target specific markers on the cancer cells—like brentuximab vedotin (CD30), mogamulizumab (CCR‑4), and JAK/STAT inhibitors—are showing higher response rates, but they can cause serious side effects such as liver problems or graft‑versus‑host disease, so close monitoring is essential.",
-      "Better lab tests, especially the TRBC1 stain and improved skin‑exam protocols, are helping doctors tell early‑stage disease apart from harmless skin changes and avoid misdiagnoses that can delay proper treatment.",
-      "Research shows that the tumor’s surrounding immune environment and even the gut microbiome influence how well treatments work, suggesting that future therapies may combine drugs with approaches that modify these ecosystems.",
-      "Large‑cell transformation and spread to other organs (brain, muscle, blood) remain the biggest warning signs of aggressive disease, underscoring the need for full‑body skin checks and regular blood monitoring even when skin looks stable.",
-      "International guidelines now recommend a step‑wise, personalized plan—starting with less toxic options like phototherapy or interferon, moving to targeted agents, and considering stem‑cell transplant for suitable patients—so treatment can be matched to where the disease is active (skin, blood, nodes)."
+      "Early and accurate diagnosis is becoming easier with new lab stains like TRBC1 that spot cancer‑related T‑cells in skin layers, but blood tests still miss many cases, so thorough skin exams remain crucial.",
+      "Targeted drugs such as mogamulizumab, brentuximab vedotin, and JAK/HDAC inhibitor combos are showing promise, yet they can cause serious liver problems or trigger graft‑versus‑host disease, so close monitoring is essential.",
+      "Research shows the gut microbiome and skin bacteria influence the immune environment of CTCL, hinting that diet or probiotic strategies might someday help control the disease.",
+      "Children with the light‑colored (hypopigmented) form of mycosis fungoides often experience slow‑growing disease that responds well to skin‑focused light therapy, but misdiagnosis as harmless skin conditions can delay treatment.",
+      "Biologic drugs used for psoriasis can mask or worsen hidden CTCL, so any persistent or unusual rash should be re‑biopsied to rule out lymphoma early."
     ],
-    "generated": "2026-12-08",
+    "generated": "2026-12-15",
     "n_papers": 400,
     "n_used": 30,
     "by": "groq"
   },
   "coverage": {
     "window_days": 120,
-    "from": "2026-08-10",
-    "core_hits": 152,
-    "mention_hits": 18,
-    "checked": "2026-12-08"
+    "from": "2026-08-17",
+    "core_hits": 151,
+    "mention_hits": 19,
+    "checked": "2026-12-15"
   }
 }

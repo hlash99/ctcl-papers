@@ -5,32 +5,72 @@
   "source": "Europe PMC (PubMed / MEDLINE + preprints)",
   "stats": {
     "total": 400,
-    "new_this_run": 5,
-    "archived": 15,
+    "new_this_run": 8,
+    "archived": 23,
     "awaiting_summary": 0
   },
-  "updated": "2026-12-08T02:59:07Z",
+  "updated": "2026-12-15T10:48:58Z",
   "overview": {
     "bullets": [
-      "New drugs that target specific markers on the cancer cells—like brentuximab vedotin (CD30), mogamulizumab (CCR‑4), and JAK/STAT inhibitors—are showing higher response rates, but they can cause serious side effects such as liver problems or graft‑versus‑host disease, so close monitoring is essential.",
-      "Better lab tests, especially the TRBC1 stain and improved skin‑exam protocols, are helping doctors tell early‑stage disease apart from harmless skin changes and avoid misdiagnoses that can delay proper treatment.",
-      "Research shows that the tumor’s surrounding immune environment and even the gut microbiome influence how well treatments work, suggesting that future therapies may combine drugs with approaches that modify these ecosystems.",
-      "Large‑cell transformation and spread to other organs (brain, muscle, blood) remain the biggest warning signs of aggressive disease, underscoring the need for full‑body skin checks and regular blood monitoring even when skin looks stable.",
-      "International guidelines now recommend a step‑wise, personalized plan—starting with less toxic options like phototherapy or interferon, moving to targeted agents, and considering stem‑cell transplant for suitable patients—so treatment can be matched to where the disease is active (skin, blood, nodes)."
+      "Early and accurate diagnosis is becoming easier with new lab stains like TRBC1 that spot cancer‑related T‑cells in skin layers, but blood tests still miss many cases, so thorough skin exams remain crucial.",
+      "Targeted drugs such as mogamulizumab, brentuximab vedotin, and JAK/HDAC inhibitor combos are showing promise, yet they can cause serious liver problems or trigger graft‑versus‑host disease, so close monitoring is essential.",
+      "Research shows the gut microbiome and skin bacteria influence the immune environment of CTCL, hinting that diet or probiotic strategies might someday help control the disease.",
+      "Children with the light‑colored (hypopigmented) form of mycosis fungoides often experience slow‑growing disease that responds well to skin‑focused light therapy, but misdiagnosis as harmless skin conditions can delay treatment.",
+      "Biologic drugs used for psoriasis can mask or worsen hidden CTCL, so any persistent or unusual rash should be re‑biopsied to rule out lymphoma early."
     ],
-    "generated": "2026-12-08",
+    "generated": "2026-12-15",
     "n_papers": 400,
     "n_used": 30,
     "by": "groq"
   },
   "coverage": {
     "window_days": 120,
-    "from": "2026-08-10",
-    "core_hits": 152,
-    "mention_hits": 18,
-    "checked": "2026-12-08"
+    "from": "2026-08-17",
+    "core_hits": 151,
+    "mention_hits": 19,
+    "checked": "2026-12-15"
   },
   "papers": [
+    {
+      "title": "Nitrogen Mustard-Induced Wound Model for Epithelial Tissue.",
+      "journal": "Methods in molecular biology (Clifton, N.J.)",
+      "date": "2027-01-01",
+      "first_seen": "2026-12-15",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Sézary syndrome with phenotypic shift and large-cell transformation following mogamulizumab therapy - a case series.",
+      "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-15",
+      "kind": "case",
+      "stanford": false
+    },
+    {
+      "title": "Hypopigmented mycosis fungoides in children: diagnostic pitfalls and management considerations.",
+      "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-15",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Asymptomatic Erythematous-Brownish Plaques Revealing an Unexpected Diagnosis.",
+      "journal": "International journal of dermatology",
+      "date": "2026-12-07",
+      "first_seen": "2026-12-15",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Non-Hodgkin Lymphoma",
+      "journal": "",
+      "date": "2026-12-07",
+      "first_seen": "2026-12-15",
+      "kind": "research",
+      "stanford": false
+    },
     {
       "title": "Mycosis Fungoides With Large Cell Transformation Miscategorized as Primary Cutaneous Anaplastic Large Cell Lymphoma Before Correlation With Complete Skin Exam: A Report of 3 Cases.",
       "journal": "Journal of cutaneous pathology",
@@ -76,6 +116,14 @@
       "journal": "Leukemia & lymphoma",
       "date": "2026-11-26",
       "first_seen": "2026-12-01",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Correction: Gut microbiome in cutaneous T-cell lymphoma: emerging insights into systemic immunity and the gut-skin-tumor axis.",
+      "journal": "Frontiers in immunology",
+      "date": "2026-11-24",
+      "first_seen": "2026-12-15",
       "kind": "research",
       "stanford": false
     },
@@ -181,6 +229,14 @@
       "date": "2026-11-12",
       "first_seen": "2026-11-16",
       "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Cutaneous T-cell lymphoma associated with biologic therapy of psoriasis: A case series.",
+      "journal": "SAGE open medical case reports",
+      "date": "2026-11-10",
+      "first_seen": "2026-12-15",
+      "kind": "case",
       "stanford": false
     },
     {
@@ -965,6 +1021,14 @@
       "kind": "review",
       "stanford": false,
       "backfill": true
+    },
+    {
+      "title": "Prolonged remission of pediatric pityriasis lichenoides et varioliformis acuta after systemic corticosteroid therapy: a case report and scoping review.",
+      "journal": "Italian journal of pediatrics",
+      "date": "2026-09-12",
+      "first_seen": "2026-12-15",
+      "kind": "case",
+      "stanford": false
     },
     {
       "title": "The Development of Non-Tuberculosis Mycobacterial Infections in Sézary Syndrome: A Case Report of Two Patients.",
@@ -3453,70 +3517,6 @@
       "date": "2026-01-06",
       "first_seen": "2026-06-29",
       "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Cutaneous epitheliotropic lymphoma with marked nuclear pleomorphism in a dog.",
-      "journal": "Journal of veterinary science",
-      "date": "2026-01-01",
-      "first_seen": "2026-06-29",
-      "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "JAK2 Fusions in Adult Patients With Mycosis Fungoides and CD30 Lymphoproliferative Disorders.",
-      "journal": "JAMA dermatology",
-      "date": "2026-01-01",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "T-Cell Receptor Clonotypes and Aggressive Subtypes in Cutaneous T-Cell Lymphoma.",
-      "journal": "JAMA dermatology",
-      "date": "2026-01-01",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Clinical Implications of the Skin Microbiota in the Therapy of Cutaneous T Cell Lymphoma: A Scoping Review.",
-      "journal": "Dermatology and therapy",
-      "date": "2025-12-19",
-      "first_seen": "2026-06-29",
-      "kind": "review",
-      "stanford": false
-    },
-    {
-      "title": "Pediatric Primary Cutaneous CD8+ Aggressive Epidermotropic Cytotoxic T-Cell Lymphoma With Unusually Long Clinical Course.",
-      "journal": "Journal of cutaneous pathology",
-      "date": "2025-12-16",
-      "first_seen": "2026-06-29",
-      "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "Recent trends of incidence and mortality of cutaneous lymphomas in Germany.",
-      "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
-      "date": "2025-12-12",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "An Unusual Case of Primary Mucocutaneous Cytotoxic T-Cell Lymphoma With Epidermotropism and Phenotype Switch: Diagnostic and Molecular Insights.",
-      "journal": "Journal of cutaneous pathology",
-      "date": "2025-12-10",
-      "first_seen": "2026-06-29",
-      "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "[Recent Research Advances in Classification and Treatment of Primary Cutaneous Lymphoma--Review].",
-      "journal": "Zhongguo shi yan xue ye xue za zhi",
-      "date": "2025-12-01",
-      "first_seen": "2026-06-29",
-      "kind": "review",
       "stanford": false
     }
   ]
