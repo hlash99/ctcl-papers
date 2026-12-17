@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CTCL Literature Tracker · hlash99</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="88">🔬</text></svg>'>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#06121a">
+<meta name="description" content="Latest peer-reviewed papers and preprints on cutaneous T-cell lymphoma, with plain-language summaries.">
 <style>
   /* Dark "dazzle" look shared with the San Carlos review tracker. Accent: teal. */
   :root{--bg:#070d17;--surface:rgba(16,27,43,.72);--surface2:rgba(22,39,60,.8);--line:rgba(255,255,255,.08);--ink:#eef4fc;--muted:#8fa6bd;
@@ -270,6 +274,10 @@ const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','
 function fmtDate(d){ if(!d) return ""; const [y,m,da]=d.split("-").map(Number);
   return MON[(m||1)-1] + (da?(" "+da):"") + " " + y; }
 
+// Journals date some issues ahead: show when it was found, then the issue month.
+const paperDate = p => p.first_seen && p.date > new Date().toISOString().slice(0,10)
+  ? "Added " + fmtDate(p.first_seen) + " · " + fmtDate(p.date.slice(0,7)) + " issue" : fmtDate(p.date);
+
 let PAPERS = [], FILTER = "all", LATEST_RUN = null, KIND = "all", STAN = false, LIMIT = 60, ARCHIVED = 0;
 const KIND_LABEL = {trial:"Trial", review:"Review", case:"Case report", letter:"Letter"};
 // "New" = first seen on the latest refresh. Papers a catch-up run found late are not "new this week".
@@ -291,7 +299,10 @@ function matchesQuery(p,q){
 
 function render(){
   const q = $("#q").value.trim().toLowerCase();
-  const rows = PAPERS.filter(p => matchesFilter(p) && matchesQuery(p,q));
+  // new papers that are really about CTCL first; ones that only mention it keep their date order
+  const lead = p => isNewP(p) && p.match!=="mention" ? 0 : 1;
+  const rows = PAPERS.filter(p => matchesFilter(p) && matchesQuery(p,q))
+    .map((p,i) => [p,i]).sort((a,b) => lead(a[0])-lead(b[0]) || a[1]-b[1]).map(x => x[0]);
   $("#count").textContent = rows.length + " of " + PAPERS.length + " papers";
   const older = ARCHIVED ? `<button class="more" onclick="loadArchive(this)">Load ${ARCHIVED} older papers from the archive</button>` : "";
   if(!rows.length){ $("#list").innerHTML = '<p class="sub" style="margin-top:24px">No papers match.</p>' + older; return; }
@@ -311,7 +322,7 @@ function render(){
       <h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></h3>
       <div class="meta">
         ${p.journal ? '<span class="j">'+esc(p.journal)+'</span>' : ''}
-        ${p.date ? '<span>· '+fmtDate(p.date)+'</span>' : ''}
+        ${p.date ? '<span>· '+paperDate(p)+'</span>' : ''}
         ${badges}
       </div>
       ${p.summary ? '<p class="summary">'+esc(p.summary)+'</p>' : ''}
