@@ -5,30 +5,30 @@
   "source": "Europe PMC (PubMed / MEDLINE + preprints)",
   "stats": {
     "total": 400,
-    "new_this_run": 8,
-    "archived": 23,
+    "new_this_run": 11,
+    "archived": 34,
     "awaiting_summary": 0
   },
-  "updated": "2026-12-15T10:48:58Z",
+  "updated": "2026-12-21T21:40:47Z",
   "overview": {
     "bullets": [
-      "Early and accurate diagnosis is becoming easier with new lab stains like TRBC1 that spot cancer‑related T‑cells in skin layers, but blood tests still miss many cases, so thorough skin exams remain crucial.",
-      "Targeted drugs such as mogamulizumab, brentuximab vedotin, and JAK/HDAC inhibitor combos are showing promise, yet they can cause serious liver problems or trigger graft‑versus‑host disease, so close monitoring is essential.",
-      "Research shows the gut microbiome and skin bacteria influence the immune environment of CTCL, hinting that diet or probiotic strategies might someday help control the disease.",
-      "Children with the light‑colored (hypopigmented) form of mycosis fungoides often experience slow‑growing disease that responds well to skin‑focused light therapy, but misdiagnosis as harmless skin conditions can delay treatment.",
-      "Biologic drugs used for psoriasis can mask or worsen hidden CTCL, so any persistent or unusual rash should be re‑biopsied to rule out lymphoma early."
+      "New lab tests that spot the cancer’s unique T‑cell markers (like TRBC1/2) are making it easier to catch early or hidden disease and to tell it apart from harmless skin problems.",
+      "Targeted drugs such as mogamulizumab, brentuximab vedotin, and newer combos (e.g., JAK or HDAC inhibitors) are showing real tumor shrinkage, but they can also trigger serious immune‑related side effects that require close monitoring.",
+      "Skin‑focused therapies—especially low‑dose radiation, narrow‑band UVB light, and topical chlormethine—remain effective for early‑stage disease and can keep the cancer under control for years with limited toxicity.",
+      "Research into the tumor’s surrounding environment (blood‑cell profiles, gut microbes, and proteins like CD39 or CD200) is revealing why some patients respond better to treatment and pointing to future personalized approaches.",
+      "Large‑cell transformation and spread to unusual sites (brain, eyes, genital area) still signal a poorer outlook, so regular full‑body skin exams and blood checks are essential even when skin looks stable."
     ],
-    "generated": "2026-12-15",
+    "generated": "2026-12-21",
     "n_papers": 400,
     "n_used": 30,
     "by": "groq"
   },
   "coverage": {
     "window_days": 120,
-    "from": "2026-08-17",
-    "core_hits": 151,
-    "mention_hits": 19,
-    "checked": "2026-12-15"
+    "from": "2026-08-23",
+    "core_hits": 156,
+    "mention_hits": 20,
+    "checked": "2026-12-21"
   },
   "papers": [
     {
@@ -37,6 +37,46 @@
       "date": "2027-01-01",
       "first_seen": "2026-12-15",
       "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Mycosis Fungoides With Pseudocarcinomatous Hyperplasia Initially Mimicking Squamous Cell Carcinoma.",
+      "journal": "The Journal of dermatology",
+      "date": "2026-12-19",
+      "first_seen": "2026-12-21",
+      "kind": "letter",
+      "stanford": false
+    },
+    {
+      "title": "Systemic Janus kinase inhibitors in mycosis fungoides and Sézary syndrome: unravelling clinical complexity through real-world experience.",
+      "journal": "The British journal of dermatology",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-21",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Detection of circulating TRBC-restricted T cells by TRBC1/2 and CCR7/CD45RA-based subset analysis in mycosis fungoides.",
+      "journal": "International journal of hematology",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-21",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Peripheral eosinophil profiles and hematologic inflammatory indices in children with early-stage mycosis fungoides: a retrospective case-control study.",
+      "journal": "Cutaneous and ocular toxicology",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-21",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Calibrating Reassurance About Dupilumab and Cutaneous T-Cell Lymphoma in Children.",
+      "journal": "Pediatric dermatology",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-21",
+      "kind": "letter",
       "stanford": false
     },
     {
@@ -80,6 +120,14 @@
       "stanford": false
     },
     {
+      "title": "miR-331-3p suppresses cutaneous T-cell lymphoma cell proliferation through TSPAN18 targeting and modulates the in vitro response to PD-1 blockade.",
+      "journal": "Frontiers in medicine",
+      "date": "2026-12-03",
+      "first_seen": "2026-12-21",
+      "kind": "research",
+      "stanford": false
+    },
+    {
       "title": "Mycosis fungoides with large-cell transformation metastatic to the central nervous system.",
       "journal": "Journal of hematopathology",
       "date": "2026-12-02",
@@ -88,11 +136,35 @@
       "stanford": false
     },
     {
+      "title": "Geriatric-onset atopic dermatitis refractory to dupilumab: a diagnostic and therapeutic challenge with microbiome implications.",
+      "journal": "The British journal of dermatology",
+      "date": "2026-12-01",
+      "first_seen": "2026-12-21",
+      "kind": "case",
+      "stanford": false
+    },
+    {
+      "title": "Abstracts of the Annual Meeting of the Iuliu Hațieganu University of Medicine and Pharmacy : 2nd – 11th December 2026, Cluj-Napoca",
+      "journal": "Medicine and pharmacy reports",
+      "date": "2026-12-01",
+      "first_seen": "2026-12-21",
+      "kind": "research",
+      "stanford": false
+    },
+    {
       "title": "Nocardiosis in the COVID-19 Era: A Narrative Review of Pathogenesis, Clinical Challenges, and the Gut-Lung Axis.",
       "journal": "MicrobiologyOpen",
       "date": "2026-12-01",
       "first_seen": "2026-12-01",
       "kind": "review",
+      "stanford": false
+    },
+    {
+      "title": "Durable local control of folliculotropic mycosis fungoides treated with 8 Gy in 2 fractions and tungsten eye shields.",
+      "journal": "BJR case reports",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-21",
+      "kind": "case",
       "stanford": false
     },
     {
@@ -192,6 +264,14 @@
       "stanford": false
     },
     {
+      "title": "Cutaneous T-cell Lymphomas of the External Genital Organs: Clinical Presentation, Diagnosis, and Treatment.",
+      "journal": "Cureus",
+      "date": "2026-11-16",
+      "first_seen": "2026-12-21",
+      "kind": "review",
+      "stanford": false
+    },
+    {
       "title": "Chlormethine Treatment Effectively Targets the Tumor Microenvironment in Early-stage Mycosis Fungoides patients",
       "journal": "",
       "date": "2026-11-16",
@@ -205,6 +285,14 @@
       "date": "2026-11-15",
       "first_seen": "2026-11-16",
       "kind": "letter",
+      "stanford": false
+    },
+    {
+      "title": "Photosensitivity in Mycosis Fungoides: From Photosensitive Mycosis Fungoides to Narrowband Ultraviolet B-Induced Abnormal Light Reactions.",
+      "journal": "Cureus",
+      "date": "2026-11-14",
+      "first_seen": "2026-12-21",
+      "kind": "review",
       "stanford": false
     },
     {
@@ -3429,94 +3517,6 @@
       "date": "2026-03-01",
       "first_seen": "2026-06-29",
       "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "Cutaneous T-Cell Lymphoma With Conjunctival T-Lymphocyte Infiltration in a Dog.",
-      "journal": "Veterinary ophthalmology",
-      "date": "2026-03-01",
-      "first_seen": "2026-06-29",
-      "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "Emerging epidemiological trends in primary cutaneous lymphomas: a population-based analysis.",
-      "journal": "Clinical and experimental dermatology",
-      "date": "2026-03-01",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Harnessing arginase 2-specific CD8+ T cells to target immunosuppressive cutaneous T-cell lymphoma.",
-      "journal": "The British journal of dermatology",
-      "date": "2026-03-01",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Beyond CD30: Dual-Targeting of Malignant and Regulatory T Cells by Brentuximab Vedotin Remodels the Lymphoma Microenvironment and Overcomes Resistance via BCL2 Inhibition in Mycosis Fungoides.",
-      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "date": "2026-02-28",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Multiharmonic imaging-based automated recognition of cutaneous T-cell lymphoma.",
-      "journal": "The British journal of dermatology",
-      "date": "2026-02-01",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Inducible Costimulator and Its Ligand Promote Proliferation and Migration of Tumor Cells in Cutaneous T-Cell Lymphoma.",
-      "journal": "International journal of molecular sciences",
-      "date": "2026-01-30",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Primary Cutaneous Peripheral T-Cell Lymphoma With TFH Phenotype With Divergent Clonal B- and Plasma-Cell Populations and DNMT3A Mutation.",
-      "journal": "Journal of cutaneous pathology",
-      "date": "2026-01-29",
-      "first_seen": "2026-06-29",
-      "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "Sézary syndrome arising from cutaneous epitheliotropic T-cell lymphoma, resembling human folliculotropic mycosis fungoides, in a dog.",
-      "journal": "Journal of comparative pathology",
-      "date": "2026-01-28",
-      "first_seen": "2026-06-29",
-      "kind": "case",
-      "stanford": false
-    },
-    {
-      "title": "Mycosis Fungoides Is a Proliferation of Multiple Mutational Subclones.",
-      "journal": "The Journal of dermatology",
-      "date": "2026-01-27",
-      "first_seen": "2026-06-29",
-      "kind": "review",
-      "stanford": false
-    },
-    {
-      "title": "Targeting FOXM1 regulates metabolic signatures through ROS-dependent JNK/Bmi1/Skp2 axis in human cutaneous T-cell lymphoma.",
-      "journal": "Cell death & disease",
-      "date": "2026-01-07",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Cutaneous T-cell lymphoma in Kuwait: a retrospective analysis of treatment modalities and prognostic factors.",
-      "journal": "International journal of hematology",
-      "date": "2026-01-06",
-      "first_seen": "2026-06-29",
-      "kind": "research",
       "stanford": false
     }
   ]

@@ -24,6 +24,121 @@
       "match": "mention"
     },
     {
+      "id": "MED:43216982",
+      "pmid": "43216982",
+      "doi": "10.1111/1346-8138.70614",
+      "title": "Mycosis Fungoides With Pseudocarcinomatous Hyperplasia Initially Mimicking Squamous Cell Carcinoma.",
+      "authors": "Mae K, Hayakawa K, Fukaura A, Irisawa R, Harada K.",
+      "journal": "The Journal of dermatology",
+      "date": "2026-12-19",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216982/",
+      "abstract": "",
+      "summary": "",
+      "summary_by": "none",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "Letter"
+      ],
+      "kind": "letter",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43207558",
+      "pmid": "43207558",
+      "doi": "10.1093/bjd/ljag528",
+      "title": "Systemic Janus kinase inhibitors in mycosis fungoides and Sézary syndrome: unravelling clinical complexity through real-world experience.",
+      "authors": "Ruan Y, Ke H, Chen L, Pan M, Zheng J, Shen X.",
+      "journal": "The British journal of dermatology",
+      "date": "2026-12-18",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207558/",
+      "abstract": "",
+      "summary": "",
+      "summary_by": "none",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43190889",
+      "pmid": "43190889",
+      "doi": "10.1007/s12185-026-04347-3",
+      "title": "Detection of circulating TRBC-restricted T cells by TRBC1/2 and CCR7/CD45RA-based subset analysis in mycosis fungoides.",
+      "authors": "Aruga Y, Ikeda C, Usui A, Ito Y, Kaimi Y, Takeuchi M, Fukuda T, Izutsu K, Matsui H.",
+      "journal": "International journal of hematology",
+      "date": "2026-12-15",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190889/",
+      "abstract": "Mycosis fungoides (MF) and Sézary syndrome (SS) are cutaneous T-cell lymphomas that require accurate assessment of peripheral blood involvement. However, identifying circulating neoplastic T cells can be challenging, particularly in cases lacking a characteristic aberrant immunophenotype. We report a case of advanced MF in which morphologically atypical lymphocytes in the peripheral blood expressed CD7, making them difficult to distinguish from normal CD4+ T cells by conventional flow cytometry. Analysis of T-cell receptor β-chain constant region (TRBC) expression revealed marked TRBC2 restriction among CD4+ T cells, predominantly localized within the CCR7+/CD45RA - central memory T-cell (TCM) compartment. T-cell receptor fragment analysis revealed dominant peaks of identical fragment lengths in peripheral blood and lymph node specimens, suggesting a potential clonal relationship between the circulating atypical lymphocytes and the lymph node lesions. Blood involvement decreased to B0 following treatment. Although TRBC2 restriction was no longer readily apparent in the overall CD4+ T-cell population, it persisted in the TCM subset, suggesting the continued presence of a disease-associated T-cell population. Subset-specific TRBC analysis may provide complementary information for assessing blood involvement and monitoring treatment response in MF/SS and other mature T-cell neoplasms in which conventional immunophenotyping cannot readily identify neoplastic cells.",
+      "summary": "The researchers showed that in a patient with advanced mycosis fungoides, a type of skin‑based T‑cell cancer, the cancerous T cells in the blood could be spotted by looking at which version of a T‑cell receptor gene (TRBC2) they carried and by focusing on a specific memory‑cell subgroup (central memory T cells). This method revealed a clonal link between the blood cells and the tumor in the lymph node and allowed the team to track disease reduction after therapy, even when standard cell‑surface markers could not differentiate the cancer cells from normal ones.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43191085",
+      "pmid": "43191085",
+      "doi": "10.1080/15569527.2026.2778481",
+      "title": "Peripheral eosinophil profiles and hematologic inflammatory indices in children with early-stage mycosis fungoides: a retrospective case-control study.",
+      "authors": "Çetinarslan T, Türe Avcı B, Arslan H, Türel Ermertcan A, Cengiz Özyurt B, Temiz P, Şahin MT, Fölster-Holst R.",
+      "journal": "Cutaneous and ocular toxicology",
+      "date": "2026-12-15",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191085/",
+      "abstract": "Background: Mycosis fungoides (MF) is the most common type of cutaneous T-cell lymphoma but is rare in childhood. Peripheral eosinophilia and hematologic inflammatory indices have been investigated in adult MF, whereas their significance in pediatric MF remains unclear. Objective: To evaluate the clinical features, treatment outcomes, and peripheral blood parameters of pediatric MF and to investigate differences in laboratory findings across MF subtypes. Materials and methods: Children with clinically and histopathologically confirmed MF and pediatric controls with non-inflammatory dermatoses were retrospectively evaluated. Pretreatment laboratory parameters were compared between groups and across MF subtypes. Results: The study included 29 children with stage IA MF and 29 controls. Hypopigmented MF was the predominant subtype (62.1%), followed by folliculotropic MF (27.6%). Narrowband ultraviolet B phototherapy was the most frequently used treatment (72.4%). No relapses were observed during a mean follow-up of approximately 5 years. Median absolute eosinophil counts and percentages were significantly higher in patients with MF (0.23 vs. 0.13 × 10⁹/L, p = 0.005; 2.9% vs. 1.8%, p = 0.001, respectively). Mean LDH levels did not differ significantly (238.86 ± 62.30 vs. 210.97 ± 48.70 U/L, p = 0.063), although LDH elevation above laboratory-specific upper reference limits was more frequent in patients with MF (41.4% vs. 0%, p Conclusion: Peripheral eosinophil counts and percentages were higher in children with stage IA MF than in controls. No significant subtype-related laboratory differences were observed. The clinical significance of these findings remains unclear.",
+      "summary": "Researchers looked at blood tests from children with early‑stage mycosis fungoides, a rare skin T‑cell lymphoma, and compared them to kids with non‑inflamed skin conditions. They found that the lymphoma patients had higher numbers of eosinophils—a type of white blood cell linked to allergic and inflammatory responses—while other lab values were similar. The study suggests eosinophil levels may be a distinguishing feature in pediatric MF, though its exact meaning is still unknown.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43192812",
+      "pmid": "43192812",
+      "doi": "10.1111/pde.70441",
+      "title": "Calibrating Reassurance About Dupilumab and Cutaneous T-Cell Lymphoma in Children.",
+      "authors": "Riveros MCA, Borges AA, Levada LP.",
+      "journal": "Pediatric dermatology",
+      "date": "2026-12-15",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192812/",
+      "abstract": "",
+      "summary": "",
+      "summary_by": "none",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "Letter"
+      ],
+      "kind": "letter",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "MED:43164338",
       "pmid": "43164338",
       "doi": "10.1111/ddg.70804x",
@@ -109,7 +224,8 @@
       "summary_by": "groq",
       "first_seen": "2026-12-15",
       "pub_types": [
-        "Study Guide"
+        "Study Guide",
+        "Book"
       ],
       "kind": "research",
       "stanford": false,
@@ -141,6 +257,29 @@
       "match": "core"
     },
     {
+      "id": "MED:43207665",
+      "pmid": "43207665",
+      "doi": "10.3389/fmed.2026.1946502",
+      "title": "miR-331-3p suppresses cutaneous T-cell lymphoma cell proliferation through TSPAN18 targeting and modulates the in vitro response to PD-1 blockade.",
+      "authors": "Zhang C, Lu C, Wang Q, Shi J, Fan D, Song C.",
+      "journal": "Frontiers in medicine",
+      "date": "2026-12-03",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207665/",
+      "abstract": "Background: Cutaneous T-cell lymphoma (CTCL) is a heterogeneous T-cell malignancy with limited treatment options in advanced disease. This study investigated miR-331-3p, its relationship with TSPAN18, and responses to PD-1 blockade in vitro.Methods: Skin specimens from 30 CTCL patients and 19 healthy controls were analyzed by quantitative PCR. Patients included 24 with mycosis fungoides and six with Sézary syndrome; 18 had early-stage and 12 had advanced-stage disease at initial evaluation. Expression was compared across clinical stages and CTCL cell lines. Proliferation, apoptosis, and Bax/Bcl-2 expression were assessed using CCK-8, fluorescence microscopy, Annexin V/PI cytometry, and Western blotting. TSPAN18 targeting was evaluated using dual-luciferase, knockdown, and rescue assays. HUT78 cells were co-cultured with activated peripheral blood mononuclear cells in the presence or absence of pembrolizumab. Results: miR-331-3p was downregulated in CTCL tissues and cell lines, while TSPAN18 expression was elevated in CTCL tissues. miR-331-3p overexpression reduced proliferation and increased apoptosis, accompanied by altered Bax and Bcl-2 expression. Reporter and rescue experiments supported TSPAN18 as a functional target. miR-331-3p expression did not differ significantly between early-stage and advanced-stage CTCL (P = 0.5964). Clinical miR-331-3p and TSPAN18 expression showed no significant correlation (Spearman's ρ = -0.0784; P = 0.6916; n = 28). Combined miR-331-3p overexpression and pembrolizumab treatment yielded the lowest co-culture metabolic viability. Conclusions: miR-331-3p exhibits antiproliferative and pro-apoptotic activity partly associated with TSPAN18 regulation. Co-culture findings are exploratory and do not establish immune-mediated synergy. The axis warrants further mechanistic, in-vivo, and clinical validation before biomarker or therapeutic applications can be established.",
+      "summary": "Researchers found that a small RNA molecule called miR‑331‑3p is reduced in skin lesions from people with cutaneous T‑cell lymphoma, and that raising its level in lymphoma cells slows their growth and triggers cell death by targeting a protein named TSPAN18. In lab experiments, combining extra miR‑331‑3p with the immune drug pembrolizumab (a PD‑1 blocker) lowered the viability of lymphoma cells even further, suggesting the pathway might boost treatment effects, though this needs more testing in animals and patients.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "MED:43127153",
       "pmid": "43127153",
       "doi": "10.1007/s12308-026-00754-x",
@@ -160,6 +299,54 @@
         "Case Reports"
       ],
       "kind": "case",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43193373",
+      "pmid": "43193373",
+      "doi": "10.1093/bjd/ljag444.021",
+      "title": "Geriatric-onset atopic dermatitis refractory to dupilumab: a diagnostic and therapeutic challenge with microbiome implications.",
+      "authors": "Hai J.",
+      "journal": "The British journal of dermatology",
+      "date": "2026-12-01",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193373/",
+      "abstract": "Background: Late-onset atopic dermatitis (AD) presenting in elderly patients is increasingly recognized but diagnostically challenging. Elderly patients are underrepresented in clinical trials often due to due to strict exclusion criteria such as existing comorbidities, polypharmacy, or higher safety risks. Additionally, the immunologic landscape of aging ('inflammaging')-including altered skin barrier function, microbiome dysbiosis, and shifts in innate and adaptive immunity-may contribute to atypical disease presentations and variable therapeutic responses.1-3 We present a case of geriatric-onset AD refractory to dupilumab, notable for patient-reported response to antibiotic therapy and subsequent transition to nemolizumab. Through this case we also discuss the emerging role of cutaneous microbiome dysbiosis in treatment-resistant disease. Case presentation/materials and methods: A 77-year-old male with no prior history of atopy presented with new-onset generalized pruritic rash beginning at age 70. Clinical examination demonstrated diffuse xerosis with eczematous patches involving the trunk, bilateral thighs, buttocks, and neck without lymphadenopathy. Skin biopsy demonstrated spongiotic dermatitis, further supporting eczematous dermatitis as the leading diagnosis. An extensive workup was undertaken to exclude alternative etiologies, including chest CT (negative for malignancy), T-cell receptor gene rearrangement studies (negative for mycosis fungoides), CBC, and CMP. Drug eruption was also excluded on histopathology. The patient was initiated on dupilumab 300 mg every 2 weeks in September 2023 with adjunctive topical triamcinolone 0.1% ointment and tacrolimus 0.1% ointment. Despite over 2 years of dupilumab injections, the patient experienced persistent pruritus and intermittent flares of eczema. Notably, the patient experienced meaningful improvement on two separate occasions associated with short courses of amoxicillin-clavulanate. First, during a course prescribed for a dental procedure in November 2025, after which pruritus recurred upon discontinuation. We subsequently prescribed a 10-day trial in March 2026, after which the patient reported pruritus and eczema improved significantly, although not as much as with first exposure. Given the patient's recalcitrant disease, nemolizumab was initiated in April 2026, with continuation of topical therapies. Results: The temporal relationship between antibiotic exposure and skin clearance raises clinical suspicion for Staphylococcus aureus dysbiosis as a potential contributor to disease persistence and dupilumab failure.7 It also suggests a pattern of microbiome-dependent disease activity. Literature supports the role of S. aureus overcolonization in driving type 2 inflammation and perpetuating barrier dysfunction. Notably, dupilumab has been shown to shift the skin microbiome toward greater diversity and reduced S. aureus burden, yet clinical and microbiome responses may be dissociated in some patients.4,5 Nemolizumab (FDA-approved in December 2024) is an anti-IL-31 receptor alpha monoclonal antibody that offers a distinct mechanistic approach by targeting the neuroimmune itch-inflammation axis particularly relevant in patients' refractory pruritus.6,8. Conclusions: This case illustrates the diagnostic and therapeutic complexity of geriatric-onset AD refractory to biologic therapy. Two separate antibiotic-associated clinical responses in the same patient exemplifies how S. aureus dysbiosis may act as an unresolved driver of inflammation independent of IL-4/IL-13 pathway blockade in some patients, especially the elderly.1-5 Clinicians should consider cutaneous microbiome dynamics when evaluating biologic non-response. The transition to nemolizumab in this dupilumab-refractory patient highlights the growing importance of mechanistically diverse biologic options in difficult-to-treat geriatric AD.6-8 Outcomes following nemolizumab initiation are pending and will be reported at the time of presentation.",
+      "summary": "A 77‑year‑old man developed new‑onset eczema in his 70s that did not improve after more than two years of dupilumab, a drug that blocks key allergy signals. His itching got noticeably better each time he took a short course of antibiotics, suggesting that an overgrowth of Staphylococcus aureus bacteria on his skin may be driving the disease despite the biologic therapy. Because dupilumab wasn’t working, doctors switched him to nemolizumab, a newer antibody that targets the itch‑inducing IL‑31 pathway, hoping for better control of his symptoms.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "kind": "case",
+      "stanford": false,
+      "vet": false,
+      "match": "mention"
+    },
+    {
+      "id": "PMC:PMC13869306",
+      "pmid": null,
+      "doi": null,
+      "title": "Abstracts of the Annual Meeting of the Iuliu Hațieganu University of Medicine and Pharmacy : 2nd – 11th December 2026, Cluj-Napoca",
+      "authors": "Roșioară A, Ciuciuc N, Sîrbu D, Curșeu D, Agapie A, Popescu C, Băbțan A, Popa M, Cherecheș R, Năsui B, Poenar S, Dan M, Baldea I, Filip G, Coada C, Dulf D, Giorgi F, Hosu-Durnea D, Cătană G, Terṭan O, Florea M, Miglietta S, Clichici S, Samoilă L, Bodoki E, Samoilă O, Voștinaru O, Dinte E, Bodoki A, Iacob B, Șușman S, Clichici S, Antemie R, Pele R, Marc G, Mureșan X, Țigu A, Fizeșan I, Creștin I, Samoilă O, Oniga O, Clichici S, Roman-Pepine D, Moldovan R, Clichici S, Decea N, Florea A, Șerban A, Roman A, Filip G, Silaghi C, Damian L, Bala C, Georgescu C, Kacso I, Pop S, Puia A, Macovei C, Zaharie G, Hăşmăşanu M, Grosu N, Drugan T, Matyas M, Farcaş A, Goidescu C, Stoia M, Anton F, Pârvu A, Crişan C, Hognogi D, Borda I, Ungur R, Borda I, Ungur R, Brumboiu M, Tamșa M, Vișovan R, Botar A, Patraulea B, Iaru I, Brumboiu M, Patraulea B, Vișovan R, Tamșa M, Botar A, Iaru I, Chira A, Crăciun R, Mocan O, Stoicescu L, Buzdugan E, Grosu A, Crișan D, Mihacea M, Bolunduț A, Popa A, Șufană C, Lazea C, Hăşmăşanu M, Matyas M, Nicoară S, Zaharie G, Ciobanu D, Oros L, Maghiar D, Ahmad K, Bala C, Rus I, Smailovic S, Istrate M, Dădârlat-Pop A, Roșianu H, Istrate M, Roşianu Ş, Moț Ş, Dădârlat-Pop A, Weiss-Moț I, Rus I, Şerban A, Minciuna I, Gherman M, Hodor D, Indre M, Taru V, Fodor A, Taluta C, Ignat M, Fischer P, Tefas C, Buzias M, Farcau O, Ciocan A, Alexa A, Fratila T, Pralea I, Iuga C, Stefanescu H, Procopet B, Rus I, Dădârlat-Pop A, Șerban A, Moț Ș, Roșianu H, Buzoianu A, Minciuna I, Gherman M, Hodor D, Indre M, Taru V, Fodor A, Taluta C, Ignat M, Fischer P, Tefas C, Buzias M, Farcau O, Ciocan A, Alexa A, Fratila T, Stefanescu H, Procopet B, Buziaș M, Grapă C, Besleagă M, Khalili M, Cioclu G, Tefas C, Mocan T, Procopeț B, Spârchez Z, Crăciun R, Lungoci C, Oniu T, Teodorescu R, Desagă C, Mihailov A, Şimon I, Solomonean A, Magdaș T, Mazǎre A, Ştef A, Molnar A, Bodolea C, Pusta A, Irimes M, Coker D, Martian P, Suciu M, Pandrea S, Tertis M, Oprean R, Cristea C, Tertis M, Martian P, Porfire A, Suciu M, Pall E, Opris R, Baciu A, Costache C, Pelmuș M, Gorun S, Cristea C, Feier B, Dinte E, Roman A, Cristea C, Cernat A, Tataru A, Balla A, Tertis M, Costan C, Bajura A, Cristea C, Bodoki A, Iacob B, Sale A, Gog R, Iurian S, Bodoki E, Marc G, Oniga O, Leonte D, Oniga S, Crișan O, Casian T, Tomuță I, Kovács B, Norocel E, Iurian S, Găvan A, Porfire A, Cherecheș R, Oprea A, Achim M, Toiu A, Vlase A, Vlase L, Casian T, Pârvu A, Nechita M, Iurian S, Oniga I, Pașca D, Cimbalo A, Loghin F, Manyes L, Clichici A, Gasparik C, Moldovan M, Dudea D, Ghinea R, Tamaș T, Băciuț M, Bran S, Onișor F, Armencea G, Manea A, Crișan L, Stoia S, Mitre I, Văcăraș S, Băciuț G, Mocan R, Dinu C, Pop R, Cîmpean S, Pop-Ciutrilă I, Bud M, Merfea M, Hedeșiu M, Borșa R, Aluaș M, Onaciu A, Toma V, Știufiuc R, Baciu S, Băciuț M, Grecu A, Burde A, Manole M, Mitre I, Crișan L, Moldovan C, Feder R, David L, Marțian P, Rotar H, Rotar A, Budușan M, Onișor F, Roman R, Mureșan O, Moldovan M, Ciurea M, Baciut M, Borșa R, Rotar A, Onaciu A, Toma V, Știufiuc R, Baciu S, Băciuț M, Grecu A, Burde A, Manole M, Mitre I, Crișan L, Moldovan C, Feder R, David L, Marțian P, Aluaș M, Rotar H, Pandrea S, Pandrea S, Moise A, Duțu A, Pepelea L, Coman R, Grivei A, Iancu D, Coman I, Bogdan C, Casian T, Iurian S, Tefas L, Cornilă A, Savencu I, Ben Abdelatif S, Moldovan M, Bogdan C, Iurian S, Safta D, Bud D, Moldovan M, Gavrilaș L, Kesmarki B, Silaghi H, Pop L, Braicu C, Georgescu C, Silaghi C, Ciobârcă D, Frumuzachi O, Miere D, Filip L, Pașca D, Gavrilaș L, Pandrea S, Pandrea S, Moise A, Duțu A, Pepelea L, Pandrea S, Pandrea S, Moise A, Duțu A, Pepelea L, Cabău G, Straton A, Barovic M, Danci V, Pamfil C, Netea M, Chavakis T, Joosten L, Crișan T, Pralea I, Ungur A, Mureșan X, Teodorescu A, Pirv S, Nicorici A, Cozma M, Moldovan C, Gulei D, Feder R, Melnic E, Iuga C, Isachesku E, Budișan L, Braicu C, Ciocan C, Soritau O, Ioviță A, Zănoagă O, Raduly L, Cenariu M, Netea-Maier R, Berindan-Neagoe I, Cenariu D, Pralea I, Munteanu R, Feder R, Tigu A, Braicu C, Gulei D, Moldovan C, Feder R, Onaciu A, Pralea I, Moldovan R, Toma V, Borșa R, Știufiuc R, Mureșan X, Pralea I, Nistor M, Țigu A, Cenariu D, Cucoreanu C, Dindelegan G, Iuga C, Badii M, Liu Z, Ballan M, Gaal O, Cabău G, Nica V, Straton A, David A, Hotea I, Pamfil C, Rednic S, Popp R, Xu C, Crişan T, Joosten L, Ungur M, Bogos L, Moldovan R, Teodorescu A, Franzon L, Buzoianu A, Iuga C, Ioviță A, Isachesku E, Zănoagă O, Raduly L, Budișan L, Braicu C, Ciocan C, Tirpe A, Strilciuc Ș, Bender A, Berindan-Neagoe I, Chiroi P, Tanasa R, Banciu H, Strilciuc S, Berindan-Neagoe I, Moldovan R, Bogos L, Pralea I, Moldovan A, Maslyennikov Y, Bărar A, Ursu Ș, Kacso I, Potra A, Iuga C, Trif A, Zanoaga O, Raduly L, Ciocan C, Muresan M, Be-leaua M, Gurzu S, Braicu C, Pop O, Berindan-Neagoe I, Tigu A, Pralea I, Nistor M, Gulei D, Cenariu D, Muresan X, Teodorescu A, Moldovan C, Iuga C, Tomuleasa C, Borșa R, Onaciu A, Toma V, Clichici A, Prodan C, Gasparik C, Dudea D, Moldovan M, Baciu S, Grecu A, Burde A, Manole M, Moldovan C, Feder R, David L, Marțian P, Crișan L, Mitre I, Băciuț M, Știufiuc R, Toma V, Borșa R, Moldovan C, Feder R, Știufiuc R, Korhan P, Ungur A, Mureșan X, Teodorescu A, Moldovan C, Islakoğlu Y, Bağırsakçı E, Atabey S, Iuga C, Grama A, Mititelu A, Pop T, Bota C, Gherman L, Pop D, Cismaru G, Iacob B, Bodoki E, Gavrilaș L, Mocan A, Kesmarki B, Crișan G, Irimie D, Tomoaia R, Nechita V, Budișan L, Strilciuc Ș, Pop D, Hart-Foia N, Tomoaia R, Cismaru G, Pop D, Caloian B, Frîngu F, Bardoș K, Pop D, Cozma A, Gerdanovics C, Gerdanovics A, Milaciu M, Leach N, Negrean V, Suciu Ș, Clichici S, Orășan O, Soancă A, Cândea A, Caloian C, Moldovan R, Toma V, Pop R, Lupu M, Căinap S, Clichici S, Căinap C, Cismaru G, Coldea R, Almasan A, Minciuna I, Fringu F, Irimie D, Comsa D, Caloian B, Cismaru G, Gusetu G, Rosu R, Beyer R, Tomoaia R, Pop D, Moldovan R, Iuga C, Pop C, Mârza S, Hoța A, Tăbăran F, Sall I, Uifălean A, Mogoșan E, Voștinaru O, Mogoșan C, Pralea I, Iacobescu M, Hammer E, Dhople V, Michalik S, Völker U, Iuga C, Fizeșan I, Popa D, Vlase A, Mîrza O, Filip L, Vlase L, Manyes L, Loghin F, Pop L, Isachesku E, Raduly L, Bica C, Chira S, Strilciuc S, Ciocan C, Moldovan C, Stiufiuc R, Bujoreanu C, Petrut B, Berindan-Neagoe I, Moldovan C, Onaciu A, Moldovan R, Pralea I, Toma V, Borșa M, Știufiuc R, Creștin I, Muntean D, Hales D, Cornilă A, Kiss B, Cristea C, Porfire A, Iurian S, Iovanov R, Rus L, Suciu M, Miclăuș M, Porfire A, Tomuță I, Cismaru G, Tomoaia R, Pop D, Iancu J, Cernat A, Tertiș M, Groza A, Cristea C, Telecan T, Filip G, Matei M, Bâldea I, Toma V, Moldoveanu C, Sevastre-Berghian A, Vlase A, Chiș I, Costache C, Clichici S, Filip A, Ardelean B, Lotrean L, Medan Ș, Ionuțaș E, Popa A, Cata E, Cojocariu V, Apetrei M, Buzoianu M, Danciu A, Andras I, Stanca D, Crișan N, Toc D, Porfire A, Suciu M, Bogdan D, Nutu M, Costache C, Tertis M, Hadade N, Cristea C, Roman A, Soancă A, Micu C, Ionuțaș E, Medan P, Popa A, Cata E, Cojocariu V, Apetrei M, Buzoianu M, Danciu A, Andras I, Stanca D, Crișan N, Helder L, Ostman M, Grigorescu A, Badii M, Gaal O, Cabău G, Nica V, Pamfil C, Rednic S, Netea M, Crişan T, Joosten L, Andreica S, Cismaru G, Tucan P, Baciut M, Bran S, Dinu C, Hedesiu M, Onaciu A, Borșa R, Toma V, Ionescu C, Știufiuc R, Scurtu R, Staykov H, Dragomanova S, Tancheva L, Dimitrova S, Țundrea E, Crișan G, Florian I, Stanca V, Andras I, Porav-Hadade D, Medan P, Buzoianu M, Giurgiu L, Coman I, Crișan N, Bolundut A, Lazea C, Șufană C, Cainap S, Rancea R, Bucerzan S, Szabo C, Lazăr C, Alkhzouz C, Miclea D, Vulturar R, Tigu A, Moldovan C, Badulescu I, Badea A, Filip G, Tecar C, Mureșanu D, Vulturar R, Toma D, Cismaru G, Onisor F, Dinu C, Manea A, Crisan L, Tamas T, Mocan R, Baciut M, Bran S, Florea A, Dudescu M, Baldea I, Muntean M, Moldovan R, Decea N, Vilau C, Magdas T, Filip G, Jurca C, Petchesi C, Chiș A, Vulturar R, Țoc D, Colosi I, Costache C, Colosi H, Maniu A, Cismaru G, Bardoș K, Frîngu F, Tomoaia R, Pop D, Surd A, Zaharie G, Gaborean G, Vulturar D, Todea D, Leucuța D, Măluțan A, Iuhas C, Oancea M, Bucuri C, Roman M, Ormindean C, Mihu D, Ciortea R, Ehdaie B, Vickers A, Caloian B, Velescu M, Popa G, Pop D, Dulgheriu E, Neculicioiu V, Toc D, Colosi I, Costache C, Luca D, Rusu-Bâlc G, Hâncu B, Todea D, Moldovan R, Lazar R, Loghin F, Marcus I, Sárpataki O, Marcus A, Tanciu T, Moraru I, Botan A, Tigu A, Gheban D, Purdoiu R, Lucaci F, Grad S, Chira R, Iacoviță C, Ciobanu I, Fizeșan I, Porfire A, Kiss B, Cernat A, Feier B, Goram T, Țoc D, Costache C, Tertis M, Oprean R, Cristea C, Suciu Ș, Orășan O, Para I, Turi V, Tăut A, Milaciu M, Perne M, Alexescu T, Ciumărnean L, Gerdanovics A, Brata V, Cozma A, Grama A, Bența G, Niculae A, Pop T, Achim A, Dădârlat-Pop A, Istrate M, Kacso T, Șerban A, Moț Ș, Pop D, Mocan M, Chira R, Neagoe I, Feștilă D, Raduly L, Zanoagă O, Budișan L, Nuțu A, Sorițău O, Strilciuc Ș, Leucuța D, Băciuț M, Blaga L, Matyas M, Hasmasanu M, Țuțu A, Grosu N, Damian-Ilea L, Rello S, Pellicer A, Zaharie G, Lazea C, Cismaru G, David M, Dinte E, Bodoki A, Voștinaru O, Iacob B, Samoilă O, Samoilă L, Kiss B, Ștefan M, Creștin I, Pop M, Bodoki E, Todea D, Seicean A, Al-Hajjar N, Ciocan A, Chira R, Bolboacă S, Băciuț M, Almășan O, Condor D, Lucaciu O, Gușetu G, Pop D, Grama A, Mititelu A, Benţa G, Pop T, Băciuț M, Pîslă D, Narița N, Gheban B, Armencea G, Stoia S, Mitre I, Văcăraș S, Bran S, Lupan-Mureșan E, Motora Z, Simeria D, Keserii C, Rădulescu D, Luka S, Voicescu G, Tat R, Golea A, Ciumărnean L, Grama A, Pop T, Sabo C, Mihăileanu F, Chira R, Dumitraṣcu D, Luka S, Simeria D, Keserii C, Erdei M, Rădulescu D, Voicescu G, Lupan-Mureșan E, Tat R, Golea A, Golea A, Simeria D, Erdei M, Rădulescu D, Ștefan A, Tat R, Voicescu G, Luka S, Minciuna I, Puiu M, Pop D, Mihordea A, Bacos A, Giurgiu R, Pop D, Pop D, Pop T, Bolundut A, Lazar C, Lazea C, Ognean R, Popa A, Medan P, Cata E, Apetrei M, Ionutas E, Medan S, Popa R, Crișan N, Pop T, Dădârlat-Pop A, Sandu I, Ștef A, Roșianu H, Maniu A, Bologa I, Tinca M, Novițchi C, Crișan C, Gocan O, Vintilă A, Todea D, Lazăr C, Lazea C, Pintea F, Luka S, Voicescu G, Tat R, Golea A, Mihordea A, Lazăr R, Pop D, Lazea C, Bodea L, Pop D, Baciu B, Keserii C, Erdei M, Rădulescu D, Luka S, Voicescu G, Lupan-Mureșan E, Golea A, Neag M, Deac A, Samoilă C, Baia A, Sfechiș A, Cristea M, Blebea C, Ciceu D, Fetea I, Joldescu T, Lazăr R, Bacoș A, Mihordea A, Cismaru G, Pop D, Baia A, Oprea A, Munteanu T, Nemeș-Drăgan I, Hodoș R, Mocan M, Sfechis A, Mateeș D, Tamas T, Mocan R, Stoia S, Dinu C, Surd A, Motoca S, Tămaș M, Varvara A, Crișan D, Pavel A, Corpade M, Copcea A, Chirilă M, Surd A, Iota B, Miron R, Mihele Ș, Sevan-Libotean R, Sava S, Objelean A, Labunet A, Rusu L, Tanțău M, Manta D, Ntikas N, Kincso M, Zaharie G, Gana A, Lupan-Muresan E, Tat R, Luka S, Voicescu G, Farcaș A, Fetea I, Lazar R, Cismaru G, Pop D, Siserman C, Siserman C, Dulgheriu T, Cherecheș M, Ciceu D, Joldescu T, Maák G, Neag A, Grama A, Csata N, Vitos A, Csomor N, Mihalcea R, Fejér S, Ciuta D, Kirr T, Budușan A, Gut M, Găvrea I, Goia M, Moldovan D, Dumitrașcu A, Centea C, Șușman S, Muntean A, Mudura O, Moldovanu P, Muntean L, Deac A, Tănase D, Chindriș A, Avram M, Baia A, Bene I, Porumb I, Pîrnău A, Marc G, Vlase L, Miclăuș M, Oniga O, Oniga S, Crișan O, Hanțig L, Chiș A, Orășan O, Cozma A, Jurca C, Petchesi C, Vulturar R, Feidi R, Muntean M, Fetea I, Joldescu T, Ciceu D, Maák G, Ștefănescu H, Munteanu T, Graur C, Graur C, Munteanu V, Lucaciu O, Pașcalău R, Ababei M, Vlasie E, Militaru C, Deac A, Moldovan P, Popa L, Baia A, Atănăsoaie G, Centea C, Ichim V, Buzoianu A, Bugnar A, Sanianos K, Merlin V, Zaharie G, Ciuta D, Kirr T, Budușan A, Simian M, Bota M, Nechita V, Siserman C, Szep A, Chichișan A, Nicoară I, Muntean A, Mudura O, Patricia, Muntean L, Macarie A, Marinescu L, Crișan D, Moldovan P, Mircea R, Chirilă M, Miron R, Iota B, Orădan A, Pop D, Sfechiş A, Haiduc A, Nichitean R, Siserman C, Iota B, Mihele Ș, Leaț-Savin V, Ursu Ș, Chiorescu Ș, Lovasz T, Crișan O, Dulgheriu T, Mureșan I, Tănase D, Vasile C, Crișan C, Voda V, Giorgi F, Miglietta S, Clichici S, Coada C, Ștefaroi A, Sfechiș A, Pop T, Muntean L, Suciu R, Copcea A, Cristea M, Bouaziz J, Brumboiu I, Mogosan C, Iaru I, Cătană C, Graur C, Tamas T, Mocan R, Stoia S, Dinu C, Sevan-Libotean R, Văscan M, Basile-Grall C, Pilatec A, Chicu A, Ionuțaș A, Clichici S, Coadă C, Hizilnicov A, Pavel A, Atănăsoaie G, Stanca V, Rus B, Mureșan I, Suciu R, Maghear R, Chiorescu R, Bancoș A, Iluța S, Varvara A.",
+      "journal": "Medicine and pharmacy reports",
+      "date": "2026-12-01",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://europepmc.org/article/PMC/PMC13869306",
+      "abstract": "",
+      "summary": "",
+      "summary_by": "none",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "meeting-report",
+        "Meeting Report"
+      ],
+      "kind": "research",
       "stanford": false,
       "vet": false,
       "match": "core"
@@ -185,6 +372,31 @@
         "Journal Article"
       ],
       "kind": "review",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43196057",
+      "pmid": "43196057",
+      "doi": "10.1093/bjrcr/uaag049",
+      "title": "Durable local control of folliculotropic mycosis fungoides treated with 8 Gy in 2 fractions and tungsten eye shields.",
+      "authors": "Tanaka R, Edo H, Kasamatsu T, Shikata K, Okaguchi A, Kurahashi K, Suzuki H, Satoh T, Shinmoto H, Nozaki T.",
+      "journal": "BJR case reports",
+      "date": "2026-11-30",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196057/",
+      "abstract": "A 48-year-old man presented with persistent pruritus, erythema, and swelling of the left upper eyelid and was diagnosed with folliculotropic mycosis fungoides (FMF) based on histopathological and immunohistochemical findings. Initial treatment with oral bexarotene and intralesional steroids resulted in temporary improvement, followed by disease progression. Radiotherapy was delivered using 6 MeV electron beams at a dose of 8 Gy in 2 fractions, with tungsten eye shields for lens protection. The lesion showed marked flattening 7 weeks after treatment, with no in-field recurrence during 3 years of follow-up. New lesions developed outside the irradiated fields and were successfully treated using the same dose protocol. This case suggests that low-dose radiotherapy can achieve effective local control of FMF with minimal toxicity. The use of tungsten eye shields enables safe irradiation of periorbital lesions while minimizing radiation exposure to the crystalline lens.",
+      "summary": "The report describes a 48‑year‑old man with folliculotropic mycosis fungoides (a skin‑type T‑cell lymphoma that can affect the eyelid) who was treated with a very low dose of radiation—8 Gy given in two sessions—while using tungsten shields to protect his eye lens. This modest radiation regimen flattened the lesion within weeks and prevented it from returning for at least three years, with only mild side effects. The same low‑dose approach also worked for new spots that appeared elsewhere, showing it can safely control local disease even near the eye.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ],
+      "kind": "case",
       "stanford": false,
       "vet": false,
       "match": "core"
@@ -469,6 +681,31 @@
       "match": "core"
     },
     {
+      "id": "MED:43202018",
+      "pmid": "43202018",
+      "doi": "10.7759/cureus.119730",
+      "title": "Cutaneous T-cell Lymphomas of the External Genital Organs: Clinical Presentation, Diagnosis, and Treatment.",
+      "authors": "Kolokotsa EN, Kostakopoulos NA, Karagianni F, Vassilakopoulos TP, Angelopoulou MK, Papadavid E, Pappa V.",
+      "journal": "Cureus",
+      "date": "2026-11-16",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202018/",
+      "abstract": "Cutaneous T-cell lymphomas (CTCLs) are a rare group of non-Hodgkin lymphomas that primarily affect the skin. Involvement of the external genital organs is uncommon and remains poorly characterized. This narrative review aimed to summarize the clinical manifestations of CTCL involving the external genital organs in male and female patients and to review the available treatment approaches. A systematic literature search was conducted in PubMed, the Cochrane Library, and Web of Science using combinations of relevant keywords, including \"cutaneous T-cell lymphoma,\" \"mycosis fungoides,\" \"Sézary syndrome,\" \"vulva,\" \"scrotum,\" and \"penis.\" Following title, abstract, and full-text screening, 22 studies met the inclusion criteria and were included in the review. The included literature consisted predominantly of case reports and two case series. Twelve studies reported vulvar involvement, three reported scrotal or testicular involvement, and seven described penile T-cell lymphomas. The external genital organs were more commonly involved as a secondary site of disease, and mycosis fungoides was the most frequently reported histopathological subtype. Reported management strategies included surgery, topical therapies, phototherapy, and localized radiotherapy. In advanced disease, systemic treatments included chemotherapy, interferon, bexarotene, methotrexate, brentuximab vedotin, and allogeneic hematopoietic stem cell transplantation. CTCL involvement of the external genital organs is rare, and the available evidence is largely limited to case reports and small case series. Increased clinical awareness and prompt histopathological evaluation are important for timely diagnosis. Treatment should be individualized according to disease subtype, extent, and stage.",
+      "summary": "The review gathered 22 reports of cutaneous T‑cell lymphoma (CTCL) that had spread to the vulva, scrotum, penis or testicle—areas that are rarely affected and usually represent a secondary site of disease, most often the mycosis fungoides subtype. It found that treatment varies widely, from local options like surgery, creams, light therapy or targeted radiation to systemic drugs (chemotherapy, interferon, bexarotene, methotrexate, brentuximab vedotin) or even stem‑cell transplant for advanced cases, and stresses that early biopsy and a personalized approach are key.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "kind": "review",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "PPR:PPR1368416",
       "pmid": null,
       "doi": "10.21203/rs.3.rs-11562688/v1",
@@ -510,6 +747,30 @@
         "Letter"
       ],
       "kind": "letter",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43189919",
+      "pmid": "43189919",
+      "doi": "10.7759/cureus.119654",
+      "title": "Photosensitivity in Mycosis Fungoides: From Photosensitive Mycosis Fungoides to Narrowband Ultraviolet B-Induced Abnormal Light Reactions.",
+      "authors": "Shimizu T.",
+      "journal": "Cureus",
+      "date": "2026-11-14",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189919/",
+      "abstract": "Photosensitivity in mycosis fungoides (MF) includes sunlight-induced or exacerbated lesions, photodistributed disease, eruptions resembling chronic actinic dermatitis (CAD), and abnormal light reactions (ALRs) during phototherapy. This review examines their clinical features, differential diagnosis, and management, with particular attention to narrowband ultraviolet B (NB-UVB)-induced ALRs. Actinic reticuloid, now considered part of the CAD spectrum, can be difficult to distinguish from MF because of overlapping clinical and histopathologic features. Photosensitive MF may show abnormal responses to ultraviolet A, ultraviolet B, or visible light. Some patients with MF also develop erythema, irritation, or pruritus after low-dose NB-UVB irradiation, although standardized diagnostic criteria for ALRs have not been established. Evaluation should consider irradiation parameters, clinical manifestations, medication history, phototesting, histopathology, and disease course. Management may include temporary interruption or dose reduction of NB-UVB, treatment of cutaneous inflammation, and targeted phototherapy for localized disease. Photosensitive MF and NB-UVB-induced ALRs may overlap clinically but are not necessarily identical. Further studies are needed to clarify their relationship, establish diagnostic criteria, and determine their mechanisms and clinical significance.",
+      "summary": "The review looks at how people with mycosis fungoides, a type of skin lymphoma, can develop reactions to light—including worsening of lesions after sun exposure, rash patterns that mimic chronic sun‑related dermatitis, and unusual skin responses during narrow‑band UVB phototherapy. It finds that while some patients experience irritation, redness, or itching even at low UVB doses, there are no agreed‑upon criteria to diagnose these abnormal light reactions, and treatment usually involves pausing or lowering the UVB dose and managing inflammation. More research is needed to define these light‑sensitivity patterns and understand how they relate to the disease.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-21",
+      "pub_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "kind": "review",
       "stanford": false,
       "vet": false,
       "match": "core"
@@ -624,7 +885,8 @@
       "first_seen": "2026-11-16",
       "pub_types": [
         "Multicenter Study",
-        "Journal Article"
+        "Journal Article",
+        "Observational Study"
       ],
       "kind": "research",
       "stanford": false,
@@ -1255,6 +1517,8 @@
       "summary_by": "groq",
       "first_seen": "2026-11-10",
       "pub_types": [
+        "Meta-Analysis",
+        "Systematic Review",
         "Journal Article"
       ],
       "kind": "review",
@@ -3595,6 +3859,7 @@
       "summary_by": "groq",
       "first_seen": "2026-11-10",
       "pub_types": [
+        "research-article",
         "Journal Article"
       ],
       "kind": "research",
@@ -9581,257 +9846,6 @@
       "kind": "case",
       "stanford": false,
       "vet": false
-    },
-    {
-      "id": "MED:41787705",
-      "pmid": "41787705",
-      "doi": "10.1111/vop.70167",
-      "title": "Cutaneous T-Cell Lymphoma With Conjunctival T-Lymphocyte Infiltration in a Dog.",
-      "authors": "Yogo T, Momota Y, Yoshimura H, Yamamoto M.",
-      "journal": "Veterinary ophthalmology",
-      "date": "2026-03-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41787705/",
-      "abstract": "Background and objectiveConjunctival lymphoma is rare in dogs, with most cases exhibiting the B cell phenotype. Concurrent cutaneous and conjunctival T cell involvement is exceptionally uncommon. This case report describes a dog with cutaneous T-cell lymphoma that presented with chronic conjunctivitis and conjunctival T-lymphocyte infiltration.Animal studiedA 15-year-old spayed female Chihuahua presented with a 3-month history of bilateral conjunctivitis that was unresponsive to conventional therapy.Procedures and resultsPhysical examination revealed severe conjunctival inflammation extending into the corneal limbus and perinasal depigmentation. Conjunctival cytology revealed the presence of mixed inflammatory cells. Histopathological examination of the nasal skin confirmed an epitheliotropic T-cell lymphoma with dense atypical lymphoid infiltration. Immunohistochemistry revealed CD3-positive, CD79α-negative cells. Conjunctival biopsy demonstrated lymphocytic infiltration with a similar immunophenotype, although cellular atypia was minimal and mitotic figures were rare. The patient was initially managed with topical corticosteroids, followed by oral prednisolone, and the patient survived for 191 days post-diagnosis.Clinical significanceThis case underscores the need to consider neoplastic disease in dogs presenting with chronic conjunctivitis, particularly when mucocutaneous lesions are also present. The identification of T-lymphocyte-predominant conjunctival infiltration in a dog with confirmed cutaneous T-cell lymphoma suggests either an early stage of neoplastic involvement or a reactive inflammatory process. These findings emphasize the value of careful diagnostic evaluation, including tissue biopsy and immunohistochemistry, when managing refractory ocular inflammatory conditions.",
-      "summary": "Researchers examined a 15‑year‑old Chihuahua that had chronic eye inflammation that did not respond to standard treatments. They discovered that the eye tissue contained T‑cell lymphocytes—abnormal immune cells also found in the dog’s skin cancer—indicating the eye problem might be an early sign of the lymphoma or a related inflammatory reaction. The case underscores the need to biopsy and test for cell types when eye inflammation persists, especially if skin lesions are present.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article",
-        "Case Reports"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": true
-    },
-    {
-      "id": "MED:41342340",
-      "pmid": "41342340",
-      "doi": "10.1093/ced/llaf535",
-      "title": "Emerging epidemiological trends in primary cutaneous lymphomas: a population-based analysis.",
-      "authors": "Lu Y, Zhang L, Ying X.",
-      "journal": "Clinical and experimental dermatology",
-      "date": "2026-03-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41342340/",
-      "abstract": "BackgroundPrimary cutaneous lymphomas (PCLs), comprising cutaneous T-cell lymphomas (CTCLs) and cutaneous B-cell lymphomas (CBCLs), are rare non-Hodgkin lymphomas with distinct epidemiological characteristics. How the incidence rates (IRs) of PCLs have changed over the past decade has not been well documented.ObjectivesTo assess changes in IRs in overall and subtype-specific PCLs in the USA by sex, age and ethnic group.MethodsThis study analysed 13 126 cases of PCL diagnosed between 2010 and 2021 using data from the Surveillance, Epidemiology and End Results programme. Age-adjusted IRs (aaIRs), 5-year relative survival and annual percentage change were calculated.ResultsThe overall aaIR of PCLs was 11.9 per 1 000 000 person-years, with 8.8 for CTCLs and 3.1 for CBCLs. Among CTCL subtypes, mycosis fungoides had the highest aaIR of 5.2, whereas within CBCLs, primary cutaneous marginal zone lymphoma exhibited the highest aaIR of 1.4. Between 2014 and 2021, the aaIR of CBCLs declined annually by 4.9%. In males, aaIRs for CTCLs and CBCLs decreased by 3.5% and 4.8%, respectively, per year over the same period. Five-year relative survival was 89.3% for CTCLs and 91.5% for CBCLs.ConclusionsThe incidence of PCLs has exhibited distinct patterns of decline among different population groups over the past decade. The continued disparities in both incidence and survival underscore the need for targeted research and interventions to mitigate demographic inequalities.",
-      "summary": "Researchers examined U.S. cancer registry data from 2010‑2021 to see how often skin‑based lymphomas occur, separating T‑cell (CTCL) from B‑cell (CBCL) types and looking at age, sex and ethnicity. They found that overall these cancers are rare (about 12 cases per million people per year), but the incidence of CBCLs fell by roughly 5% each year after 2014, and CTCL rates also dropped modestly in men, while five‑year survival remained high (around 90%). The study highlights that incidence patterns differ by subgroup, suggesting a need to address demographic disparities.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41208405",
-      "pmid": "41208405",
-      "doi": "10.1093/bjd/ljaf450",
-      "title": "Harnessing arginase 2-specific CD8+ T cells to target immunosuppressive cutaneous T-cell lymphoma.",
-      "authors": "Lisle TL, Weis-Banke SE, Ahmad SM, Holmström MO, Luu TV, Buus TB, Jessen LE, Dellgren C, Barington T, Met Ö, Met Ö, Ødum N, Andersen MH, Andersen MH.",
-      "journal": "The British journal of dermatology",
-      "date": "2026-03-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41208405/",
-      "abstract": "BackgroundArginase 2 (ARG2) is a metabolic enzyme that reduces local L-arginine levels in the tumour microenvironment, impairing T-cell function and suppressing antitumour immunity. We previously identified proinflammatory CD8+ T cells that recognize an ARG2-derived peptide presented by HLA-B8. These ARG2-specific CD8+ T cells, found in healthy donors and individuals with cancer, selectively targeted autologous regulatory T cells (Tregs) and cancer cells with high ARG2 expression. In advanced cutaneous T-cell lymphoma (CTCL), malignant T cells have been reported to adopt immunosuppressive features resembling those of Tregs.ObjectivesTo determine whether malignant CTCL cells express high levels of ARG2, similarly to Tregs, and whether they can be targeted by ARG2-specific CD8+ T cells as a novel immunotherapeutic strategy.MethodsARG2 expression was analysed in eight CTCL cell lines by Western blotting and in lesions from patients with CTCL using publicly available single-cell RNA sequencing datasets. Immunosuppressive features of the cell lines were evaluated by measuring interleukin (IL)-10 and transforming growth factor (TGF)-β secretion, assessing the expression of immunoregulatory surface proteins and testing their ability to suppress interferon (IFN)-γ production in activated T cells. The SeAx cell line was transfected with an HLA-B8-encoding plasmid and used as target cells for ARG2-specific CD8+T cells in IFN-γ enzyme-linked immunosorbent spot assays. To confirm ARG2-dependent T-cell recognition, we modulated ARG2 expression through overexpression and CRISPR-Cas9-mediated knockdown.ResultsARG2 expression was highly heterogeneous in CTCL cell lines and in malignant T cells from patient lesions. The CTCL cell lines also exhibited diverse immunosuppressive features, including IL-10 and TGF-β secretion, and suppressed IFN-γ production by activated T cells. SeAx cells displayed moderate ARG2 levels and were selected as a model to assess targeted recognition of CTCL cells. Following HLA-B8 transfection, ARG2-specific CD8+ T cells from several donors recognized and responded to SeAx cells, as demonstrated by increased IFN-γ secretion. Recognition required both ARG2 and HLA-B8, as responses were enhanced by ARG2 overexpression, diminished by CRISPR-Cas9-mediated knockdown and absent in mock-transfected controls.ConclusionsThis study provides the first evidence that malignant CTCL cells can be targeted by ARG2-specific CD8+ T cells, highlighting ARG2 as a promising immunotherapeutic target in CTCL.",
-      "summary": "The researchers showed that some cutaneous T‑cell lymphoma (CTCL) cancer cells make a lot of the enzyme arginase‑2 (ARG2), which normally dampens immune responses. They found that CD8 + T cells engineered to recognize a small piece of ARG2 presented by a common immune molecule (HLA‑B8) can specifically spot and react to these ARG2‑high lymphoma cells, producing immune signals. This suggests that targeting ARG2 with such T cells could be a new way to treat CTCL.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Research Support, Non-U.S. Gov't",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41762706",
-      "pmid": "41762706",
-      "doi": "10.1002/advs.202517353",
-      "title": "Beyond CD30: Dual-Targeting of Malignant and Regulatory T Cells by Brentuximab Vedotin Remodels the Lymphoma Microenvironment and Overcomes Resistance via BCL2 Inhibition in Mycosis Fungoides.",
-      "authors": "Jiang Y, Lai P, Li M, Wen Y, Cao M, Xiao Y, Chen Z, Sun J, Wang Y.",
-      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "date": "2026-02-28",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41762706/",
-      "abstract": "Mycosis fungoides (MF), the most common subtype of cutaneous T cell lymphoma (CTCL), has a poor prognosis in advanced stages. Brentuximab vedotin (BV), a CD30-targeting antigen-drug conjugate approved for CD30+ MF following prior systemic treatment, still exhibits resistance with unclarified mechanisms. With single-cell RNA analysis on 13 paired tumor samples from 6 CD30+ MF patients, we revealed that BV-induced immunogenic cell death (ICD) in both CD30+ and CD30- malignant T cells while specifically enhanced interferon-α (IFNα) and IFNγ responses in CD30- subsets. BV also directly targeted CD30+ tumor-infiltrating regulatory T cells (TI-Tregs), and activated anti-tumor immunity mediated by dendritic cells and CD8+ T cells. The treatment responses and mechanistic insights were validated using seven CTCL cell lines. Resistance arose from upregulated drug efflux transporters and impaired endosomal processing in CD30+ malignant T cells, while CD30- tumor cells showed blunted IFNα and IFNγ responses. Anti-apoptotic BCL2 was upregulated in all tumor cells from nonresponsive lesions, especially in CD30- subsets. We further confirmed a potent synergy between BV and BCL2 inhibitors in tumor cell lines, indicating a promising strategy to overcome resistance in CTCL.",
-      "summary": "The study examined how the drug brentuximab vedotin (BV), which delivers a toxin to cells expressing the protein CD30, works in mycosis fungoides, a skin T‑cell lymphoma, and why some tumors become resistant. Researchers found that BV not only kills CD30‑positive cancer cells but also triggers an immune response against CD30‑negative cancer cells and depletes suppressive regulatory T cells, while resistance was linked to increased drug‑pumping proteins and higher levels of the survival protein BCL2; combining BV with a BCL2 inhibitor restored killing of the resistant cells. This suggests a two‑pronged approach—targeting both cancer cells and the tumor’s immune environment—could improve outcomes for patients with advanced disease.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:40906883",
-      "pmid": "40906883",
-      "doi": "10.1093/bjd/ljaf345",
-      "title": "Multiharmonic imaging-based automated recognition of cutaneous T-cell lymphoma.",
-      "authors": "Ghosh S, Pavlova O, Latshaw A, Kim D, Iselin C, Bernard P, Prompsy P, Chang YT, Staedler D, Tsai YC, Bonacina L, Guenova E.",
-      "journal": "The British journal of dermatology",
-      "date": "2026-02-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40906883/",
-      "abstract": "BackgroundCutaneous T-cell lymphomas (CTCLs) are a heterogeneous group of non-Hodgkin lymphomas, with mycosis fungoides (MF) being the most common type, accounting for approximately 60% of all lymphomas arising primarily in the skin. Diagnosis of MF is challenging, especially in its early stages when the number of atypical T lymphocytes is small, and clinical and histopathological changes are often nonspecific. This leads to significant delays of 3-5 years in diagnosis and treatment. Thus, novel diagnostic methods are needed to adjust the diagnostic and therapeutic strategies of CTCL. Nonlinear optical microscopy (NLOM) is promising for its sensitivity to specific tissue structures through harmonic generation and its ability to image in three dimensions.ObjectivesTo image haematoxylin and eosin-stained skin samples with NLOM and detect atypical epidermotropism and dermal cells in MF skin samples using an artificial intelligence (AI) model.MethodsWe used brightfield microscopy and NLOM to analyse haematoxylin and eosin-stained biopsy samples from MF skin lesions. Expert clinicians labelled the images, which were used to train a convolutional neural network to recognize skin lymphocytes. The model was applied to independent testing datasets obtained from both imaging modalities to assess its performance in detecting characteristic features of skin T lymphocytes. Additionally, NLOM was performed on fresh, unstained biopsy samples to highlight its potential for in vivo skin imaging.ResultsNLOM successfully imaged epidermal and dermal structures in haematoxylin and eosin-stained MF tissue sections with subcellular resolution. The trained AI model detected lymphocyte epidermotropism and dermal infiltration in the images. Moreover, NLOM imaged fresh, unstained biopsies up to 400 µm deep through the epidermis to the dermis.ConclusionsWe demonstrate that NLOM, combined with AI, can detect lymphocyte epidermotropism and dermal infiltration in haematoxylin and eosin-stained MF skin tissue. This approach offers dermatologists a powerful tool to improve the diagnosis and prognosis of MF, paving the way for more timely and precise therapeutic strategies. An author video to accompany this article is available online.",
-      "summary": "Researchers used a special laser microscope that can see tiny structures in skin biopsies and taught a computer program to spot the abnormal T‑cells that characterize mycosis fungoides, the most common cutaneous T‑cell lymphoma. The AI‑assisted imaging accurately identified the hallmark patterns of these cells in stained tissue sections and could also visualize fresh, unstained skin up to several hundred microns deep. This technique could help doctors diagnose the disease much earlier, cutting down the typical multi‑year delay.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41683829",
-      "pmid": "41683829",
-      "doi": "10.3390/ijms27031408",
-      "title": "Inducible Costimulator and Its Ligand Promote Proliferation and Migration of Tumor Cells in Cutaneous T-Cell Lymphoma.",
-      "authors": "Oka K, Miyagawa T, Morita H, Suga H, Miyagaki T, Shibata S, Kamijo H, Mizuno Y, Hisamoto T, Omori I, Boki H, Oka T, Takahashi-Shishido N, Sugaya M, Sato S.",
-      "journal": "International journal of molecular sciences",
-      "date": "2026-01-30",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41683829/",
-      "abstract": "Inducible costimulator (ICOS) is a costimulatory immune checkpoint receptor expressed on activated T-cells, while the ICOS ligand (ICOSL) is expressed on antigen-presenting cells. The ICOS-ICOSL axis promotes the survival of memory and effector T-cells and induces several immune responses. In addition, the ICOS-ICOSL interaction induces cell proliferation, cell survival, and cytokine production. The roles of ICOS and ICOSL in cutaneous T-cell lymphoma (CTCL) are unclear. In this study, we examined the roles of ICOS and ICOSL in CTCL. The tumor cells co-expressed ICOS and ICOSL, and the upregulated expression of ICOS and ICOSL reflected disease severity. Anti-ICOS and anti-ICOSL neutralizing antibodies inhibited both the in vitro and in vivo proliferation of CTCL cell lines. The anti-ICOSL neutralizing antibodies induced apoptosis and suppressed CCR4 expression on tumor cells, inhibiting CCR4-CCL17-mediated migration. These results suggest that the ICOS-ICOSL axis plays an essential role in CTCL pathogenesis, and targeting the ICOS-ICOSL axis could be a viable strategy for treating CTCL.",
-      "summary": "Researchers found that cutaneous T‑cell lymphoma cells produce both a signaling protein called ICOS and its partner ICOSL, and higher levels of these molecules are linked to more severe disease. Blocking either ICOS or ICOSL with specific antibodies slowed the cancer cells’ growth in the lab and in mice, and also triggered the cells to die and reduced their ability to move toward chemical signals that attract them. This suggests that drugs targeting the ICOS‑ICOSL interaction could be a new way to treat CTCL.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41611211",
-      "pmid": "41611211",
-      "doi": "10.1111/cup.70065",
-      "title": "Primary Cutaneous Peripheral T-Cell Lymphoma With TFH Phenotype With Divergent Clonal B- and Plasma-Cell Populations and DNMT3A Mutation.",
-      "authors": "Chaudhary S, Fan J, Obiorah IE.",
-      "journal": "Journal of cutaneous pathology",
-      "date": "2026-01-29",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41611211/",
-      "abstract": "Primary cutaneous peripheral T-cell lymphoma with T-follicular helper phenotype (pcTFH-PTCL) is rare, and concurrent clonal B-lineage proliferations are uncommon. This lymphoma subtype presents unique diagnostic challenges due to its rarity and potential for misdiagnosis. We present a case of pcTFH-PTCL in an 88-year-old man with pruritic nodules on the shoulders, later developing multifocal cutaneous lesions including a prominent eyebrow nodule. Biopsies showed dense dermal infiltrates of CD4 positive T cells expressing TFH markers (PD-1, ICOS, and BCL6). Three lesions demonstrated an identical clonal T-cell receptor (TCR) gene rearrangement, confirming a clonal T-cell process. Remarkably, accompanying B-lineage components varied: lambda-restricted plasma cells and kappa-restricted B cells were identified in multiple lesions. Clonality studies revealed mostly distinct immunoglobulin heavy chain (IGH) rearrangements across separate sites, indicating independent B-cell clones. Whole exome sequencing revealed a pathogenic DNMT3A p.Arg882Cys mutation in two different biopsy sites. This case represents a rare pcTFH-PTCL with a persistent T-cell clone coexisting with divergent clonal B- and plasma cell populations. The findings emphasize the role of TFH-derived neoplasms in fostering B-cell expansions and highlight the diagnostic and therapeutic complexity posed by dual-lineage clonality in cutaneous lymphomas.",
-      "summary": "Researchers described an 88‑year‑old man whose itchy skin nodules were caused by a very rare type of skin T‑cell lymphoma that shows features of “follicular helper” T cells. The tumor cells were all copies of the same T‑cell clone, but the disease also sparked separate, unrelated clonal expansions of B‑cells and plasma cells in the skin, and the cancer cells carried a mutation (DNMT3A) known to affect DNA regulation. This case shows how such T‑cell cancers can drive multiple abnormal immune cell populations, making diagnosis and treatment especially challenging.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article",
-        "Case Reports"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41610469",
-      "pmid": "41610469",
-      "doi": "10.1016/j.jcpa.2026.01.010",
-      "title": "Sézary syndrome arising from cutaneous epitheliotropic T-cell lymphoma, resembling human folliculotropic mycosis fungoides, in a dog.",
-      "authors": "Paz MC, Santos IR, Lopes CE, Hartmann G, Crato RBM, Moure AH, Bandinelli MB, Ledur G, Pavarini SP.",
-      "journal": "Journal of comparative pathology",
-      "date": "2026-01-28",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41610469/",
-      "abstract": "A 9-year-old neutered male Pug dog presented with a history of chronic dermatitis. Dermatological examination revealed skin thickening with keratin fronds, erythematous macules and generalized lymphadenopathy. Haematology revealed leucocytosis with lymphocytosis and medium to large neoplastic lymphocytes having cerebriform nuclei (Sézary cells). Fine-needle aspirate samples from the skin and the superficial lymph nodes contained pleomorphic medium-sized lymphocytes and a cytological diagnosis of lymphoma was made. The dog was euthanized. In addition to the cutaneous lesions, post-mortem examination revealed lymphadenomegaly, splenomegaly and hepatomegaly. Histological examination of the skin revealed a neoplastic proliferation of large lymphocytes infiltrating the deep dermis and surrounding the hair follicles. Similar neoplastic cells were present in the lymph nodes, spleen, liver and bone marrow. Neoplastic cells were immunoreactive for CD3 and not for PAX-5. The final diagnosis was Sézary syndrome arising from cutaneous epitheliotropic T-cell lymphoma resembling human folliculotropic mycosis fungoides.",
-      "summary": "Researchers examined a 9‑year‑old Pug dog with chronic skin inflammation that turned out to be a rare, aggressive T‑cell skin lymphoma that spread to the blood, lymph nodes, spleen, liver and bone marrow. The tumor cells had distinctive “brain‑like” (cerebriform) nuclei called Sézary cells, tested positive for the T‑cell marker CD3 and negative for the B‑cell marker PAX‑5, indicating a T‑cell origin. This case shows that dogs can develop a form of cutaneous T‑cell lymphoma that closely resembles the human diseases folliculotropic mycosis fungoides and Sézary syndrome.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article",
-        "Case Reports"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": true
-    },
-    {
-      "id": "MED:41589349",
-      "pmid": "41589349",
-      "doi": "10.1111/1346-8138.70159",
-      "title": "Mycosis Fungoides Is a Proliferation of Multiple Mutational Subclones.",
-      "authors": "Honda R, Hamada T, Sugaya M.",
-      "journal": "The Journal of dermatology",
-      "date": "2026-01-27",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41589349/",
-      "abstract": "Mycosis fungoides (MF) is a unique type of lymphoma with an excellent prognosis presenting with a wide variety of clinical and histological findings. Recent sophisticated research techniques have revealed that very slow changes in the clinical and histological pictures of one patient over time are due to intratumoral heterogeneity. This means the distribution of different subclones into individual skin lesions and the accumulation of genomic and epigenomic changes in known pathways, starting from immature T-cell precursors. MF is now recognized as the proliferation of multiple mutational subclones that originate from immature T-cell precursors with malignant potential. This may explain why there are so many case reports of MF accompanied by T-cell lymphoproliferative disorders or cutaneous T-cell lymphomas. In addition, the distinction between \"transformation\" and \"complication\" of MF may depend on where the disease branches in the T-cell lineage development and the extent of the disease entity defined by MF.",
-      "summary": "The researchers looked at the genetic makeup of skin lesions in mycosis fungoides, a type of skin‑originating lymphoma, and found that each tumor is actually a mix of many different mutant cell groups that all arise from early‑stage T‑cells (a type of immune cell). This “intratumoral heterogeneity” helps explain why the disease can look so varied over time and why it often appears alongside other T‑cell disorders, suggesting that the disease’s behavior depends on which branch of T‑cell development the mutations affect.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "review-article",
-        "Review",
-        "Journal Article"
-      ],
-      "kind": "review",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41501006",
-      "pmid": "41501006",
-      "doi": "10.1038/s41419-025-08389-z",
-      "title": "Targeting FOXM1 regulates metabolic signatures through ROS-dependent JNK/Bmi1/Skp2 axis in human cutaneous T-cell lymphoma.",
-      "authors": "Khan AQ, Agha M, Ahmad F, Anver R, Alam M, Buddenkotte J, Uddin S, Steinhoff M.",
-      "journal": "Cell death & disease",
-      "date": "2026-01-07",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41501006/",
-      "abstract": "Cutaneous T-cell lymphoma (CTCL) is a progressive and heterogeneous malignancy characterized by deregulated metabolic reprogramming and cancer stemness, with limited therapeutic options. Therefore, elucidating the mechanisms driving metabolic reprogramming and poor clinical outcomes in CTCL is imperative. Forkhead box protein M1 (FOXM1), an oncogenic transcription factor, plays a pivotal role in cancer pathogenesis by orchestrating metabolic reprogramming and stemness signaling, thereby contributing to therapeutic resistance. In this study, we investigated the therapeutic potential of FOXM1 inhibition in human CTCL cells. Both genetic and pharmacological targeting of FOXM1 markedly suppressed CTCL cell growth and proliferation by inducing programmed cell death (apoptosis and autophagy) via reactive oxygen species (ROS) generation. Mechanistic analyses revealed that the activation of the MAPK, particularly JNK activation, is crucial for thiostrepton-induced programmed cell death. Metabolomics profiling further demonstrated that thiostrepton treatment triggers ROS- and JNK-dependent alteration in metabolic pathways central to cancer hallmarks, including amino acid and lipid metabolism. Notably, FOXM1 inhibition abrogated stemness-associated metabolic reprogramming genes (KLF-4, Bmi1) and Skp2, while upregulating the tumor suppressor p21 in a JNK-dependent manner. Moreover, thiostrepton treatment sensitized the CTCL cells to proteasome inhibitor bortezomib, promoting apoptosis and autophagy. Collectively, these findings demonstrate that FOXM1 targeting disrupts the metabolic status and stemness features of CTCL cells via JNK activation, thereby offering novel insights into potential therapeutic strategies for overcoming therapeutic challenges in CTCL.",
-      "summary": "Researchers tested whether blocking the cancer‑promoting protein FOXM1 could cripple cutaneous T‑cell lymphoma cells. Using genetic tricks and the drug thiostrepton, they forced the cells to produce damaging reactive‑oxygen molecules that activated a stress‑signaling pathway (JNK), leading to cell death, altered metabolism, and loss of stem‑like traits; the same treatment also made the cells more responsive to the proteasome inhibitor bortezomib. This suggests that targeting FOXM1 may be a promising way to overcome treatment resistance in CTCL.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41493721",
-      "pmid": "41493721",
-      "doi": "10.1007/s12185-025-04157-z",
-      "title": "Cutaneous T-cell lymphoma in Kuwait: a retrospective analysis of treatment modalities and prognostic factors.",
-      "authors": "Hamed RAT, Alsarraf A, Rajy J, Ashkanani H, Almutairi R, Hamadah A, AlLafi A, Pinto K, Elkady D, Al Yacoub Y, Nanda A, Alshemmari S.",
-      "journal": "International journal of hematology",
-      "date": "2026-01-06",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41493721/",
-      "abstract": "BackgroundCutaneous T-cell lymphoma (CTCL) is a rare malignancy with limited data available from the Middle East. This study evaluated the clinical characteristics, treatment patterns, and outcomes of CTCL patients treated in Kuwait.MethodsThis was a retrospective review of all adult patients diagnosed between February 2021 and March 2024. Data included demographics, staging, treatment modalities, and outcomes. Kaplan-Meier analysis was used to evaluate progression-free survival (PFS) and overall survival (OS).ResultsThe study included 86 patients. The mean age at diagnosis was 44 years (range: 16-80), and 84% of patients presented with early-stage disease (IA-IIA). NB-UVB phototherapy was the most common treatment for early-stage disease, while brentuximab vedotin was frequently used for advanced diseases. Median OS was 30 months in patients with advanced disease and not reached in those with early-stage disease (p = 0.003). Median PFS was 22 months overall, and significantly longer in early-stage than advanced disease (50 vs. 15 months, p = 0.009). Advanced stage, blood involvement, and elevated LDH were significant predictors of worse PFS.ConclusionThis study provides the first real-world analysis of CTCL outcomes in Kuwait. The findings underscore the importance of early detection and the role of novel therapies in disease management.",
-      "summary": "Researchers reviewed the records of 86 adults with cutaneous T‑cell lymphoma in Kuwait to see which treatments were used and how long patients lived without the disease getting worse. Most were diagnosed early and treated with narrowband ultraviolet‑B (NB‑UVB) light therapy, and these early‑stage patients survived much longer than those with advanced disease, while advanced stage, cancer cells in the blood, and high levels of the enzyme LDH predicted faster progression. The findings stress the value of early detection and the benefit of newer drugs such as brentuximab vedotin for later‑stage cases.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
     }
   ],
   "title": "CTCL Literature Tracker",
@@ -9840,29 +9854,29 @@
   "source": "Europe PMC (PubMed / MEDLINE + preprints)",
   "stats": {
     "total": 400,
-    "new_this_run": 8,
-    "archived": 23,
+    "new_this_run": 11,
+    "archived": 34,
     "awaiting_summary": 0
   },
-  "updated": "2026-12-15T10:48:58Z",
+  "updated": "2026-12-21T21:40:47Z",
   "overview": {
     "bullets": [
-      "Early and accurate diagnosis is becoming easier with new lab stains like TRBC1 that spot cancer‑related T‑cells in skin layers, but blood tests still miss many cases, so thorough skin exams remain crucial.",
-      "Targeted drugs such as mogamulizumab, brentuximab vedotin, and JAK/HDAC inhibitor combos are showing promise, yet they can cause serious liver problems or trigger graft‑versus‑host disease, so close monitoring is essential.",
-      "Research shows the gut microbiome and skin bacteria influence the immune environment of CTCL, hinting that diet or probiotic strategies might someday help control the disease.",
-      "Children with the light‑colored (hypopigmented) form of mycosis fungoides often experience slow‑growing disease that responds well to skin‑focused light therapy, but misdiagnosis as harmless skin conditions can delay treatment.",
-      "Biologic drugs used for psoriasis can mask or worsen hidden CTCL, so any persistent or unusual rash should be re‑biopsied to rule out lymphoma early."
+      "New lab tests that spot the cancer’s unique T‑cell markers (like TRBC1/2) are making it easier to catch early or hidden disease and to tell it apart from harmless skin problems.",
+      "Targeted drugs such as mogamulizumab, brentuximab vedotin, and newer combos (e.g., JAK or HDAC inhibitors) are showing real tumor shrinkage, but they can also trigger serious immune‑related side effects that require close monitoring.",
+      "Skin‑focused therapies—especially low‑dose radiation, narrow‑band UVB light, and topical chlormethine—remain effective for early‑stage disease and can keep the cancer under control for years with limited toxicity.",
+      "Research into the tumor’s surrounding environment (blood‑cell profiles, gut microbes, and proteins like CD39 or CD200) is revealing why some patients respond better to treatment and pointing to future personalized approaches.",
+      "Large‑cell transformation and spread to unusual sites (brain, eyes, genital area) still signal a poorer outlook, so regular full‑body skin exams and blood checks are essential even when skin looks stable."
     ],
-    "generated": "2026-12-15",
+    "generated": "2026-12-21",
     "n_papers": 400,
     "n_used": 30,
     "by": "groq"
   },
   "coverage": {
     "window_days": 120,
-    "from": "2026-08-17",
-    "core_hits": 151,
-    "mention_hits": 19,
-    "checked": "2026-12-15"
+    "from": "2026-08-23",
+    "core_hits": 156,
+    "mention_hits": 20,
+    "checked": "2026-12-21"
   }
 }
