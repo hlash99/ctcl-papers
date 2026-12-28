@@ -24,6 +24,170 @@
       "match": "mention"
     },
     {
+      "id": "MED:43241480",
+      "pmid": "43241480",
+      "doi": "10.4274/tjh.galenos.2026.77292",
+      "title": "Could Mycosis Fungoides Develop Following Guselkumab Therapy? Insights into Immunogenic Reactions in Patients with Psoriasis Receiving Biologics.",
+      "authors": "Onsun N, Mert Ö, Güneş B, Geçer MÖ.",
+      "journal": "Turkish journal of haematology : official journal of Turkish Society of Haematology",
+      "date": "2026-12-25",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241480/",
+      "abstract": "",
+      "summary": "",
+      "summary_by": "none",
+      "first_seen": "2026-12-28",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43234195",
+      "pmid": "43234195",
+      "doi": "10.1016/j.jaad.2026.11.122",
+      "title": "Mycosis fungoides (MF) and Sézary syndrome (SS): Part 2. Treatment of advanced-stage disease.",
+      "authors": "Brumbaugh B, Shabbir A, Ebriani J, Holt A, Westmeijer M, Aslanidis D, Sheng-Kai Ma K, Jain S, Chen ST.",
+      "journal": "Journal of the American Academy of Dermatology",
+      "date": "2026-12-23",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234195/",
+      "abstract": "Advanced-stage mycosis fungoides (MF) and Sézary syndrome (SS) pose significant therapeutic challenges, primarily focused on symptom management, improving quality of life, and prolonging survival. The treatment modalities for advanced-stage MF and SS are broad and include skin-directed therapies, systemic treatments, and novel investigational approaches. Key interventions include extracorporeal photopheresis, total skin electron beam therapy, and systemic agents including retinoids and folate antagonists. Targeted therapies, including histone deacetylase, CD30, CCR4, and the newly approved IL-2 receptor-directed agent denileukin diftitox-cxdl, also play pivotal roles in disease management. Despite advances, challenges persist, particularly in managing treatment-related toxicities and ensuring equitable access to innovative therapies. The review emphasizes the importance of an individualized, patient-centered approach, integrating both established and investigational therapies for managing this complex cutaneous lymphoma.",
+      "summary": "The review looks at the many ways doctors treat late‑stage mycosis fungoides and Sézary syndrome, from skin‑focused methods like light‑based therapy and electron beam radiation to drugs that work throughout the body, including vitamin‑A‑like retinoids, chemotherapy‑type folate blockers, and newer targeted agents that block specific proteins on cancer cells. It highlights that while newer options such as histone‑deacetylase inhibitors, CD30‑directed drugs, CCR4 blockers, and an IL‑2‑receptor toxin have improved symptom control and survival, they also bring side‑effects and access challenges, so treatment must be tailored to each patient’s needs.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-28",
+      "pub_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "kind": "review",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43234196",
+      "pmid": "43234196",
+      "doi": "10.1016/j.jaad.2026.12.054",
+      "title": "Mycosis fungoides (MF) and Sézary syndrome (SS): Part I. Diagnosis and treatment of early-stage disease.",
+      "authors": "Ebriani J, Shabbir A, Brumbaugh B, Holt A, Westmeijer M, Aslanidis D, Sheng-Kai Ma K, Jain S, Chen ST.",
+      "journal": "Journal of the American Academy of Dermatology",
+      "date": "2026-12-23",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234196/",
+      "abstract": "Mycosis fungoides (MF) is the most common cutaneous T-cell lymphoma and typically follows an indolent course in early-stage disease. Diagnosis requires integration of clinical and histopathologic findings with immunohistochemistry and may be supported by T-cell receptor gene rearrangement studies. Skin-directed therapies, including topical corticosteroids, nitrogen mustard, phototherapy, and radiation therapy, form the foundation of treatment. Systemic agents such as retinoids, low-dose methotrexate, and interferon alfa are used for refractory or higher-burden disease. In Part I of this two-part continuing medical education series, we review the epidemiology, pathophysiology, clinical features, diagnostic evaluation, staging, and treatment of early-stage MF. Treatment of advanced-stage disease is discussed in Part II.",
+      "summary": "The article explains how doctors diagnose early‑stage mycosis fungoides, the most common skin T‑cell lymphoma, by combining the look of the rash, tissue biopsy results, special staining, and sometimes genetic tests that detect clonal T‑cells. It also outlines that first‑line treatment relies on skin‑directed methods such as steroid creams, nitrogen mustard ointment, light therapy, or localized radiation, while oral retinoids, low‑dose methotrexate, or interferon‑alpha are added for cases that don’t respond or have more extensive skin involvement.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-28",
+      "pub_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "kind": "review",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43235477",
+      "pmid": "43235477",
+      "doi": "10.1093/oncolo/oyag511",
+      "title": "A Convergent Mixed Methods Study of Financial Toxicity in Cutaneous T-Cell Lymphoma: Using Survey Results and Patient Voices to Inform Interventions.",
+      "authors": "Spurzem GN, Chen J, Shinohara MM, Su CT.",
+      "journal": "The oncologist",
+      "date": "2026-12-23",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235477/",
+      "abstract": "Background: Patients with cutaneous T cell lymphoma (CTCL) can live with the disease and ongoing treatment for over a decade. However, financial toxicity among these patients is poorly understood. We examined the material, psychological, and behavioral manifestations of financial toxicity among patients with CTCL, as well elicited potential interventions. Materials and methods: We conducted a convergent mixed methods study by surveying and interviewing 20 patients with CTCL receiving care at an academic referral center. We performed a deductive qualitative analysis of interview transcripts and integrated the qualitative and quantitative data using joint displays. Results: All participants were insured; median age was 59.5 and the median time since diagnosis was 8 years. Half of the participants had financial toxicity, as defined by a FACIT-COST score Conclusion: Among insured patients with CTCL, financial toxicity was associated with unsecured debt and cost-related modification of care, but not with recent OOP costs.",
+      "summary": "The study surveyed and interviewed 20 people with cutaneous T‑cell lymphoma to see how the disease’s costs affect them financially, emotionally, and in their health decisions. Even though all participants had health insurance, about half reported “financial toxicity” – meaning they felt stressed by money issues, often took on unsecured debt, and sometimes changed or delayed care because of costs. The researchers suggest that interventions should target debt relief and support for cost‑related care decisions.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-28",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43229777",
+      "pmid": "43229777",
+      "doi": "10.1111/vde.70157",
+      "title": "Histological Regression of Neoplasia Associated With Lokivetmab and Concurrent Immunomodulatory Therapies in Two Dogs With Canine Cutaneous Epitheliotropic T-Cell Lymphoma.",
+      "authors": "Asakura T, Mitsui I, Baba Y, Machida Y, Nibe K, Osumi T.",
+      "journal": "Veterinary dermatology",
+      "date": "2026-12-23",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229777/",
+      "abstract": "In two dogs with cutaneous epitheliotropic T-cell lymphoma, off-label lokivetmab administered concurrently with other immunomodulatory therapy rapidly relieved severe pruritus and was associated with partial regression of skin lesions; follow-up biopsy samples showed no neoplastic cells, suggesting a potential adjunct benefit beyond pruritus control. Prospective studies with larger cohorts are needed.",
+      "summary": "Researchers gave two dogs with a skin‑based T‑cell lymphoma a drug called lokivetmab (an antibody that blocks a itch‑triggering protein) along with other immune‑modulating medicines. The treatment quickly stopped the dogs’ severe itching and, in follow‑up skin biopsies, the cancer cells were no longer detectable, indicating the therapy may help shrink the tumors as well as relieve itch. Larger, controlled studies are needed to confirm these promising results.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-28",
+      "pub_types": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "kind": "case",
+      "stanford": false,
+      "vet": true,
+      "match": "core"
+    },
+    {
+      "id": "MED:43223314",
+      "pmid": "43223314",
+      "doi": "10.1016/j.jid.2026.12.008",
+      "title": "An RXR agonist suppresses cutaneous T-cell lymphoma in a murine model without bexarotene-associated dyslipidemia.",
+      "authors": "Wu X, Leal AS, Jurutka PW, Wagner C, Marshall PA, Ellsworth E, Saito H, Freshley J, Hwang ST.",
+      "journal": "The Journal of investigative dermatology",
+      "date": "2026-12-21",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223314/",
+      "abstract": "",
+      "summary": "",
+      "summary_by": "none",
+      "first_seen": "2026-12-28",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43223313",
+      "pmid": "43223313",
+      "doi": "10.1016/j.jid.2026.12.005",
+      "title": "Beyond clinicopathologic categories: Mapping immune-ecologic states and therapeutic trajectories in skin disease.",
+      "authors": "Kittab H, Akilov OE.",
+      "journal": "The Journal of investigative dermatology",
+      "date": "2026-12-21",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223313/",
+      "abstract": "Dermatologic classification uses morphology, histopathology, etiology, and shared pathogenetic mechanisms to guide care. Immune-module approaches extend this taxonomy by identifying targetable inflammatory programs, but single-time-point lesion expression may not reveal their cellular sources, spatial and stromal organization, treatment-induced evolution, or persistence after improvement. We propose a complementary framework comprising three linked but noninterchangeable constructs: clinicopathologic identity, immune-ecologic state, and trajectory. An immune-ecologic state is the measurable organization of involved tissue, including cellular sources and targets of effector and regulatory programs, spatial, stromal, and vascular context, and, when relevant, clonal lymphocyte populations. A trajectory is ordered change between states; a therapeutic vector is its redirection by treatment. Our central claim is that response magnitude and destination are distinct: clinically similar improvements may lead to states with different stability after treatment reduction, and durable control need not restore never-involved skin. Mycosis fungoides and Sézary syndrome provide a boundary model in which inflammation, tissue dependence, malignant clonality, and therapeutic selection coexist in repeatedly accessible tissue. We specify a minimal measurement set, three-biopsy design, and four falsifiable propositions, illustrated by exploratory reanalysis of serial trial biopsies. This framework complements diagnosis and staging by distinguishing shared disease labels from distinct biological states and durable destinations.",
+      "summary": "The authors suggest a new way to think about skin diseases like mycosis fungoides and Sézary syndrome by adding “immune‑ecologic states” (the actual makeup and organization of immune cells in the skin) and “trajectories” (how those states change over time, especially with treatment) to the usual clinicopathologic categories. Their analysis of serial skin biopsies shows that two patients can look similarly improved, yet end up in very different immune states—some of which are more stable after therapy is stopped—highlighting that durable disease control may not require the skin to return to a completely normal state.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-28",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "MED:43216982",
       "pmid": "43216982",
       "doi": "10.1111/1346-8138.70614",
@@ -224,8 +388,7 @@
       "summary_by": "groq",
       "first_seen": "2026-12-15",
       "pub_types": [
-        "Study Guide",
-        "Book"
+        "Study Guide"
       ],
       "kind": "research",
       "stanford": false,
@@ -439,6 +602,29 @@
       "summary": "The researchers showed that a protein called CD39, which helps cancer cells suppress the immune system, is directly turned on by the JAK/STAT3 signaling pathway that drives Sézary syndrome. Blocking CD39 lowered the activity of STAT3 and increased extracellular ATP, which further dampened STAT3 signaling, revealing a two‑way feedback loop. Importantly, cancer cells with high CD39 were more vulnerable to the JAK1/2 inhibitor ruxolitinib, suggesting CD39 could help predict who will respond to this drug.",
       "summary_by": "groq",
       "first_seen": "2026-12-01",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
+      "id": "MED:43228650",
+      "pmid": "43228650",
+      "doi": "10.1016/j.clml.2026.11.011",
+      "title": "Real-World Use of Mogamulizumab as Monotherapy and in Combination With Other Therapeutic Agents in Patients With Mycosis Fungoides or Sézary Syndrome Treated in the United States: A Retrospective Database Analysis of Outcomes.",
+      "authors": "Rozati S, Chang C, Ristuccia R, DeGutis IS, Chang Y, Friderici J, Haverkos BM.",
+      "journal": "Clinical lymphoma, myeloma & leukemia",
+      "date": "2026-11-26",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228650/",
+      "abstract": "Background: This retrospective, observational United States cohort study investigated the safety and real-world effectiveness of mogamulizumab monotherapy and combination therapy in patients with mycosis fungoides (MF)/Sézary syndrome (SS). Methods: Patients with MF/SS initiating mogamulizumab between 10/1/2018 and 08/12/2022 were included. Treatment patterns, tumor response, and selected adverse events (AEs) were curated from de-identified electronic medical records from academic and community oncology practices. Results: Of 110 patients identified, 81 (73.6%) received monotherapy and 29 (26.4%) received combination therapy. Combination therapy was more commonly received in MF than SS. Median duration (Q1, Q3) of monotherapy was 5.1 months (2.8, 9.9) versus 10.1 months (3.9, 20.4) for combination therapy (P = .015). Selected AEs were observed in 72/81 (88.9%) patients on monotherapy and 22/29 (75.9%) for combination therapy; the most common non-dermatological AE was infection (43.2% vs. 31.0%, respectively). The best response rate was 47/70 (67.1%) for monotherapy versus 21/29 (72.4%) for combination therapy (P = .643). Median time to next treatment was 10.7 months (95% confidence interval [95% CI], 6.5-22.6) for monotherapy and 12.3 months (95% CI, 5.6-23.8) for combination therapy (P = .981). Median progression-free survival was 8.3 months (95% CI, 4.4-13.5) for monotherapy and 9.2 months (95% CI, 2.8-14.8) for combination therapy (P = .888). Bexarotene, extracorporeal photopheresis, and methotrexate were the systemic therapies frequently used in combination with mogamulizumab. Conclusion: This study demonstrated the safety and real-world effectiveness of mogamulizumab monotherapy and combination therapy. Combination therapy was well tolerated without significantly increasing pre-specified AE risk.",
+      "summary": "Researchers looked at how the antibody drug mogamulizumab works in everyday U.S. practice for patients with the skin‑based lymphomas mycosis fungoides and Sézary syndrome, either given alone or together with other treatments. Both approaches showed similar response rates (about two‑thirds of patients improved) and comparable times before the disease got worse, while side‑effects such as infections were common but not markedly worse when drugs were combined. The findings suggest that adding other therapies to mogamulizumab is safe and may modestly extend how long patients stay on treatment.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-28",
       "pub_types": [
         "Journal Article"
       ],
@@ -1204,9 +1390,10 @@
       "summary_by": "groq",
       "first_seen": "2026-12-01",
       "pub_types": [
+        "Review",
         "Journal Article"
       ],
-      "kind": "research",
+      "kind": "review",
       "stanford": false,
       "vet": false,
       "match": "core"
@@ -2386,6 +2573,30 @@
       "backfill": true
     },
     {
+      "id": "MED:43224420",
+      "pmid": "43224420",
+      "doi": "10.1186/s12967-026-09039-4",
+      "title": "Bortezomib induces ROS-dependent mitochondrial apoptosis and suppresses SKP2 signaling in cutaneous T-cell lymphoma cells.",
+      "authors": "Prabhu KS, Suleman M, Habeeba U, Ahmad F, Kuttikrishnan S, Pamiloza Mateo JM, Anamangadan G, Farooqui A, Salameh IM, Bhat AA, Uddin S.",
+      "journal": "Journal of translational medicine",
+      "date": "2026-10-01",
+      "year": 2026,
+      "is_preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224420/",
+      "abstract": "Background: Cutaneous T-cell lymphomas (CTCL) are skin-homing T-cell malignancies characterized by recurrent disease, therapeutic resistance and limited durable treatment responses in advanced stages. Although the proteasome inhibitor bortezomib has demonstrated activity in CTCL, the molecular pathways associated with its antitumour effects remain incompletely defined. This study investigated whether bortezomib modulates SKP2-associated cell-cycle regulation, oxidative stress and apoptosis in CTCL cells and evaluated its activity in combination with cisplatin. Methods: H9 and HH human CTCL cells were exposed to increasing concentrations of bortezomib. Cell viability, cell-cycle distribution, apoptosis, mitochondrial membrane depolarization, cellular and mitochondrial reactive oxygen species, and intracellular glutathione were assessed using CCK-8 assays, fluorescence imaging and flow cytometry. Proteins regulating cell-cycle progression, survival and apoptosis were evaluated by immunoblotting. The contributions of caspase activation and oxidative stress were examined using the pan-caspase inhibitor z-VAD-FMK and the antioxidant N-acetyl-L-cysteine respectively. Interactions between bortezomib and cisplatin were quantified using the Chou-Talalay method. Results: Bortezomib reduced CTCL cell viability in a concentration-dependent manner, with 24 h IC50 values of 5.25 nM in H9 cells and 1.82 nM in HH cells. Treatment increased the sub-G0/G1 population and Annexin V-positive cells, promoted caspase-8, caspase-9 and caspase-3 activation, induced PARP cleavage, increased the Bax/Bcl-2 ratio and caused mitochondrial membrane depolarization. z-VAD-FMK attenuated bortezomib-induced apoptosis, supporting a caspase-dependent component. Bortezomib also increased cellular and mitochondrial reactive oxygen species and depleted intracellular glutathione. N-acetyl-L-cysteine partially reduced cell-cycle disruption, apoptosis and caspase activation, indicating that oxidative stress contributes to bortezomib-mediated cytotoxicity. These effects were accompanied by reduced SKP2 and CDK4/6 expression and increased p21 and p27 expression. At selected dose combinations, bortezomib enhanced cisplatin-induced loss of viability and apoptosis, with strong synergistic interactions observed at 5 nM bortezomib plus 10 µM cisplatin. Conclusions: Bortezomib induces ROS-associated, caspase-dependent mitochondrial apoptosis in CTCL cells and is accompanied by suppression of the SKP2-p21/p27 cell-cycle regulatory axis. Selected bortezomib-cisplatin combinations further enhance CTCL cell death. These findings identify SKP2-associated signaling as a candidate pharmacodynamic vulnerability and support further validation of this therapeutic strategy in primary CTCL samples and in vivo models.",
+      "summary": "The study showed that the drug bortezomib kills cutaneous T‑cell lymphoma cells by triggering oxidative stress and a cascade of programmed‑cell‑death signals that damage the mitochondria, while also shutting down a cell‑cycle regulator called SKP2. Adding low‑dose cisplatin to bortezomib made the cancer cells die even more, suggesting the combination could be a more effective treatment strategy.",
+      "summary_by": "groq",
+      "first_seen": "2026-12-28",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "kind": "research",
+      "stanford": false,
+      "vet": false,
+      "match": "core"
+    },
+    {
       "id": "PMC:PMC13777384",
       "pmid": null,
       "doi": null,
@@ -3168,9 +3379,10 @@
       "summary_by": "groq",
       "first_seen": "2026-11-10",
       "pub_types": [
-        "Journal Article"
+        "Journal Article",
+        "Case Reports"
       ],
-      "kind": "research",
+      "kind": "case",
       "stanford": false,
       "vet": false,
       "match": "core",
@@ -9637,215 +9849,6 @@
       "kind": "research",
       "stanford": false,
       "vet": false
-    },
-    {
-      "id": "MED:41920459",
-      "pmid": "41920459",
-      "doi": "10.1007/s40257-026-01023-4",
-      "title": "Emerging Therapeutic Strategies in Cutaneous T-Cell Lymphoma: A Comprehensive Review of Clinical Trials.",
-      "authors": "Sacknovitz Y, Ma R, Bear CM, Zhou MH, Kent JA, Geskin LJ.",
-      "journal": "American journal of clinical dermatology",
-      "date": "2026-04-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41920459/",
-      "abstract": "BackgroundCutaneous T-cell lymphomas (CTCL), including mycosis fungoides (MF) and Sézary syndrome (SS), are rare non-Hodgkin lymphomas characterized by skin-homing malignant T cells. While early-stage disease carries favorable prognosis, advanced-stage CTCL has limited treatment options with historically modest response rates and no demonstrated overall survival benefit from systemic therapies.ObjectiveTo comprehensively review interventional clinical trials in CTCL registered between January 2015 and December 2025, with emphasis on developments during the last 5 years.MethodsWe conducted a systematic search of ClinicalTrials.gov, supplemented by review of conference proceedings from American Society of Hematology (ASH), American Academy of Dermatology (AAD), and European Organization for Research and Treatment of Cancer Cutaneous Lymphoma Group (EORTC-CLG) meetings (2020-2025). Of 181 studies identified, 134 met inclusion criteria after excluding withdrawn, terminated, duplicate, and supportive care trials.ResultsThe 134 included trials spanned antibody and biologic therapies (n = 31), including payload-delivering agents, immune-engaging antibodies, and bispecific constructs; epigenetic modifiers (n = 20); signaling pathway inhibitors (n = 21); apoptosis modulators and protein degraders (n = 10); immunotherapy (n = 26); cellular therapies (n = 10); and skin-directed modalities (n = 16). Major regulatory milestones included Food and Drug Administration (FDA) approval of denileukin diftitox-cxdl (August 2024) for relapsed/refractory CTCL and breakthrough therapy designation for lacutamab (February 2025) for Sézary syndrome. Lacutamab demonstrated 43% overall response rate with median duration of response of 25.6 months in SS. Chimeric antigen receptor T-cell (CAR-T) therapy overcame the historical barrier of T-cell fratricide, with CTX130 (CD70-directed allogeneic CAR-T) achieving 46% overall response rates (ORR) in patients who were heavily pretreated. Combination strategies pairing histone deacetylase (HDAC) inhibitors with PI3K inhibitors (tenalisib, duvelisib, linperlisib) achieved 50-60% response rates in refractory cases. For early-stage disease, HyBryte (synthetic hypericin) visible light-activated photodynamic therapy demonstrated efficacy in the Phase 3 FLASH trial. The RESMAIN trial, despite meeting its primary PFS endpoint, failed to achieve regulatory approval due to quality-of-life detriments from gastrointestinal toxicity, highlighting the importance of incorporating patient-reported outcomes alongside efficacy measures in this disease setting.ConclusionsThe 2020-2025 period brought meaningful therapeutic advances for CTCL, including new FDA approvals, breakthrough designations, and emergence of cellular therapy. Future development should prioritize patient-reported outcomes as co-primary endpoints, prospective biomarker validation, and combination strategies with non-overlapping toxicity profiles.",
-      "summary": "The review examined 134 interventional trials for cutaneous T‑cell lymphoma (CTCL) from 2015‑2025, covering new drugs, cell therapies, and skin‑directed treatments. It highlighted several breakthroughs, including FDA approval of denileukin diftitox‑cxdl for relapsed CTCL, a 43 % response rate",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Review",
-        "Journal Article"
-      ],
-      "kind": "review",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41843408",
-      "pmid": "41843408",
-      "doi": "10.1080/13543784.2026.2643305",
-      "title": "Topical hypericin: a promising photodynamic therapy for early-stage cutaneous T-cell lymphoma.",
-      "authors": "Poligone JR, Kadam P, Gilmore ES, Poligone B.",
-      "journal": "Expert opinion on investigational drugs",
-      "date": "2026-03-19",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41843408/",
-      "abstract": "IntroductionEffective skin-directed therapies (SDT) are the cornerstone for managing early-stage Cutaneous T-cell Lymphoma (CTCL). However, standard treatments like PUVA phototherapy and topical mechlorethamine carry significant drawbacks, including mutagenic risk and treatment-limiting skin reactions. This unmet need has driven demand for safer options. Topical photodynamic therapy with synthetic hypericin (research name: SGX301; trade name: HyBryte™) has emerged as a novel agent addressing this gap.Areas coveredThis review details synthetic hypericin's evolution and its unique non-mutagenic, light-activated mechanism. It generates singlet oxygen, preferentially inducing apoptosis in malignant T-cells. We analyze key clinical trials, including the pivotal Phase III FLASH study, to establish its efficacy and safety in patch- and plaque-stage mycosis fungoides, comparing it to other SDTs.Expert opinionTopical synthetic hypericin is a significant advancement for early-stage CTCL. Its excellent safety profile, proven efficacy, and non-mutagenic mechanism position it as a valuable first-line option. Minimal local adverse events and limited systemic absorption offer a key long-term safety advantage over conventional phototherapies. Its effectiveness in both patch and plaque lesions makes it a versatile tool, improving outcomes and quality of life for patients.",
-      "summary": "Topical hypericin (SGX301, sold as HyBryte™) is a light‑activated treatment that kills cancerous T‑cells by producing a reactive oxygen species, but it does not cause DNA damage. In a large Phase III trial (FLASH study) it worked well for early‑stage skin patches and plaques of mycosis fungoides, the most common form of cutaneous T‑cell lymphoma, while causing only mild skin irritation and little systemic absorption. This makes it a safer, effective first‑line option compared with older therapies like PUVA or topical chemotherapy.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Review",
-        "Journal Article"
-      ],
-      "kind": "review",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41924268",
-      "pmid": "41924268",
-      "doi": "10.3389/fimmu.2026.1674527",
-      "title": "IQDMA disrupts STAT5 nuclear transport through CDC42-PAK2 axis collapse in cutaneous T-cell lymphoma.",
-      "authors": "Dey S, Sorger H, Schlederer M, Perchthaler I, Metzelder M, Kenner L, Moriggl R, Wolf P.",
-      "journal": "Frontiers in immunology",
-      "date": "2026-03-17",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41924268/",
-      "abstract": "Background'Cutaneous T-cell lymphoma (CTCL), particularly tumor stage mycosis fungoides (MF), presents significant therapeutic challenges due to limited treatment efficacy. This study addresses the unmet need for novel targeted therapies targeting the constitutively hyperactive STAT3/5 pathway.MethodsKinome-wide profiling revealed that IQDMA selectively inhibits PAK2 (69%) and JAK3 (61%), kinases critical for STAT5 nuclear transport and activation. Using a C57BL/6 intradermal T-cell lymphoma model, we evaluated IQDMA efficacy against conventional psoralen + UV-A (PUVA) phototherapy.ResultsIQDMA reduced tumor volume by 90.7% (P = 0.0001), significantly outperforming PUVA (46.2%, P = 0.0074). Immunohistochemical analysis demonstrated 45.6% and 40.0% reductions in STAT3+ (P = 0.01) and STAT5+ (P = 0.0478) tumor cells, respectively. Strikingly, while phospho-STAT5 (pY-STAT5) and total STAT5 positively correlated in vehicle-treated tumors (r = +0.57), IQDMA treatment inverted this relationship to a significant negative correlation (r = -0.74, P = 0.046), with pY-STAT5 redistributing from nucleus to cytoplasm-indicating disruption of STAT5 nuclear transport. Quantitative proteomics identified CDC42, the obligate scaffold for PAK2 activation, as the only mechanistically critical protein achieving statistical significance (Hedges' g = -4.49, FDR = 0.032). Downstream, CCND2 (Cyclin D2)-a direct STAT5 transcriptional target-showed 86% reduction, confirming functional STAT5 blockade. Kinase-substrate network analysis revealed PAK1 substrates were 4.9-fold enriched among downregulated proteins (OR = 4.91, P = 0.011), validating the PAK-STAT axis as IQDMA's primary mechanism.ConclusionThese findings establish a CDC42-PAK-STAT nuclear transport axis wherein IQDMA simultaneously inhibits PAK2 kinase activity and depletes its CDC42 scaffold, creating cytoplasmic pY-STAT5 retention that uncouples phosphorylation from transcriptional execution-a dual mechanism distinct from selective JAK inhibitors that warrants clinical evaluation.",
-      "summary": "The study tested IQDMA, a drug that blocks key proteins (PAK2 and its partner CDC42) that help skin T‑cell lymphoma cells grow. In mice, IQDMA cut tumor size by about 90 %—better than standard PUVA therapy—and it prevented the growth‑promoting protein STAT5 from moving into the cell nucleus where it would normally activate cancer genes. This shows a new way to target the disease by disrupting the CDC42‑PAK‑STAT pathway, a strategy that",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41821352",
-      "pmid": "41821352",
-      "doi": "10.1111/jdv.70407",
-      "title": "Cutaneous T-cell lymphomas and dupilumab for atopic dermatitis: A systematic review and expert consensus.",
-      "authors": "Amatore F, Neildez M, de Masson A, Battistella M, Tauber M, Ingen-Housz-Oro S, Droitcourt C, Staumont-Sallé D, Beylot-Barry M.",
-      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-      "date": "2026-03-12",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41821352/",
-      "abstract": "IntroductionDupilumab, a standard treatment for atopic dermatitis (AD), has been associated with cutaneous T-cell lymphomas (CTCL), particularly mycosis fungoides (MF) and Sézary syndrome (SS). Nevertheless, the available data remain heterogeneous.ObjectivesTo characterize the clinical features, timeline and outcomes of dupilumab-related CTCL emergence in order to develop consensus-based recommendations for dupilumab use in CTCL-related settings.MethodsA systematic review was conducted involving 51 studies reporting cases of CTCL in patients treated with dupilumab, followed by a modified delphi process to generate expert consensus recommendations.ResultsData were obtained from 547 patients (mean age: 58 years; SD: 11.5; range: 10-85). New or worsening skin lesions were reported after dupilumab initiation, occurring at a mean of 8.9 months (SD 5.1; range 0.5-27 months). These were diagnosed as MF in 72% of cases, SS in 11% and other CTCL subtypes in 19%, of which 53% were at an early stage (stage ≤IIA). Dupilumab was discontinued in 75% of cases, and 62% received CTCL-directed treatment. Clinical remission was achieved in 44 of the 63 patients with available follow-up. The expert panel reached broad consensus, agreeing that dupilumab may unmask or exacerbate pre-existing CTCL and should be avoided in cases of MF/SS and mogamulizumab-induced rashes. They emphasized the importance of diagnostic vigilance, providing recommendations for skin biopsy, histology and clonality testing before and during treatment, particularly for patients with AD onset after the age of 40 or with atypical features. Dupilumab should be discontinued once CTCL confirmed, and methotrexate or phototherapy considered as alternatives. Cyclosporine and JAK inhibitors are considered unsuitable, and switching to other Th2-targeting biologics is discouraged due to insufficient data.ConclusionsDupilumab may unmask or exacerbate CTCL, particularly MF and SS. The consensus-based recommendations offer practical guidance for the safe management of patients.",
-      "summary": "Researchers reviewed reports of people who developed cutaneous T‑cell lymphoma (a skin cancer called mycosis fungoides or Sézary syndrome) while being treated with dupilumab for eczema. They found that new or worsening skin lesions typically appeared about nine months after starting dupilumab, and the drug often revealed or worsened previously hidden lymphoma, especially in patients over 40 or with atypical eczema features. Experts now recommend careful skin biopsies before and during dupilumab use, stopping the drug if lymphoma is diagnosed, and switching to treatments like methotrexate or phototherapy rather than other similar biologics.",
-      "summary_by": "groq",
-      "first_seen": "2026-08-03",
-      "pub_types": [
-        "Systematic Review",
-        "review-article",
-        "Consensus Statement",
-        "Journal Article"
-      ],
-      "kind": "review",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41951332",
-      "pmid": "41951332",
-      "doi": "10.1016/j.det.2026.01.010",
-      "title": "Current Understanding of Lymphoproliferative Disorders.",
-      "authors": "Junkins-Hopkins JM.",
-      "journal": "Dermatologic clinics",
-      "date": "2026-03-11",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41951332/",
-      "abstract": "Primary cutaneous T-cell and B-cell lymphomas may occur at any age and are defined by specific clinical, histopathologic, and immunophenotypic features. Clinical correlation is critical to differentiate indolent and aggressive entities, such as the lymphomatoid papulosis subtypes, which may have histopathologic and immunophenotypic features that are indistinguishable from aggressive cutaneous T cell lymphomas. Awareness of mycosis fungoides variants that overlap with benign conditions may help prevent misdiagnosis. Lymphoproliferative disorders do not require aggressive treatment or extensive staging. Watchful waiting is often appropriate.",
-      "summary": "The review examined primary skin lymphomas that arise from T or B cells, noting they can appear at any age and are identified by specific clinical signs, tissue patterns, and cell markers. It highlighted that distinguishing slow‑growing from aggressive forms—such as certain papular lesions that look similar under the microscope—is essential, and that many cases can be safely managed with observation rather than intensive treatment.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Review",
-        "Journal Article"
-      ],
-      "kind": "review",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:42238284",
-      "pmid": "42238284",
-      "doi": "10.15537/1658-3175.1042",
-      "title": "Growing Evidence for Distinct Clinical Features and Early Diagnostic Age of Cutaneous T-Cell Lymphoma in Saudi Arabia: A Retrospective Study in a Tertiary Care Center.",
-      "authors": "Jfri A, Alharthy RF, Ashqan MY, Bogari HO, Alkhashan AY.",
-      "journal": "Saudi medical journal",
-      "date": "2026-03-10",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42238284/",
-      "abstract": "ObjectivesTo examine trends in Cutaneous T-cell Lymphoma (CTCL) disease presentation in the Western Region of the Kingdom of Saudi Arabia (KSA). Cutaneous T-cell lymphomas (CTCLs) have heterogeneous clinical presentation, and disease characteristics can vary between regions and ethnic groups.MethodsWe conducted a local observational study at the Princess Noorah Oncology Center and King Abdulaziz Medical City, Jeddah, with CTCL patients referred to and treated in the Saudi Arabian National Guard facilities from January 2017 to December 2023. Medical records of included patients were retrospectively reviewed. Main outcome measures were demographics and clinical characteristics.ResultsThe cohort comprised 69 CTCL patients. Mean (SD) age at diagnosis was 43.7 (15.6) years. Male patients outnumbered females by 1.38:1. The most frequently diagnosed form of CTCL was mycosis fungoides (MF), representing 72.5% of patients (50/69). Among MF patients, 87.8% had early-stage disease (stage IA-IIA), and the most common skin presentation was pigmented/erythematous patches (72.0%). Among CTCL lesions, 30.0% were hypopigmented and the mean (SD) diagnostic age in hypopigmented MF was 33.7 (16.4) years.ConclusionCTCL presented at a relatively young age in Western KSA. We observed a high prevalence of hypopigmented MF and reported a young mean diagnostic age among hypopigmented MF patients. Our study highlighted the regional variation in CTCL presentation and the importance of investigating trends to facilitate diagnosis and treatment.",
-      "summary": "This study reviewed medical records of 69 patients with cutaneous T‑cell lymphoma (CTCL) in western Saudi Arabia to see how the disease presents in that region. It found that most patients had mycosis fungoides, the most common form of CTCL, and that the average age at diagnosis was only 44 years—much younger than in many other places. In particular, patients with a lighter‑skin form called hypopigmented mycosis fungoides were diagnosed at an average age of 34 years, showing that CTCL in this area tends to appear early and often with pale skin patches, underscoring the need for prompt recognition.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "research-article",
-        "Journal Article",
-        "Observational Study"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41795941",
-      "pmid": "41795941",
-      "doi": "10.1111/all.70292",
-      "title": "Staphylococcus aureus Augments Epithelial Skin Barrier Damage Through T Cell Activation in Cutaneous T Cell Lymphoma.",
-      "authors": "Gluud M, Pallesen EM, Zeng Z, Namini MRJ, Vadivel CK, Gjerdrum LMR, Yan L, Ahmad S, Lindahl LM, Bzorek M, Kamstrup MR, Dey S, Ostrowski SR, Sørensen E, Rantakari P, Bonefeld CM, Geisler C, Woetmann A, Lahesmaa R, Iversen L, Wolf P, Litman T, Buus TB, Ødum N.",
-      "journal": "Allergy",
-      "date": "2026-03-08",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41795941/",
-      "abstract": "BackgroundSkin barrier dysfunction is central to inflammation and susceptibility to infection in atopic dermatitis (AD). Cutaneous T-cell lymphoma (CTCL) shares clinical similarities with AD and is also associated with a high prevalence of Staphylococcus aureus (S. aureus) colonisation. However, the mechanisms driving skin barrier damage in CTCL and the contribution of bacteria remain poorly understood.MethodsWe investigate how the interplay between S. aureus (and staphylococcal enterotoxins (SEs)) and primary malignant- and non-malignant T cells affects keratinocyte expression of skin barrier proteins; in vitro, in an EL4 murine lymphoma model of bacteria-driven tumour progression, and in CTCL patient lesions colonised with SE-producing S. aureus before and after bacterial eradication by antibiotic treatment.ResultsS. aureus and SEs activate malignant and non-malignant T cells to release barrier-repressing cytokines, including IL-4, IL-13, IL-22, and OSM, and JAK-dependent downregulation of filaggrin and loricrin in keratinocytes. In the EL4 model, bacteria-colonised tumour-bearing mice show significant filaggrin loss in tumour-adjacent epidermis, whereas antibiotic-treated mice maintain near-normal expression. Clinically, antibiotic eradication of SE-producing S. aureus partially restores filaggrin and loricrin expression in three of four patients, paralleling reduced inflammatory signalling.ConclusionsSE-producing S. aureus promotes skin barrier impairment in CTCL through cytokine-driven, JAK-dependent repression of structural proteins in keratinocytes. These findings identify microbial-immune crosstalk as a contributor to CTCL skin pathology and provide mechanistic rationale for strategies targeting S. aureus colonisation as adjunctive therapy in CTCL.",
-      "summary": "The study showed that Staphylococcus aureus bacteria, especially those that make toxins, can trigger both cancerous and normal T‑cells in cutaneous T‑cell lymphoma to release inflammatory signals that suppress key skin‑barrier proteins (filaggrin and loricrin). In mouse models and in patients, removing these bacteria with antibiotics partly restored the missing proteins and reduced inflammation, suggesting that targeting S. aureus colonisation could help improve skin barrier function in CTCL.",
-      "summary_by": "groq",
-      "first_seen": "2026-07-13",
-      "pub_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41876351",
-      "pmid": "41876351",
-      "doi": "10.1016/j.clml.2026.02.012",
-      "title": "Safety of Concurrent Systemic Therapy and Total Skin Electron Therapy in Cutaneous T-Cell Lymphoma.",
-      "authors": "Baron JA, Cohen L, Chelius M, Messing I, Mallon J, Tierney A, Elghawy O, Hossain N, Rook A, Villasenor-Park J, Samimi S, Kim E, Hubbeling H, Plastaras JP, Barta SK, LaRiviere M.",
-      "journal": "Clinical lymphoma, myeloma & leukemia",
-      "date": "2026-03-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41876351/",
-      "abstract": "PurposeTo evaluate the safety and outcomes of total skin electron therapy (TSET) delivered with concurrent systemic therapy (CS) for cutaneous T-cell lymphoma (CTCL).MethodsWe retrospectively identified CTCL patients (including Sézary syndrome and mycosis fungoides) receiving TSET from 2013 to 2023. Acute toxicities were graded per CTCAE v5.0 and defined as new or worsened (N/W) from baseline. Cutaneous response was assessed at 2-8 weeks and 6 months post-TSET. Analyses of toxicity and response were performed per TSET course and classified as CS if any systemic agent was administered during treatment. Survival outcomes were estimated using Kaplan-Meier methods in per-patient analyses using one index course per patient, with time measured from the start of TSET.ResultsA total of 121 TSET courses were analyzed, including 75 (62%) with CS and 46 (38%) without concurrent systemic therapy (NCS). Median follow-up was 21 months overall and longer for CS courses (28 vs. 16 months; P = .019). Nearly all courses experienced ≥1 N/W toxicity, most of which was low grade. High-grade toxicities occurred in 13% of CS and 26% of NCS courses (P = .080), with no grade ≥4 events. Overall, toxicity burden and symptom outcomes were similar between groups. Toxicity severity appeared comparable across commonly used systemic therapy classes; one patient receiving concurrent methotrexate experienced disproportionate toxicity. Early overall response rates at 2-8 weeks were 90% (CS) and 92% (NCS) (P = .138). In per-patient analyses, median progression-free survival was 8.61 versus 6.08 months (log-rank P = .325), and 24-month overall survival was 85.7% versus 68.3% (log-rank P = .098) for CS and NCS, respectively.ConclusionsTSET can be delivered safely with most commonly used CS therapies in CTCL.",
-      "summary": "The study examined whether giving total skin electron therapy (TSET) at the same time as other medicines (systemic therapy) is safe for people with cutaneous T‑cell lymphoma (CTCL). In a review of 121 treatment courses, those that combined TSET with drugs had a similar side‑effect profile to TSET alone, with most reactions mild and only a few serious ones. Early cancer response rates and longer‑term survival were also comparable, indicating that adding systemic therapy to TSET does not increase risk and may be a viable option.",
-      "summary_by": "groq",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "kind": "research",
-      "stanford": false,
-      "vet": false
-    },
-    {
-      "id": "MED:41795995",
-      "pmid": "41795995",
-      "doi": "10.3760/cma.j.cn112151-20250718-00485",
-      "title": "[Progression from primary cutaneous CD4+small/medium-sized T-cell lymphoproliferative disorder to peripheral T-cell lymphoma, not otherwise specified: report of a case].",
-      "authors": "Zhang L, He RL, Xi M, Han P, Hu WW, Tang ZH, Chen XH, Chen J.",
-      "journal": "Zhonghua bing li xue za zhi = Chinese journal of pathology",
-      "date": "2026-03-01",
-      "year": 2026,
-      "is_preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41795995/",
-      "abstract": "",
-      "summary": "",
-      "summary_by": "none",
-      "first_seen": "2026-06-29",
-      "pub_types": [
-        "Journal Article",
-        "Case Reports"
-      ],
-      "kind": "case",
-      "stanford": false,
-      "vet": false
     }
   ],
   "title": "CTCL Literature Tracker",
@@ -9854,29 +9857,29 @@
   "source": "Europe PMC (PubMed / MEDLINE + preprints)",
   "stats": {
     "total": 400,
-    "new_this_run": 11,
-    "archived": 34,
+    "new_this_run": 9,
+    "archived": 43,
     "awaiting_summary": 0
   },
-  "updated": "2026-12-21T21:40:47Z",
+  "updated": "2026-12-28T23:22:52Z",
   "overview": {
     "bullets": [
-      "New lab tests that spot the cancer’s unique T‑cell markers (like TRBC1/2) are making it easier to catch early or hidden disease and to tell it apart from harmless skin problems.",
-      "Targeted drugs such as mogamulizumab, brentuximab vedotin, and newer combos (e.g., JAK or HDAC inhibitors) are showing real tumor shrinkage, but they can also trigger serious immune‑related side effects that require close monitoring.",
-      "Skin‑focused therapies—especially low‑dose radiation, narrow‑band UVB light, and topical chlormethine—remain effective for early‑stage disease and can keep the cancer under control for years with limited toxicity.",
-      "Research into the tumor’s surrounding environment (blood‑cell profiles, gut microbes, and proteins like CD39 or CD200) is revealing why some patients respond better to treatment and pointing to future personalized approaches.",
-      "Large‑cell transformation and spread to unusual sites (brain, eyes, genital area) still signal a poorer outlook, so regular full‑body skin exams and blood checks are essential even when skin looks stable."
+      "New antibody drugs like mogamulizumab and brentuximab vedotin are helping two‑thirds of patients with advanced disease shrink their skin lesions, but they can cause serious liver problems or trigger graft‑versus‑host disease, so close monitoring is essential.",
+      "A simple lab stain called TRBC1 (and blood tests that look for specific T‑cell receptor genes) now tells doctors more reliably whether a rash is a harmless inflammation or a true lymphoma, leading to quicker, more accurate diagnoses.",
+      "Researchers have found that the immune makeup of a tumor – especially the presence of active cytotoxic T‑cells – predicts how well skin‑applied treatments like chlormethine or light therapy will work, meaning doctors can personalize therapy based on a biopsy’s immune profile.",
+      "Even with insurance, many patients face “financial toxicity” – stress, debt, and delayed care because of treatment costs – so discussing price‑saving options and support resources early on can protect both health and finances.",
+      "New insights into the gut‑skin‑immune connection and low‑oxygen (hypoxia) gene activity suggest that diet, microbiome health, and future drugs targeting these pathways may become part of long‑term disease control."
     ],
-    "generated": "2026-12-21",
+    "generated": "2026-12-28",
     "n_papers": 400,
     "n_used": 30,
     "by": "groq"
   },
   "coverage": {
     "window_days": 120,
-    "from": "2026-08-23",
-    "core_hits": 156,
-    "mention_hits": 20,
-    "checked": "2026-12-21"
+    "from": "2026-08-30",
+    "core_hits": 157,
+    "mention_hits": 18,
+    "checked": "2026-12-28"
   }
 }

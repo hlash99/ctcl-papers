@@ -5,30 +5,30 @@
   "source": "Europe PMC (PubMed / MEDLINE + preprints)",
   "stats": {
     "total": 400,
-    "new_this_run": 11,
-    "archived": 34,
+    "new_this_run": 9,
+    "archived": 43,
     "awaiting_summary": 0
   },
-  "updated": "2026-12-21T21:40:47Z",
+  "updated": "2026-12-28T23:22:52Z",
   "overview": {
     "bullets": [
-      "New lab tests that spot the cancer’s unique T‑cell markers (like TRBC1/2) are making it easier to catch early or hidden disease and to tell it apart from harmless skin problems.",
-      "Targeted drugs such as mogamulizumab, brentuximab vedotin, and newer combos (e.g., JAK or HDAC inhibitors) are showing real tumor shrinkage, but they can also trigger serious immune‑related side effects that require close monitoring.",
-      "Skin‑focused therapies—especially low‑dose radiation, narrow‑band UVB light, and topical chlormethine—remain effective for early‑stage disease and can keep the cancer under control for years with limited toxicity.",
-      "Research into the tumor’s surrounding environment (blood‑cell profiles, gut microbes, and proteins like CD39 or CD200) is revealing why some patients respond better to treatment and pointing to future personalized approaches.",
-      "Large‑cell transformation and spread to unusual sites (brain, eyes, genital area) still signal a poorer outlook, so regular full‑body skin exams and blood checks are essential even when skin looks stable."
+      "New antibody drugs like mogamulizumab and brentuximab vedotin are helping two‑thirds of patients with advanced disease shrink their skin lesions, but they can cause serious liver problems or trigger graft‑versus‑host disease, so close monitoring is essential.",
+      "A simple lab stain called TRBC1 (and blood tests that look for specific T‑cell receptor genes) now tells doctors more reliably whether a rash is a harmless inflammation or a true lymphoma, leading to quicker, more accurate diagnoses.",
+      "Researchers have found that the immune makeup of a tumor – especially the presence of active cytotoxic T‑cells – predicts how well skin‑applied treatments like chlormethine or light therapy will work, meaning doctors can personalize therapy based on a biopsy’s immune profile.",
+      "Even with insurance, many patients face “financial toxicity” – stress, debt, and delayed care because of treatment costs – so discussing price‑saving options and support resources early on can protect both health and finances.",
+      "New insights into the gut‑skin‑immune connection and low‑oxygen (hypoxia) gene activity suggest that diet, microbiome health, and future drugs targeting these pathways may become part of long‑term disease control."
     ],
-    "generated": "2026-12-21",
+    "generated": "2026-12-28",
     "n_papers": 400,
     "n_used": 30,
     "by": "groq"
   },
   "coverage": {
     "window_days": 120,
-    "from": "2026-08-23",
-    "core_hits": 156,
-    "mention_hits": 20,
-    "checked": "2026-12-21"
+    "from": "2026-08-30",
+    "core_hits": 157,
+    "mention_hits": 18,
+    "checked": "2026-12-28"
   },
   "papers": [
     {
@@ -36,6 +36,62 @@
       "journal": "Methods in molecular biology (Clifton, N.J.)",
       "date": "2027-01-01",
       "first_seen": "2026-12-15",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Could Mycosis Fungoides Develop Following Guselkumab Therapy? Insights into Immunogenic Reactions in Patients with Psoriasis Receiving Biologics.",
+      "journal": "Turkish journal of haematology : official journal of Turkish Society of Haematology",
+      "date": "2026-12-25",
+      "first_seen": "2026-12-28",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Mycosis fungoides (MF) and Sézary syndrome (SS): Part 2. Treatment of advanced-stage disease.",
+      "journal": "Journal of the American Academy of Dermatology",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-28",
+      "kind": "review",
+      "stanford": false
+    },
+    {
+      "title": "Mycosis fungoides (MF) and Sézary syndrome (SS): Part I. Diagnosis and treatment of early-stage disease.",
+      "journal": "Journal of the American Academy of Dermatology",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-28",
+      "kind": "review",
+      "stanford": false
+    },
+    {
+      "title": "A Convergent Mixed Methods Study of Financial Toxicity in Cutaneous T-Cell Lymphoma: Using Survey Results and Patient Voices to Inform Interventions.",
+      "journal": "The oncologist",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-28",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Histological Regression of Neoplasia Associated With Lokivetmab and Concurrent Immunomodulatory Therapies in Two Dogs With Canine Cutaneous Epitheliotropic T-Cell Lymphoma.",
+      "journal": "Veterinary dermatology",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-28",
+      "kind": "case",
+      "stanford": false
+    },
+    {
+      "title": "An RXR agonist suppresses cutaneous T-cell lymphoma in a murine model without bexarotene-associated dyslipidemia.",
+      "journal": "The Journal of investigative dermatology",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-28",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Beyond clinicopathologic categories: Mapping immune-ecologic states and therapeutic trajectories in skin disease.",
+      "journal": "The Journal of investigative dermatology",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-28",
       "kind": "research",
       "stanford": false
     },
@@ -180,6 +236,14 @@
       "journal": "The Journal of investigative dermatology",
       "date": "2026-11-27",
       "first_seen": "2026-12-01",
+      "kind": "research",
+      "stanford": false
+    },
+    {
+      "title": "Real-World Use of Mogamulizumab as Monotherapy and in Combination With Other Therapeutic Agents in Patients With Mycosis Fungoides or Sézary Syndrome Treated in the United States: A Retrospective Database Analysis of Outcomes.",
+      "journal": "Clinical lymphoma, myeloma & leukemia",
+      "date": "2026-11-26",
+      "first_seen": "2026-12-28",
       "kind": "research",
       "stanford": false
     },
@@ -444,7 +508,7 @@
       "journal": "Clinical lymphoma, myeloma & leukemia",
       "date": "2026-11-02",
       "first_seen": "2026-12-01",
-      "kind": "research",
+      "kind": "review",
       "stanford": false
     },
     {
@@ -864,6 +928,14 @@
       "backfill": true
     },
     {
+      "title": "Bortezomib induces ROS-dependent mitochondrial apoptosis and suppresses SKP2 signaling in cutaneous T-cell lymphoma cells.",
+      "journal": "Journal of translational medicine",
+      "date": "2026-10-01",
+      "first_seen": "2026-12-28",
+      "kind": "research",
+      "stanford": false
+    },
+    {
       "title": "Dermoscopy of Poikilodermatous Plaque-Like Haemangioma",
       "journal": "Dermatology practical & conceptual",
       "date": "2026-10-01",
@@ -1141,7 +1213,7 @@
       "journal": "The American Journal of dermatopathology",
       "date": "2026-09-09",
       "first_seen": "2026-11-10",
-      "kind": "research",
+      "kind": "case",
       "stanford": false,
       "backfill": true
     },
@@ -3445,78 +3517,6 @@
       "date": "2026-04-03",
       "first_seen": "2026-06-29",
       "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Emerging Therapeutic Strategies in Cutaneous T-Cell Lymphoma: A Comprehensive Review of Clinical Trials.",
-      "journal": "American journal of clinical dermatology",
-      "date": "2026-04-01",
-      "first_seen": "2026-06-29",
-      "kind": "review",
-      "stanford": false
-    },
-    {
-      "title": "Topical hypericin: a promising photodynamic therapy for early-stage cutaneous T-cell lymphoma.",
-      "journal": "Expert opinion on investigational drugs",
-      "date": "2026-03-19",
-      "first_seen": "2026-06-29",
-      "kind": "review",
-      "stanford": false
-    },
-    {
-      "title": "IQDMA disrupts STAT5 nuclear transport through CDC42-PAK2 axis collapse in cutaneous T-cell lymphoma.",
-      "journal": "Frontiers in immunology",
-      "date": "2026-03-17",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Cutaneous T-cell lymphomas and dupilumab for atopic dermatitis: A systematic review and expert consensus.",
-      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-      "date": "2026-03-12",
-      "first_seen": "2026-08-03",
-      "kind": "review",
-      "stanford": false
-    },
-    {
-      "title": "Current Understanding of Lymphoproliferative Disorders.",
-      "journal": "Dermatologic clinics",
-      "date": "2026-03-11",
-      "first_seen": "2026-06-29",
-      "kind": "review",
-      "stanford": false
-    },
-    {
-      "title": "Growing Evidence for Distinct Clinical Features and Early Diagnostic Age of Cutaneous T-Cell Lymphoma in Saudi Arabia: A Retrospective Study in a Tertiary Care Center.",
-      "journal": "Saudi medical journal",
-      "date": "2026-03-10",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Staphylococcus aureus Augments Epithelial Skin Barrier Damage Through T Cell Activation in Cutaneous T Cell Lymphoma.",
-      "journal": "Allergy",
-      "date": "2026-03-08",
-      "first_seen": "2026-07-13",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "Safety of Concurrent Systemic Therapy and Total Skin Electron Therapy in Cutaneous T-Cell Lymphoma.",
-      "journal": "Clinical lymphoma, myeloma & leukemia",
-      "date": "2026-03-01",
-      "first_seen": "2026-06-29",
-      "kind": "research",
-      "stanford": false
-    },
-    {
-      "title": "[Progression from primary cutaneous CD4+small/medium-sized T-cell lymphoproliferative disorder to peripheral T-cell lymphoma, not otherwise specified: report of a case].",
-      "journal": "Zhonghua bing li xue za zhi = Chinese journal of pathology",
-      "date": "2026-03-01",
-      "first_seen": "2026-06-29",
-      "kind": "case",
       "stanford": false
     }
   ]
